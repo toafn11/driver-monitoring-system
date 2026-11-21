@@ -1,0 +1,187 @@
+[
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part1/Fold1_part1/01/0.mov",
+    "status": "ok",
+    "frames": 6024,
+    "valid_fraction": 0.9998339973439575
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part1/Fold1_part1/03/0.MOV",
+    "status": "ok",
+    "frames": 6928,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part1/Fold1_part1/05/0.MOV",
+    "status": "ok",
+    "frames": 6132,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part2/Fold1_part2/07/0.mp4",
+    "status": "ok",
+    "frames": 6007,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part2/Fold1_part2/09/0.mp4",
+    "status": "ok",
+    "frames": 6100,
+    "valid_fraction": 0.9981967213114754
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part2/Fold1_part2/11/0.mp4",
+    "status": "error",
+    "error": "ValueError: Non-finite, duplicate or backward source timestamps: /kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part2/Fold1_part2/11/0.mp4"
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part1/Fold2_part1/13/0.mp4",
+    "status": "ok",
+    "frames": 6122,
+    "valid_fraction": 0.9967330937602091
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part1/Fold2_part1/15/0.mp4",
+    "status": "ok",
+    "frames": 6434,
+    "valid_fraction": 0.9968915138327634
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part1/Fold2_part1/17/0.mp4",
+    "status": "ok",
+    "frames": 6047,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part2/Fold2_part2/19/0.MOV",
+    "status": "ok",
+    "frames": 6016,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part2/Fold2_part2/21/0.MOV",
+    "status": "ok",
+    "frames": 6057,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part2/Fold2_part2/23/0.mp4",
+    "status": "ok",
+    "frames": 5862,
+    "valid_fraction": 0.1513135448652337
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold3_part1/Fold3_part1/25/0.mp4",
+    "status": "ok",
+    "frames": 6015,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold3_part1/Fold3_part1/27/0.MOV",
+    "status": "ok",
+    "frames": 6570,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold3_part1/Fold3_part1/29/0.mp4",
+    "status": "ok",
+    "frames": 6350,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold3_part2/Fold3_part2/31/0.mp4",
+    "status": "ok",
+    "frames": 6807,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold3_part2/Fold3_part2/32/10_2.mp4",
+    "status": "ok",
+    "frames": 1828,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold3_part2/Fold3_part2/34/10.mp4",
+    "status": "ok",
+    "frames": 6130,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold3_part2/Fold3_part2/36/10.mp4",
+    "status": "ok",
+    "frames": 6276,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold4_part1/Fold4_part1/38/10.mp4",
+    "status": "ok",
+    "frames": 6024,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold4_part1/Fold4_part1/40/10.mp4",
+    "status": "ok",
+    "frames": 6016,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold4_part2/Fold4_part2/42/10.mp4",
+    "status": "ok",
+    "frames": 6008,
+    "valid_fraction": 0.99517310252996
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold4_part2/Fold4_part2/44/10.mov",
+    "status": "ok",
+    "frames": 6037,
+    "valid_fraction": 0.998840483683949
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold4_part2/Fold4_part2/46/10.mov",
+    "status": "ok",
+    "frames": 6109,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold4_part2/Fold4_part2/48/10.MOV",
+    "status": "ok",
+    "frames": 6132,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold5_part1/Fold5_part1/50/0.MOV",
+    "status": "ok",
+    "frames": 6053,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold5_part1/Fold5_part1/52/0.mov",
+    "status": "ok",
+    "frames": 6010,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold5_part1/Fold5_part1/54/0.mp4",
+    "status": "ok",
+    "frames": 6381,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold5_part2/Fold5_part2/56/0.MOV",
+    "status": "ok",
+    "frames": 6114,
+    "valid_fraction": 1.0
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold5_part2/Fold5_part2/58/0.mp4",
+    "status": "ok",
+    "frames": 6035,
+    "valid_fraction": 0.99983429991715
+  },
+  {
+    "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold5_part2/Fold5_part2/60/0.mov",
+    "status": "ok",
+    "frames": 6045,
+    "valid_fraction": 1.0
+  }
+]

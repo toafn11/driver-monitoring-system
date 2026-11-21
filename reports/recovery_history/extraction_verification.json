@@ -1,0 +1,39 @@
+{
+  "status": "verified",
+  "revision": "04aa1f5",
+  "sample_fps": 10,
+  "groups": [
+    {
+      "shard": 0,
+      "videos": 31
+    },
+    {
+      "shard": 1,
+      "videos": 31
+    },
+    {
+      "shard": 2,
+      "videos": 30
+    },
+    {
+      "shard": 3,
+      "videos": 30
+    }
+  ],
+  "videos": 122,
+  "sampled_frames": 757964,
+  "low_face_coverage": [
+    {
+      "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part2/Fold2_part2/23/0.mp4",
+      "valid_fraction": 0.1513135448652337
+    },
+    {
+      "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold2_part2/Fold2_part2/23/10.mp4",
+      "valid_fraction": 0.48228703246004284
+    },
+    {
+      "path": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold5_part1/Fold5_part1/49/10_2.mp4",
+      "valid_fraction": 0.6668373879641485
+    }
+  ]
+}

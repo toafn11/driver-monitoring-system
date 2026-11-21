@@ -1,0 +1,212 @@
+Could not save font_manager cache [Errno 13] Permission denied: 'C:\\Users\\wolff\\AppData\\Local\\matplotlib\\fontlist-v3.11.0.json.matplotlib-lock'
+Legacy recovery 1/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/004/source.mp4
+Restored 1/30 using full timestamp match and 32 geometry checks
+Legacy recovery 2/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/008/source.mp4
+Restored 2/30 using full timestamp match and 32 geometry checks
+Legacy recovery 3/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/012/source.mp4
+Restored 3/30 using full timestamp match and 32 geometry checks
+Legacy recovery 4/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/016/source.mp4
+Restored 4/30 using full timestamp match and 32 geometry checks
+Legacy recovery 5/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/020/source.mp4
+Restored 5/30 using full timestamp match and 32 geometry checks
+Legacy recovery 6/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/024/source.mp4
+Restored 6/30 using full timestamp match and 32 geometry checks
+Legacy recovery 7/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/028/source.mp4
+Restored 7/30 using full timestamp match and 32 geometry checks
+Legacy recovery 8/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/032/source.mp4
+Restored 8/30 using full timestamp match and 32 geometry checks
+Legacy recovery 9/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/036/source.mp4
+Restored 9/30 using full timestamp match and 32 geometry checks
+Legacy recovery 10/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/040/source.mp4
+Restored 10/30 using full timestamp match and 32 geometry checks
+Legacy recovery 11/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/044/source.mp4
+Restored 11/30 using full timestamp match and 32 geometry checks
+Legacy recovery 12/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/048/source.mp4
+Restored 12/30 using full timestamp match and 32 geometry checks
+Legacy recovery 13/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/052/source.mp4
+Restored 13/30 using full timestamp match and 32 geometry checks
+Legacy recovery 14/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/056/source.mp4
+Restored 14/30 using full timestamp match and 32 geometry checks
+Legacy recovery 15/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/060/source.mp4
+Restored 15/30 using full timestamp match and 32 geometry checks
+Legacy recovery 16/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/064/source.mp4
+Restored 16/30 using full timestamp match and 32 geometry checks
+Legacy recovery 17/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/068/source.mp4
+Restored 17/30 using full timestamp match and 32 geometry checks
+Legacy recovery 18/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/072/source.mp4
+Restored 18/30 using full timestamp match and 32 geometry checks
+Legacy recovery 19/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/076/source.mp4
+Restored 19/30 using full timestamp match and 32 geometry checks
+Legacy recovery 20/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/080/source.mp4
+Restored 20/30 using full timestamp match and 32 geometry checks
+Legacy recovery 21/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/084/source.mp4
+Restored 21/30 using full timestamp match and 32 geometry checks
+Legacy recovery 22/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/088/source.mp4
+Restored 22/30 using full timestamp match and 32 geometry checks
+Legacy recovery 23/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/092/source.mp4
+Restored 23/30 using full timestamp match and 32 geometry checks
+Legacy recovery 24/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/096/source.mp4
+Restored 24/30 using full timestamp match and 32 geometry checks
+Legacy recovery 25/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/100/source.mp4
+Restored 25/30 using full timestamp match and 32 geometry checks
+Legacy recovery 26/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/104/source.mp4
+Restored 26/30 using full timestamp match and 32 geometry checks
+Legacy recovery 27/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/108/source.mp4
+Restored 27/30 using full timestamp match and 32 geometry checks
+Legacy recovery 28/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/112/source.mp4
+Restored 28/30 using full timestamp match and 32 geometry checks
+Legacy recovery 29/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/116/source.mp4
+Restored 29/30 using full timestamp match and 32 geometry checks
+Legacy recovery 30/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/120/source.mp4
+Restored 30/30 using full timestamp match and 32 geometry checks
+LEGACY RECOVERY COMPLETE: all 30 existing video caches are usable
+Legacy recovery 1/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/004/source.mp4
+Legacy recovery 2/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/008/source.mp4
+Legacy recovery 3/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/012/source.mp4
+Legacy recovery 4/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/016/source.mp4
+Legacy recovery 5/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/020/source.mp4
+Legacy recovery 6/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/024/source.mp4
+Legacy recovery 7/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/028/source.mp4
+Legacy recovery 8/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/032/source.mp4
+Legacy recovery 9/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/036/source.mp4
+Legacy recovery 10/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/040/source.mp4
+Legacy recovery 11/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/044/source.mp4
+Legacy recovery 12/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/048/source.mp4
+Legacy recovery 13/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/052/source.mp4
+Legacy recovery 14/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/056/source.mp4
+Legacy recovery 15/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/060/source.mp4
+Legacy recovery 16/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/064/source.mp4
+Legacy recovery 17/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/068/source.mp4
+Legacy recovery 18/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/072/source.mp4
+Legacy recovery 19/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/076/source.mp4
+Legacy recovery 20/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/080/source.mp4
+Legacy recovery 21/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/084/source.mp4
+Legacy recovery 22/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/088/source.mp4
+Legacy recovery 23/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/092/source.mp4
+Legacy recovery 24/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/096/source.mp4
+Legacy recovery 25/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/100/source.mp4
+Legacy recovery 26/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/104/source.mp4
+Legacy recovery 27/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/108/source.mp4
+Legacy recovery 28/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/112/source.mp4
+Legacy recovery 29/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/116/source.mp4
+Legacy recovery 30/30: C:/Users/wolff/AppData/Local/Temp/tmpd6w5c9ua/120/source.mp4
+LEGACY RECOVERY COMPLETE: all 30 existing video caches are usable
+Sound unavailable: test device unavailable
+{
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "false_on_negative": 0,
+  "negative_s": 8.0,
+  "scored_s": 12.0,
+  "unknown_s": 0.0,
+  "duplicate_alerts": 0,
+  "ignored_alerts": 0,
+  "event_precision": 1.0,
+  "event_recall": 1.0,
+  "event_f1": 1.0,
+  "false_alerts_per_negative_hour": 0.0,
+  "unknown_fraction": 0.0,
+  "latency_p50_s": 1.0,
+  "latency_p95_s": 1.0
+}
+{
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "false_on_negative": 0,
+  "negative_s": 8.0,
+  "scored_s": 12.0,
+  "unknown_s": 0.0,
+  "duplicate_alerts": 0,
+  "ignored_alerts": 0,
+  "event_precision": 1.0,
+  "event_recall": 1.0,
+  "event_f1": 1.0,
+  "false_alerts_per_negative_hour": 0.0,
+  "unknown_fraction": 0.0,
+  "latency_p50_s": 1.0,
+  "latency_p95_s": 1.0
+}
+Manifest: 9 labeled videos -> C:\Users\wolff\AppData\Local\Temp\tmpm_cc7u5_\manifest.csv
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\test_ALERT.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\test_DROWSY.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\train_ALERT.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\train_DROWSY.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\val_ALERT.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\val_DROWSY.avi; checking sequential decode
+Preflight: 6 videos, 0 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\audit.json
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\test_ALERT.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\test_DROWSY.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\train_ALERT.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\train_DROWSY.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\val_ALERT.avi; checking sequential decode
+Seek probe failed: C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\val_DROWSY.avi; checking sequential decode
+Preflight: 6 videos, 6 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmp2vcd3w0g\audit15.json
+Preflight: 6 videos, 6 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmpch1foovk\audit.json
+Preflight: 6 videos, 0 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmpch1foovk\audit10.json
+Preflight: 6 videos, 6 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmpch1foovk\data_preflight.json
+Seek probe failed: fixture.mov; checking sequential decode
+Preflight: 1 videos, 0 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmp6i_hp83a\audit.json
+Seek probe failed: fixture.mov; checking sequential decode
+Preflight: 1 videos, 1 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmp6i_hp83a\bad.json
+Preflight: 6 videos, 0 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\cache\preflight_0.json
+Extract 1/6: C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\test_ALERT.avi
+FAILED: C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\test_ALERT.avi: bad decode
+Extract 2/6: C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\test_DROWSY.avi
+Extract 3/6: C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\train_ALERT.avi
+Extract 4/6: C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\train_DROWSY.avi
+Extract 5/6: C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\val_ALERT.avi
+Extract 6/6: C:\Users\wolff\AppData\Local\Temp\tmpib3h0hzv\val_DROWSY.avi
+Preflight: 6 videos, 0 failed; suggested FPS=10; C:\Users\wolff\AppData\Local\Temp\tmp6r_mtl01\data_preflight.json
+train video 1: 1 windows, 0 rejected
+train video 2: 1 windows, 0 rejected
+val video 1: 1 windows, 0 rejected
+val video 2: 1 windows, 0 rejected
+test video 1: 1 windows, 0 rejected
+test video 2: 1 windows, 0 rejected
+Dataset saved: C:\Users\wolff\AppData\Local\Temp\tmp6r_mtl01\data
+GRU 20 inputs, 1,083 parameters on cpu
+Epoch 1: loss=0.7297, val macro-F1=0.3333
+Epoch 2: loss=0.6881, val macro-F1=0.3333
+Best validation macro-F1=0.3333; test has not been scored
+{
+  "accuracy": 0.5,
+  "macro_f1": 0.3333333333333333,
+  "balanced_accuracy": 0.5,
+  "confusion_matrix": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "per_class": {
+    "ALERT": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "support": 4
+    },
+    "DROWSY": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 4
+    }
+  },
+  "model_only_latency_ms": {
+    "median": 1.2087999930372462,
+    "p95": 1.3087899831589311
+  },
+  "checkpoint_sha256": "7a8e19e48d43bd021156f7a472519354a443625793a89ed9a8fdf99e671eda57"
+}
+Verified timestamp exception: /kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part2/Fold1_part2/11/0.mp4; skip decoded frame 15027 during sampling; keep original PTS
+....................................................
+----------------------------------------------------------------------
+Ran 52 tests in 5.729s
+
+OK

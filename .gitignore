@@ -68,3 +68,4 @@ reports/*.jpg
 *.pem
 *.key
 .test_tmp/
+links.private.json

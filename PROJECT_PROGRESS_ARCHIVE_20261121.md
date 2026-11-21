@@ -16,6 +16,8 @@ Repo này giữ private. Repo demo công khai: https://github.com/toafn11/driver
 
 ## Checkpoint và khôi phục
 
+Công cụ tải DMD tuần tự được lưu tại `tools/dmd_download/`; manifest URL có chữ ký được giữ riêng tại máy. `reports/recovery_history/` giữ các biên bản kiểm tra và metadata khôi phục RLDD ở thư mục phụ. Các file này là bằng chứng lịch sử, không phải lần chạy kiểm thử mới.
+
 Checkpoint lớn và Face Landmarker được lưu trong Release private:
 https://github.com/toafn11/driver-monitoring-system/releases/tag/research-archive-20261121
 
