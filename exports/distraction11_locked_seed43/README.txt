@@ -1,0 +1,1 @@
+Locked Distraction11 seed 43 epoch 8. Use kaggle_dmd_3_distraction_test.ipynb with distraction11_v1 dataset. No training. No alert threshold has been selected. Body RGB letterbox224, no horizontal flip.

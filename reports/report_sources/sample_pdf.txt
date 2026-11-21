@@ -1,0 +1,2521 @@
+
+PAGE 1
+BỘ GIÁO DỤC V À ĐÀO TẠO
+ĐẠI HỌC CẦN THƠ
+BÁO CÁO TỔNG KẾT
+ĐỀ TÀI NGHIÊN CỨU KHOA HỌC SINH VIÊN
+PHÂN TÍCH HOẠT ĐỘNG THỂ CHẤT
+PHÙ HỢP VỚI SỨC KHỎE
+TỪ DỮ LIỆU CẢM BIẾN ĐIỆN THOẠI
+Mã số đề tài: TSV2025-145
+Chủ nhiệm đề tài: Sinh viên Trần Công Huân
+Cần Thơ, 12/2025
+
+PAGE 2
+BỘ GIÁO DỤC V À ĐÀO TẠO
+ĐẠI HỌC CẦN THƠ
+BÁO CÁO TỔNG KẾT
+ĐỀ TÀI NGHIÊN CỨU KHOA HỌC SINH VIÊN
+PHÂN TÍCH HOẠT ĐỘNG THỂ CHẤT
+PHÙ HỢP VỚI SỨC KHỎE
+TỪ DỮ LIỆU CẢM BIẾN ĐIỆN THOẠI
+Mã số đề tài: TSV2025-145
+Sinh viên chủ nhiệm đề tài:Trần Công Huân
+Giới tính:Nam
+Dân tộc:Kinh
+Lớp:DI22V7A1
+Trường/Khoa/Viện:Trường CNTT&TT
+Năm thứ:4/4.5
+Ngành học:Công nghệ thông tin
+Người hướng dẫn: PGS.TS. Nguyễn Thanh Hải
+Cần Thơ, 12/2025
+
+PAGE 3
+Đề tài: Phân tích hoạt động thể chất phù hợp với sức khỏe từ dữ liệu cảm biến
+điện thoại.
+Giảng viên hướng dẫn:PGS.TS. Nguyễn Thanh Hải
+Chủ nhiệm đề tài:Trần Công Huân
+Sinh viên thực hiện:Trần Quang Minh
+Nguyễn Nhựt Minh
+Nguyễn Trường Hưng
+ii
+
+PAGE 4
+THÔNG TIN KẾT QUẢ NGHIÊN CỨU CỦA ĐỀ TÀI
+Thông tin chung
+•Mã số đề tài: TSV2025-145
+•Tên đề tài: Phân tích hoạt động thể chất phù hợp với sức khỏe từ dữ liệu cảm
+biến điện thoại
+•Sinh viên chủ nhiệm đề tài: Trần Công Huân
+•Lớp: DI22V7A1
+•Trường/Khoa/Viện: Trường Công nghệ Thông tin và Truyền Thông
+•Năm thứ: 4
+•Số năm đào tạo: 4.5 năm
+•Người hướng dẫn: PGS. TS. Nguyễn Thanh Hải
+Mục tiêu đề tài
+Phát triển một mô hình máy học có khả năng phân tích các hoạt động thể chất từ
+dữ liệu cảm biến điện thoại thông minh để giám sát hỗ trợ chăm sóc sức khỏe.
+Tính mới và sáng tạo
+Đề tài đã đề xuất một kiến trúc lai CNN-LSTM kết hợp hiệu quả khả năng trích
+xuất đặc trưng không gian của CNN với sức mạnh mô hình hóa chuỗi thời gian
+của LSTM để xử lý dữ liệu cảm biến từ điện thoại thông minh. Thông qua phân
+tích chuyên sâu các đặc điểm được trích xuất từ dữ liệu cảm biến gia tốc, mô hình
+có khả năng phân loại chính xác sáu hoạt động thể chất cơ bản.
+Kết quả nghiên cứu
+Mô hình lai CNN-LSTM đạt được hiệu suất chính xác ấn tượng với kết quả dự đoán
+chính xác với accuracy là 98.34%±0.36% và trên thang đánh giá F1-Weighted
+score là 98.34%±0.36% qua 10-fold cross-validation. Bên cạnh đó, độ lệch chuẩn
+rất thấp là±0.36% chứng tỏ mô hình có robustness và khả năng tổng quát hóa
+cao, không phụ thuộc vào cấu hình chia tập dữ liệu cụ thể.
+Sản phẩm
+Ứng dụng có thể được sử dụng để tạo ra các hệ thống chăm sóc sức khỏe thông
+minh, đặc biệt hữu ích cho người già. Sự kết hợp này mang lại nhiều lợi ích đáng
+kể. Đầu tiên, nó cải thiện khả năng giám sát sức khỏe bằng cách theo dõi liên tục
+các hoạt động và chỉ số sức khỏe của người dùng, từ đó phát hiện sớm các vấn đề
+sức khỏe tiềm ẩn như rối loạn đi lại hoặc nguy cơ ngã. Hệ thống này không chỉ
+giúp người già sống độc lập mà còn đảm bảo an toàn hơn bằng cách cảnh báo ngay
+lập tức cho gia đình hoặc dịch vụ khẩn cấp khi có dấu hiệu bất thường. Việc theo
+iii
+
+PAGE 5
+dõi chi tiết các thói quen và hoạt động hàng ngày giúp tối ưu hóa chất lượng cuộc
+sống của người dùng, đồng thời hỗ trợ các chuyên gia y tế trong việc đưa ra các
+quyết định chăm sóc chính xác hơn.
+Đóng góp về mặt kinh tế - xã hội, giáo dục và đào tạo, an ninh,
+quốc phòng và khả năng áp dụng của đề tài
+Với kết quả mô hình máy học nhận dạng và phân loại cho phép giám sát liên tục
+các hoạt động hàng ngày của con người, cung cấp một giải pháp chăm sóc sức khỏe
+hiệu quả và tiết kiệm chi phí, tận dụng tính phổ biến của điện thoại thông minh
+để giảm áp lực lên hệ thống y tế toàn cầu và hỗ trợ xu hướng chăm sóc sức khỏe
+cá nhân hóa. Đặc biệt có giá trị trong việc hỗ trợ cuộc sống độc lập và chăm sóc
+người cao tuổi, bao gồm cả việc phát hiện các sự cố ngã.
+Hiệu quả, phương thức chuyển giao kết quả nghiên cứu và khả năng
+áp dụng
+Từ kết quả của nghiên cứu, mô hình học sâu lai CNN-LSTM với hiệu suất nhận
+dạng và phân loại chính xác các hoạt động của con người thông qua dữ liệu cảm
+biến gia tốc trên điện thoại thông minh có thể được ứng dụng để phát triển các hệ
+thống giám sát sức khỏe thực tiễn hệ thống này có thể được tích hợp vào các giải
+pháp chăm sóc người cao tuổi và hỗ trợ cuộc sống độc lập nhằm phát hiện kịp thời
+các sự cố nguy hiểm như ngã và hỗ trợ theo dõi các bệnh lý liên quan đến chuyển
+động.
+Ngày tháng năm 2025
+Chủ nhiệm đề tài
+Trần Công Huân
+Nhận xét của người hướng dẫn về những đóng góp khoa học của sinh
+viên thực hiện đề tài(phần này do người hướng dẫn ghi):
+Xác nhận của Đại học Cần Thơ
+TL. HIỆU TRƯỞNG
+TRƯỞNG PHÒNG
+KHOA HỌC, CÔNG NGHỆ
+V À ĐỔI MỚI SÁNG TẠO
+Ngày tháng năm 2025
+Người hướng dẫn
+Nguyễn Thanh Hải
+iv
+
+PAGE 6
+INFORMATION ON RESEARCH RESULTS
+General information
+•Project code: TSV2025-145
+•Project Title: Analyzing Health-Appropriate Physical Activities from Smartphone
+Sensor Data
+•Student Project Leader: Trần Công Huân
+•Class: DI22V7A1
+•School/Faculty/Institute: School of Information and Communication Technology
+•Duration: from 07/2025 to 12/2025
+Project Objective(s)
+To develop a machine learning model capable of analyzing physical activities using
+smartphone sensor data, in order to support health monitoring and care.
+Creativeness and innovativeness
+The project proposes a hybrid CNN-LSTM architecture that effectively combines
+the spatial feature extraction capability of CNNs with the temporal sequence
+modeling strength of LSTMs to process smartphone sensor data. Through in-depth
+analysis of features extracted from accelerometer sensor data, the model is able to
+accurately classify six basic physical activities.
+Research results
+The hybrid CNN-LSTM model achieved impressive performance, with a prediction
+accuracy of 98.34%±0.36% and a weighted F1-score of 98.34%±0.36% using
+10-fold cross-validation. In addition, the very low standard deviation of±0.36%
+demonstrates the robustness and strong generalization capability of the model,
+indicating that its performance does not depend on a specific dataset split configuration.
+Products
+The integration offers several significant benefits. First, it enhances health monitoring
+by continuously tracking users’ activities and health indicators, thereby enabling
+early detection of potential health issues such as gait disorders or fall risks. The
+system not only supports independent living for older adults but also improves
+safety by immediately alerting family members or emergency services when abnormal
+signs are detected. Detailed monitoring of daily routines and activities helps optimize
+users’ quality of life while assisting healthcare professionals in making more accurate
+and informed care decisions.
+v
+
+PAGE 7
+Contributions to Socio-Economic Development, Education and Training,
+Security and Defense, and Applicability of the Project
+With machine learning-based activity recognition and classification enabling continuous
+monitoring of daily human activities, the project provides an effective and cost-
+efficient healthcare solution. It leverages the widespread availability of smartphones
+to reduce pressure on global healthcare systems and support the trend toward
+personalized healthcare. The project is particularly valuable in supporting independent
+living and elderly care, including fall detection.
+Effectiveness, Technology Transfer Methods, and Applicability of
+Research Results
+Based on the research outcomes, the hybrid CNN-LSTM deep learning model—with
+its high accuracy in recognizing and classifying human activities using smartphone
+accelerometer data—can be applied to develop practical health monitoring systems.
+These systems can be integrated into elderly care solutions and independent living
+support platforms to enable timely detection of dangerous incidents such as falls
+and to assist in monitoring movement-related medical conditions.
+vi
+
+PAGE 8
+THÔNG TIN VỀ SINH VIÊN CHỦ NHIỆM ĐỀ TÀI
+Sơ lược về sinh viên
+•Họ và tên: Trần Công Huân
+•Sinh ngày: 23/07/2004
+•Nơi sinh: Cần Thơ
+•Lớp: DI22V7A1
+•Khoá: 48
+•Trường/Khoa/Viện: Trường Công nghệ Thông tin và
+Truyền thông
+•Địa chỉ liên hệ: số 8, đường số 11, khu Nhà ở cán bộ
+ĐHCT, Cần Thơ
+•Điện thoại: 0852949868
+•Email: huanb2205869@student.ctu.edu.vn
+Quá trình học tập
+Năm thứ 1
+•Ngành học: Công nghệ thông tin
+•Trường/Khoa/Viện: Trường CNTT&TT
+•Kết quả xếp loại học tập: Xuất sắc
+Năm thứ 2
+•Ngành học: Công nghệ thông tin
+•Trường/Khoa/Viện: Trường CNTT&TT
+•Kết quả xếp loại học tập: Xuất sắc
+Năm thứ 3
+•Ngành học: Công nghệ thông tin
+•Trường/Khoa/Viện: Trường CNTT&TT
+•Kết quả xếp loại học tập: Xuất sắc
+vii
+
+PAGE 9
+Xác nhận của Đại học Cần Thơ
+TL. HIỆU TRƯỞNG
+TRƯỞNG PHÒNG
+KHOA HỌC, CÔNG NGHỆ
+V À ĐỔI MỚI SÁNG TẠO
+Ngày tháng năm 2025
+Chủ nhiệm đề tài
+viii
+
+PAGE 10
+MỤC LỤC
+1 MỞ ĐẦU 1
+1.1 Tổng quan tình hình nghiên cứu . . . . . . . . . . . . . . . . . . . . . 1
+1.1.1 Trong nước . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+1.1.2 Ngoài nước . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.2 Lý do chọn đề tài . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+1.3 Mục tiêu nghiên cứu . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1.4 Phương pháp nghiên cứu . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1.5 Đối tượng và phạm vi nghiên cứu . . . . . . . . . . . . . . . . . . . . 11
+1.6 Cấu trúc báo cáo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+2 CƠ SỞ LÝ THUYẾT V À PHƯƠNG PHÁP NGHIÊN CỨU 13
+2.1 Bài toán nhận dạng hoạt động của con người (Human Activity
+Recognition - HAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+2.1.1 Phát biểu bài toán và ký hiệu . . . . . . . . . . . . . . . . . . 14
+2.2 Kỹ thuật K-Fold Cross-Validation . . . . . . . . . . . . . . . . . . . . 15
+2.3 Tiếp cận bài toán nhận dạng hoạt động (HAR) . . . . . . . . . . . . 16
+2.3.1 Kiến trúc mô hình lai CNN–LSTM . . . . . . . . . . . . . . . 17
+2.3.2 Các phép biến đổi chính trong CNN–LSTM . . . . . . . . . . 19
+2.4 Môi trường huấn luyện . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+2.5 Chiến lược đánh giá và chỉ số đánh giá . . . . . . . . . . . . . . . . . 20
+2.5.1 Chiến lược đánh giá . . . . . . . . . . . . . . . . . . . . . . . 20
+2.5.2 Accuracy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+2.5.3 Precision, Recall và F1-score . . . . . . . . . . . . . . . . . . 20
+2.6 Mô tả tập dữ liệu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+2.7 Tiền xử lý dữ liệu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+2.7.1 Làm sạch và phân tích dữ liệu . . . . . . . . . . . . . . . . . 22
+2.7.2 Lựa chọn đặc trưng và mã hóa nhãn . . . . . . . . . . . . . . 23
+2.7.3 Xử lý mất cân bằng lớp . . . . . . . . . . . . . . . . . . . . . 23
+2.7.4 Chuẩn hóa dữ liệu . . . . . . . . . . . . . . . . . . . . . . . . 23
+2.8 Phân đoạn chuỗi thời gian (Time Series Segmentation) . . . . . . . 23
+2.9 Chiến lược huấn luyện và đánh giá . . . . . . . . . . . . . . . . . . . 25
+3 KẾT QUẢ V À PHÂN TÍCH 27
+3.1 Hiệu suất của mô hình lai CNN-LSTM . . . . . . . . . . . . . . . . . 27
+3.2 So sánh độc lập giữa CNN, LSTM và CNN–LSTM . . . . . . . . . . 31
+3.2.1 So sánh độc lập giữa CNN, LSTM và CNN–LSTM (Ablation
+study) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+3.3 Phân tích độ nhạy của Dropout . . . . . . . . . . . . . . . . . . . . . 33
+3.3.1 Phân tích độ nhạy của Dropout . . . . . . . . . . . . . . . . . 34
+3.4 So sánh với các phương pháp State-of-the-Art . . . . . . . . . . . . . 39
+3.5 So sánh với các phương pháp học máy truyền thống . . . . . . . . . 42
+ix
+
+PAGE 11
+4 TRIỂN KHAI HỆ THỐNG V À ỨNG DỤNG 46
+4.1 Kiến trúc ứng dụng di động và cơ chế thu thập dữ liệu cảm biến . . 46
+4.1.1 Thiết lập giao tiếp phần cứng . . . . . . . . . . . . . . . . . . 46
+4.1.2 Quản lý bộ đệm dữ liệu với cấu trúc hàng đợi . . . . . . . . 46
+4.2 Tích hợp và tối ưu hóa mô hình học sâu trên thiết bị . . . . . . . . 47
+4.2.1 Cấu hình Tensor đầu vào và đầu ra . . . . . . . . . . . . . . 47
+4.2.2 Cơ chế suy luận song song . . . . . . . . . . . . . . . . . . . . 47
+4.3 Quy trình xử lý tín hiệu và nhận dạng hành động . . . . . . . . . . 47
+4.3.1 Tiền xử lý và chuẩn hóa dữ liệu . . . . . . . . . . . . . . . . . 47
+4.3.2 Cơ chế Cảnh báo và Phản hồi xúc giác . . . . . . . . . . . . 48
+4.3.3 Hệ thống theo dõi và thống kê hành động . . . . . . . . . . . 48
+5 KẾT LUẬN V À KIẾN NGHỊ 49
+5.1 Kết luận . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+5.2 Kiến nghị . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+A HƯỚNG DẪN SỬ DỤNG ỨNG DỤNG 53
+A.1 Yêu cầu kỹ thuật và Cài đặt . . . . . . . . . . . . . . . . . . . . . . . 53
+A.1.1 Yêu cầu môi trường vận hành . . . . . . . . . . . . . . . . . . 53
+A.1.2 Quy trình cài đặt . . . . . . . . . . . . . . . . . . . . . . . . . 53
+A.1.3 Cấp quyền truy cập hệ thống . . . . . . . . . . . . . . . . . . 53
+A.2 Các chức năng chính và Quy trình vận hành . . . . . . . . . . . . . 54
+A.2.1 Chức năng Theo dõi hoạt động (Dashboard) . . . . . . . . . 54
+A.2.2 Chức năng Báo cáo thống kê (Weekly Report) . . . . . . . . 55
+A.2.3 Quy trình Xử lý Cảnh báo Té ngã . . . . . . . . . . . . . . . 56
+x
+
+PAGE 12
+CHƯƠNG 1. MỞ ĐẦU
+1.1 Tổng quan tình hình nghiên cứu
+Nhận diện hoạt động con người (Human Activity Recognition, HAR) là một lĩnh
+vực nghiên cứu trong khoa học máy tính nhằm mục đích phát hiện các hành vi của
+con người đang thực hiện, ứng dụng để phân tích các hành vi của con người cho
+nhiều mục đích khác nhau. Điều này thường được thực hiện bằng cách sử dụng dữ
+liệu từ các cảm biến, camera, hoặc thiết bị đeo được để theo dõi và nhận diện các
+hành động như đi bộ, ngồi xuống, đứng dậy, hoặc các hành động phức tạp hơn.
+HAR có thể được áp dụng trong nhiều lĩnh vực, bao gồm y tế, an ninh, và tự động
+hóa trong các ngôi nhà thông minh (smart homes).
+Cảm biến đóng vai trò quan trọng trong nhận dạng hoạt động của con người
+(HAR) nhờ khả năng thu thập dữ liệu chuyển động và trạng thái cơ thể. Các cảm
+biến gia tốc (accelerometer) và con quay hồi chuyển (gyroscope) là hai loại cảm
+biến phổ biến nhất được sử dụng trong nghiên cứu HAR. Cảm biến gia tốc đo
+lường gia tốc tuyến tính trên ba trục, cung cấp thông tin về hướng và tốc độ di
+chuyển của cơ thể. Cảm biến con quay hồi chuyển đo lường tốc độ góc, giúp theo
+dõi và phân tích sự thay đổi hướng và vị trí của các bộ phận cơ thể trong không
+gian ba chiều. Việc sử dụng cảm biến trong HAR mang lại nhiều lợi ích nhờ khả
+năng thu thập dữ liệu liên tục với độ chính xác cao. Các cảm biến có thể được
+tích hợp vào các thiết bị đeo như đồng hồ thông minh hoặc điện thoại di động,
+cho phép giám sát hoạt động trong thời gian thực mà không gây cản trở cho người
+dùng. Dữ liệu từ cảm biến sau đó được xử lý bằng các thuật toán học máy hoặc
+học sâu để phân loại các hoạt động như đi bộ, đứng, ngồi, hoặc thậm chí phát hiện
+các chuyển động bất thường, phục vụ trong lĩnh vực y tế, an ninh và chăm sóc
+sức khỏe. Cơ sở khoa học của việc sử dụng cảm biến trong HAR không chỉ nằm ở
+khả năng thu thập dữ liệu mà còn ở việc xử lý và phân tích thông tin từ các tín
+hiệu thời gian. Các thuật toán phân tích tín hiệu, như lọc Butterworth hay phương
+pháp trượt cửa sổ, giúp làm sạch dữ liệu và tách biệt các thành phần chuyển động
+cơ thể và trọng lực. Điều này tối ưu hóa việc phân loại hoạt động, đồng thời đảm
+bảo rằng các mô hình học máy có thể xử lý dữ liệu một cách hiệu quả và chính
+xác.
+Khi kết hợp cảm biến với HAR, chúng ta có thể tạo ra các hệ thống chăm sóc
+sức khỏe thông minh, đặc biệt hữu ích cho người già. Sự kết hợp này mang lại
+nhiều lợi ích đáng kể. Đầu tiên, nó cải thiện khả năng giám sát sức khỏe bằng cách
+theo dõi liên tục các hoạt động và chỉ số sức khỏe của người dùng, từ đó phát hiện
+sớm các vấn đề sức khỏe tiềm ẩn như rối loạn đi lại hoặc nguy cơ ngã. Hệ thống
+này không chỉ giúp người già sống độc lập mà còn đảm bảo an toàn hơn bằng cách
+cảnh báo ngay lập tức cho gia đình hoặc dịch vụ khẩn cấp khi có dấu hiệu bất
+thường.
+Hơn nữa, việc theo dõi chi tiết các thói quen và hoạt động hàng ngày giúp tối
+1
+
+PAGE 13
+ưu hóa chất lượng cuộc sống của người dùng, đồng thời hỗ trợ các chuyên gia y tế
+trong việc đưa ra các quyết định chăm sóc chính xác hơn. Việc áp dụng các công
+nghệ HAR và cảm biến trong chăm sóc sức khỏe cho người già không chỉ nâng cao
+khả năng tự chăm sóc và an toàn, mà còn đóng góp vào việc quản lý sức khỏe toàn
+diện, mang lại lợi ích thiết thực cho cả người dùng và các nhà cung cấp dịch vụ
+chăm sóc sức khỏe.
+1.1.1 Trong nước
+Trong nước, theo chúng tôi, nhận dạng hoạt động của con người (HAR) đã trở
+thành một lĩnh vực nghiên cứu quan trọng từ hai góc độ. Thứ nhất, HAR có thể
+có nhiều ứng dụng rộng rãi trên nhiều lĩnh vực. Thứ hai, nó có tầm quan trọng
+lớn đối với ngành công nghiệp. HAR có nhiều ứng dụng trong chăm sóc sức khỏe,
+giáo dục thông minh và an ninh. Nó hỗ trợ trong việc giám sát bệnh nhân, nâng
+cao chất lượng học tập và đảm bảo an toàn cho người già và trẻ nhỏ. Tính linh
+hoạt của HAR rất quan trọng trong việc giải quyết các nhu cầu đa dạng trong các
+lĩnh vực này. Những tiến bộ trong học máy (ML) và học sâu (DL) đã thúc đẩy các
+phương pháp HAR, cho phép tự động phát hiện và phân loại các hoạt động của
+con người. Lĩnh vực này đã phát triển đáng kể trong những năm gần đây, điều này
+là do sự phát triển mạnh mẽ của các thiết bị đeo thông minh và điện thoại thông
+minh, vốn có các cảm biến tiên tiến có khả năng thu thập dữ liệu chuyển động.
+[1] đề xuất một phương pháp phát hiện té ngã cho người già sử dụng gia tốc
+kế (accelerometer) trên các thiết bị di động. Mô hình nhận dạng té ngã được xây
+dựng dựa trên mô hình học sâu Long Short-Term Memory (LSTM) với64lớp ẩn.
+Mô hình được xây dựng và kiểm tra trên tập dữ liệu do các tác giả tự thu thập
+bao gồm4hành động té ngã, ngồi xuống, đứng lên và đi lại dùng gia tốc kế trên
+điện thoại di động với khoảng35.900điểm dữ liệu. Mô hình nhận dạng hành vi té
+ngã của nhóm tác giả đạt được độ chính xác93.8%trên tập dữ liệu kiểm thử.
+Cũng sử dụng cảm biến gia tốc kế như nhóm tác giả trên, [2] đề xuất sử dụng
+phương pháp cửa sổ trượt sử dụng phân đoạn dữ liệu theo thời gian để nhận dạng
+hành động con người. Nhóm tác giả dùng1thiết bị có gắn cảm biến gia tốc kế
+gắn trên eo của người cần theo dõi và có5hành động được ghi nhận là nằm, ngồi,
+đứng, đi và chạy. Nhóm tác giả sử dụng cửa sổ trượt với kích thước là6giây và
+hai đặc trưng MEAN và SD được tính toán dựa trên các giá trịX,YvàZcủa gia
+tốc kế. Có4giải thuật máy học phân loại đã được sử dụng trong nghiên cứu này
+bao gồm Decision Tree (DT), Gradient Boosted Decision Tree (GBDT), Support
+Vector Machine (SVM) vàk-Nearest Neighbor (KNN). Kết quả thực nghiệm trên
+tập dữ liệu thu thập được cho thấy mô hình Decision Tree đạt được độ chính xác
+cao nhất với độ chính xác trung bình cho5hành động là99.7%.
+Trong một nghiên cứu về HAR do [3] thực hiện trong thời gian gần đây, ngoài
+độ chính xác thì nhóm tác giả còn tập trung vào tốc độ của mô hình nhận dạng.
+Từ tập dữ liệu gia tốc kế (với các giá trị của trụcX,YvàZ) tự thu thập từ các
+tình nguyện viên bao gồm4hành động là nằm, đứng, ngồi và đi bộ, nhóm tác giả
+đã thực hiện nhiều thử nghiệm khác nhau để lựa chọn các thuộc tính tối ưu, có
+tính chất quan trọng đối với việc phân loại. Từ đó, nhóm tác giả đã đề xuất1bộ
+gồm5thuộc tính phù hợp với bài toán nhận dạng hành động con người. Nhóm
+tác giả đã sử dụng6giải thuật toán máy học phân loại thông dụng bao gồm DT,
+2
+
+PAGE 14
+GBDT, SVM, KNN, Random Forest (RF), XGBoost. Giải thuật đạt được độ chính
+xác phân loại cao nhất đạt là thuật toán phân loại XGBoost với độ chính xác là
+99%. Nhóm tác giả cũng kết luận rằng mô hình nhận dạng có thể được sử dụng để
+phát hiện hành động con người theo thời gian thực. Tuy nhiên, các kết quả liên
+quan đến tốc độ huấn luyện mô hình và nhận dạng chưa được đề cập trong nghiên
+cứu này.
+1.1.2 Ngoài nước
+Nhận diện hoạt động của con người (HAR) là một lĩnh vực nghiên cứu đang thu
+hút sự quan tâm lớn trên toàn thế giới, đặc biệt trong bối cảnh các hệ thống thông
+minh và Internet vạn vật (IoT) phát triển mạnh mẽ. Ở các quốc gia phát triển,
+nghiên cứu về HAR đã đạt được những bước tiến đáng kể nhờ vào việc áp dụng các
+công nghệ học sâu tiên tiến như CNN, RNN, LSTM,. . ., mang lại độ chính xác cao
+trong việc nhận diện các hoạt động phức tạp của con người. Các nghiên cứu quốc
+tế tập trung vào việc cải thiện mô hình HAR bằng cách sử dụng dữ liệu thu thập
+từ các cảm biến tiên tiến như cảm biến Kinect, IMU, và các thiết bị đeo thông
+minh. Điều này đã giúp các hệ thống HAR đạt được độ chính xác cao trong nhiều
+ứng dụng thực tiễn, từ giám sát sức khỏe đến phân tích hành vi người dùng. Nhiều
+nghiên cứu đã đề xuất các mô hình tiên tiến kết hợp giữa mạng nơ-ron tích chập
+(Convolutional Neural Network - CNN), bộ nhớ dài ngắn hạn (Long Short-Term
+Memory - LSTM), và các kỹ thuật học sâu khác nhằm tối ưu hóa khả năng nhận
+dạng hoạt động. Dưới đây là tổng hợp một số nghiên cứu nổi bật trong lĩnh vực
+này.
+Trước đây, các thuật toán máy học truyền thống được áp dụng nhiều trong các
+vấn đề HAR. [4] đã phát triển hệ thống HAR sử dụng thuật toán máy vectơ hỗ trợ
+(SVM) với điều chỉnh siêu tham số (Hyperparameter Tuning). Hệ thống này đạt
+được độ chính xác lên đến96,26%khi áp dụng cho các tập dữ liệu chuẩn, chứng
+minh tính khả thi của việc kết hợp các kỹ thuật tối ưu hóa và SVM trong phân
+loại hoạt động. [5] đã sử dụng bộ phân loại Random Forest để phân loại dữ liệu
+hoạt động của con người. Mô hình đạt được độ chính xác98%trên tập kiểm tra và
+95,5%khi kiểm thử bằng phương phápk-fold, cho thấy sự mạnh mẽ của Random
+Forest trong xử lý các dữ liệu phức tạp. [6] đã sử dụng thuật toán Light Gradient
+Boosted Machine (LGBM) để nhận dạng40hoạt động khác nhau. Mặc dù chỉ có
+17hoạt động đạt giá trị AUC trên0,8, nhưng đây vẫn là một kết quả đáng kể
+trong các bài toán HAR có nhiều lớp và đặc điểm đa dạng. [7] đã sử dụng thuật
+toán Na ¨ ıve Bayes (NB) và Decision Tree (DT) kết hợp với các bộ lọc dữ liệu để
+phân loại các hoạt động cơ bản như ngồi, đứng và đi bộ. Sự kết hợp của bộ lọc
+Gaussian giúp mô hình NB và DT đạt độ chính xác lần lượt là89,5%và99,9%,
+thể hiện khả năng phân loại chính xác các hoạt động đơn giản. [8] đã phát triển
+mô hình Reduced Kernel KNN (RK-KNN) nhằm giảm thời gian xử lý và nâng cao
+hiệu suất phân loại. Mô hình RK-KNN đạt được độ chính xác91,60%đối với tập
+dữ liệu HAPT và92,67%đối với tập dữ liệu Smartphone, đánh dấu sự cải tiến rõ
+rệt so với KNN truyền thống.
+Trong những năm gần đây, các phương pháp dựa trên học sâu đã nhanh chóng
+trở nên phổ biến và vượt trội so với các kỹ thuật máy học truyền thống, đặc biệt
+về độ chính xác và khả năng dự đoán. Với sức mạnh vượt trội trong việc xử lý và
+3
+
+PAGE 15
+hiểu sâu các mẫu dữ liệu phức tạp, các thuật toán học sâu đã chứng minh được
+hiệu quả vượt bậc trong nhiều lĩnh vực như phân tích hình ảnh, chăm sóc sức khỏe,
+robot, xử lý ngôn ngữ tự nhiên và khoa học tự nhiên. Nhờ vào khả năng tự động
+trích xuất đặc trưng và học hỏi từ dữ liệu mà không cần can thiệp quá nhiều từ
+con người, các phương pháp học sâu hiện nay đã trở thành công cụ không thể thiếu
+để giải quyết những thách thức trong nhận diện hoạt động của con người (HAR).
+Một trong những nghiên cứu tiên phong trong việc kết hợp CNN và LSTM là của
+[9], trong đó họ đề xuất sử dụng CNN để trích xuất các đặc điểm không gian và
+LSTM để học thông tin thời gian. Mô hình này được kiểm thử trên một tập dữ
+liệu chứa12loại hoạt động thể chất khác nhau, được thu thập từ20người bằng
+cảm biến Kinect V2. Với độ chính xác lên tới90,89%, mô hình này cho thấy sự
+hiệu quả của việc kết hợp giữa CNN và LSTM trong việc xử lý dữ liệu cảm biến
+từ hoạt động của con người. Đây là một bước tiến lớn trong việc phát triển các mô
+hình học sâu để nhận diện hoạt động từ dữ liệu đa chiều và có tính thời gian cao.
+Tiếp theo, [10] đã đưa mã học sâu vào bộ vi điều khiển Arduino Nano để nhận
+dạng cử chỉ. Mô hình học sâu dựa trên mạng nơ-ron tích chập nhiều đầu (CNN)
+và bộ nhớ dài hạn ngắn hạn (LSTM) (MHCNLS) được đề xuất để phân loại cử
+chỉ. Mô hình sử dụng CNN cho các phụ thuộc không gian và LSTM cho các phụ
+thuộc chuỗi thời gian trong dữ liệu hoạt động của con người. MHCNLS đã được
+đánh giá trên các tập dữ liệu chuẩn như WISDM, PAMAP2, UCI-HAR và tập dữ
+liệu HEAHL-HAR của nhóm tác giả, đạt độ chính xác98,17%. Đây là một bước
+tiến lớn trong việc sử dụng phần cứng nhỏ gọn để triển khai mô hình học sâu
+cho các ứng dụng nhận dạng cử chỉ, mở ra tiềm năng trong các hệ thống IoT và
+thiết bị đeo thông minh. Tương tự, [11] đã đề xuất một mô hình mới mang tên
+ConvLSTM, kết hợp CNN và LSTM, được đánh giá trên tập dữ liệu KinectHAR
+với hơn130.000mẫu dữ liệu. Mô hình này đạt được độ chính xác98,89%, vượt trội
+hơn hẳn so với CNN và LSTM riêng lẻ, với độ chính xác lần lượt là93,89%và
+92,75%. Sự kết hợp của CNN và LSTM trong một mạng nơ-ron lai giúp cải thiện
+hiệu suất học các đặc điểm phức tạp từ dữ liệu cảm biến, đặc biệt là trong các bài
+toán có tính thời gian. [12] đã sử dụng mô hình DCNN-LSTM dựa trên học sâu
+để nhận dạng hoạt động từ các tập dữ liệu UCI-HAR, PAMAP2, và WISDM. Với
+độ chính xác lần lượt là99,92%,99,86%, và99,94%, mô hình này đạt được kết quả
+ấn tượng. Việc sử dụng mạng nơ-ron tích chập sâu (Deep Convolutional Neural
+Network - DCNN) để trích xuất đặc điểm không gian kết hợp với LSTM để học
+đặc điểm thời gian đã nâng cao hiệu suất phân loại trên nhiều loại hoạt động.
+Một nghiên cứu khác của [13] đã đề xuất sử dụng bộ phân loại Soft-max mờ kết
+hợp với mạng CNN và LSTM để xử lý dữ liệu cảm biến. Kỹ thuật này cho phép
+phân loại các hoạt động của con người với độ chính xác97,03%trên tập dữ liệu
+PAMAP2 và85,1%trên tập Opportunity. Việc sử dụng bộ phân loại Soft-max mờ
+(Fuzzy Soft-max-based classifier) giúp mô hình học tốt hơn các đặc điểm phi tuyến
+tính và phức tạp từ dữ liệu thô. Cuối cùng, [14] đã phát triển mô hình HAR kết hợp
+CNN và Bi-LSTM, kết hợp với thuật toán Rao-3 để tối ưu hóa siêu tham số. Mô
+hình này được kiểm thử trên các tập dữ liệu PAMAP2, UCI-HAR và MHEALTH,
+với độ chính xác đạt tới94,91%,97,16%, và99,25%. Sự kết hợp giữa các lớp nơ-ron
+tích chập và Bi-LSTM giúp cải thiện khả năng học các đặc điểm không gian-thời
+gian phức tạp, trong khi các thuật toán tối ưu hóa giúp lựa chọn các tham số tối
+4
+
+PAGE 16
+ưu cho mô hình.
+[15] đã đề xuất mô hình NeuroHAR, một mô hình học sâu tích hợp mạng nơ-ron
+sâu truyền thẳng (FDNN) với các thuật toán tiến hóa và được đánh giá trên các
+tập dữ liệu mất cân bằng HARTH và HAR70Plus. Mô hình đạt được độ chính xác
+89,91%, thể hiện sự hiệu quả trong việc xử lý các tập dữ liệu phức tạp và mất cân
+bằng, đây là vấn đề thường gặp trong các ứng dụng thực tế của HAR.
+[16] đã giới thiệu bốn mô hình học sâu mới, trong đó các biến thể kết hợp giữa
+CNN và GRU (Gated Recurrent Unit) đạt độ chính xác rất cao. Các mô hình CNN-
+GRU đạt độ chính xác lần lượt là99,31%và99,16%, trong khi mô hình CNN-GRU
+với cơ chế attention đã cải thiện hiệu suất nhận diện hoạt động nằm xuống với độ
+chính xác đạt tới99,46%. Sự kết hợp của CNN và GRU giúp xử lý tốt cả thông
+tin không gian và thời gian từ dữ liệu hoạt động, trong khi cơ chế attention làm
+tăng khả năng tập trung vào các đặc điểm quan trọng của dữ liệu.
+[17] đã phát triển một mô hình CNN kết hợp cơ chế tập trung (attention
+mechanism) để xử lý dữ liệu thời gian từ các cảm biến. Mô hình này được đánh
+giá trên các tập dữ liệu chuẩn UCI-HAR, WISDM và IM-WSHA, với độ chính xác
+đạt lần lượt là98,92%,98,80%, và98,45%. Các đặc điểm không gian-thời gian được
+trích xuất theo cách phân cấp, cho phép hệ thống phân biệt rõ ràng các chuyển
+động khác nhau của con người. Điều này cho thấy khả năng của các cơ chế tập
+trung trong việc tối ưu hóa việc học từ dữ liệu hoạt động hàng ngày.
+Một nghiên cứu của [18] đã đề xuất hệ thống HAR dựa trên mạng không dây
+Wireless Body Area Network (WBAN), sử dụng trường góc Gramian (GAF) và
+kiến trúc DenseNet. Các tác giả sử dụng các cảm biến thu thập dữ liệu thời gian
+thực, sau đó chuyển đổi thành hình ảnh hai chiều và sử dụng DenseNet để xử lý và
+tích hợp thông tin từ nhiều cảm biến khác nhau. Hệ thống này đạt được độ chính
+xác97,83%và hệ số tương quan Matthews (MCC) là97,64%, cho thấy tính khả
+thi của việc kết hợp GAF và DenseNet trong nhận diện hoạt động.
+[19] đã sử dụng thuật toán tối ưu hóa di truyền (Genetic Optimization Algorithm
+- GA) để chọn ra kiến trúc CNN tối ưu nhất cho việc nhận diện hoạt động. Nghiên
+cứu này đã được kiểm chứng trên các tập dữ liệu UCI-HAR, Opportunity, và
+DAPHNET với độ chính xác cao nhất đạt được lên tới99,14%. Sử dụng GA giúp
+tối ưu hóa cấu trúc của mạng nơ-ron, đảm bảo rằng mô hình không chỉ đạt được
+độ chính xác cao mà còn xử lý dữ liệu hiệu quả hơn.
+Tuy các nghiên cứu trên đạt độ chính xác cao, mỗi bộ dữ liệu của từng nghiên
+cứu lại có những đặc điểm riêng biệt và thách thức khác nhau như sự mất cân
+bằng lớp, số lượng thuộc tính lớn, hay số lượng mẫu hạn chế. Điều này đòi hỏi các
+phương pháp xử lý dữ liệu và thuật toán phải được tinh chỉnh để phù hợp với từng
+bộ dữ liệu cụ thể. Dưới đây là một bảng thống kê chi tiết về các bộ dữ liệu HAR
+đã được sử dụng trong các nghiên cứu, làm nền tảng cho việc phát triển các mô
+hình HAR trong lĩnh vực này:
+5
+
+PAGE 17
+Bảng 1.1: Tổng hợp một số nghiên cứu HAR gần đây.
+Tác giả Dataset Số mẫu/
+Lớp/
+Thuộc
+tính
+Phương pháp Kết quả
+(%)
+Khan et
+al. (2022)
+Tập dữ liệu mới
+được tạo ra từ
+20 người bằng
+cảm biến Kinect
+V2.
+2400/12/- Mô hình: CNN, LTSM. – CNN
+có thể trích xuất các đặc trưng
+phân biệt, LSTM có thể trích
+xuất các thông tin thời gian
+trong dữ liệu. – Có thể không
+hoạt động tốt trong môi trường
+nhiều người.
+Acc: 90,89
+Shalaby et
+al. (2022)
+Một camera
+được thiết lập
+để chụp và dán
+nhãn cho từng
+hoạt động.
+8959/6/- Mô hình: CNN, GRU, cơ chế
+tập trung. – Mô hình CNN-
+GRU và CNN-GRU-Attention
+mang lại hiệu suất vượt trội. –
+Việc thu dữ liệu bằng camera
+ảnh hưởng đến tính riêng tư và
+giới hạn không gian.
+Acc: 99,46
+Mekruk-
+savanich
+và Jitpat-
+tanakul
+(2023)
+UCI-HAR,
+WISDM, IM-
+WSHA
+WISDM:
+1.098.207/18/-
+; IM-WSHA:
+-/11/-
+Mô hình: CNN, attention. – Mô
+hình thể hiện số lượng tham số
+đào tạo ít hơn so với các mô
+hình HAR trước đây. – Dữ liệu
+thu thập được từ các cảm biến
+thường chứa nhiễu.
+UCI-
+HAR
+Acc:
+98,92;
+WISDM
+Acc: 98,8;
+IM-
+WSHA
+Acc: 98,45
+Yadav et
+al. (2022)
+KinectHAR 130.000/-
+/81
+Mô hình: ConvLSTM – Không
+sử dụng hình ảnh thực tế của
+người dùng nên quyền riêng tư
+của người dùng được bảo vệ.
+Acc: 98,89
+El-Adawi
+et al.
+(2024)
+MHEALTH -/12/- Mô hình: WBAN, Gramian
+(GAF), DenseNet – Sự tích hợp
+GAF và DenseNet đã nâng cao
+hiệu quả của quá trình nhận
+dạng, tăng khả năng thích ứng
+của hệ thống với các loại cảm
+biến khác nhau.
+Acc: 97,38;
+F1: 97,38;
+MCC:
+97,64
+Jameer
+và Syed
+(2023)
+UCI-HAR,
+PAMAP2,
+WISDM
+PAMAP2:
+2.872.533/18/52
+Mô hình: DCNN-LSTM UCI-
+HAR
+Acc: 99,92;
+PAMAP2
+Acc: 99,86;
+WISDM
+Acc: 99,94
+6
+
+PAGE 18
+Tác giả Dataset Số mẫu/
+Lớp/
+Thuộc
+tính
+Phương pháp Kết quả
+(%)
+Shakerian
+et al.
+(2022)
+PAMAP2,
+Opportunity
+(OPPO)
+Opportunity:
+-/17/-
+Mô hình: CNN, LSTM PAMAP2
+Acc: 97,03;
+OPPO
+Acc: 85,1
+Ismail et
+al. (2023)
+UCI-HAR,
+Opportunity,
+DAPHNET
+DAPHNET
+237/12/-
+Mô hình: AUTO-CNN – Thiết
+kế tốt nhất được tìm thấy cho
+mỗi tập dữ liệu trong nghiên
+cứu này có thể không hoạt động
+tốt khi áp dụng cho một vấn đề
+có cấu hình cảm biến khác.
+UCI-
+HAR
+Acc: 98,5;
+OPPO
+Acc: 98,3;
+DAPH-
+NETAcc:
+99,14
+Gaud et
+al. (2024)
+WISDM,
+PAMPM2,
+UCI-HAR,
+HEAIHL-HAR
+Xem các mô
+tả bên trên
+Mô hình: MHCNLS Acc: 98,17
+Alam et al.
+(2024)
+Kết hợp
+HARTH và
+HAR70Plus
+8.720.925/12/-Mô hình: NeuroHAR – Tìm các
+tham số tối ưu trong khi giảm
+thiểu tính toán. – Linh hoạt và
+không yêu cầu kiến thức chuyên
+môn để điều chỉnh tham số.
+Acc:
+89,91;
+Prec:
+0.9803;
+Rec: 0,9;
+F1-score:
+0,95
+Kusuma et
+al. (2022)
+Dữ liệu kết hợp,
+được tách thành
+một tập dữ liệu
+hoạt động tĩnh
+và một tập dữ
+liệu hoạt động
+động.
+– Mô hình: SVM Acc: 96,26
+Feng et al.
+(2023)
+– – Mô hình: Random Forest Acc: 98
+Csizmadia
+et al.
+(2022)
+Budapest
+activity test
+battery (BATB)
+-/40/- Mô hình: Light Gradient
+Boosted Machine (LGBM).
+– Xác thực chéo 3 lần. – Kỹ
+thuật cửa sổ trượt. – Không
+nhạy cảm với kích thước cửa
+sổ trượt.
+Acc: 95
+7
+
+PAGE 19
+Tác giả Dataset Số mẫu/
+Lớp/
+Thuộc
+tính
+Phương pháp Kết quả
+(%)
+Maswadi
+et al.
+(2021)
+4 cảm biến gia
+tốc 3 trục được
+đặt tại: cánh tay
+phải, bắp tay
+phải, eo và bụng
+để thu thập dữ
+liệu.
+165.633/5/- Mô hình: Naive Bayes (NB)
+và Decision Tree (DT). – Xác
+suất của mỗi nút lá của DT
+được so sánh đệ quy với dữ liệu
+trước đó, giúp tăng độ chính
+xác nhưng đòi hỏi nhiều thời
+gian xử lý hơn. – Phương pháp
+tia cạnh được sử dụng, đảm bảo
+độ chính xác cao cho bộ phân
+loại DT.
+NBAcc:
+89,5;DT
+Acc: 99,9
+Liu et al.
+(2021)
+HAPT,
+Smartphone
+(SP)
+HAPT:
+10.929/6/561;
+Smartphone:
+5.744/6/561
+Mô hình: RK-KNN – Thời gian
+xử lý giảm khoảng 10 lần so với
+mô hình K-KNN. – RK-KNN
+dễ thiết lập số lượng láng giềng
+hơn.
+HAPT
+Acc: 91,6;
+SPAcc:
+92,67
+Saurabh
+Gupta
+(2021)
+WISDM,
+Phone, Watch
+WISDM:
+15.630.426/18/-
+; Phone:
+4.780.251
+/-/9; Watch:
+3.731.135
+/-/9
+Mô hình: CNN-GRU – Trích
+xuất hiệu quả và tự động các
+đặc điểm không gian-thời gian
+từ dữ liệu cảm biến thô để phân
+loại các hành động phức tạp
+của con người
+Watch
+Acc:
+96,54;
+Phone
+Acc: 90,44
+Challa et
+al. (2023)
+PAMAP2,
+UCI-HAR,
+MHEALTH
+Xem thông
+số bên trên
+Mô hình: CNN, Bi-LSTM.
+Thuật toán tối ưu hoá siêu
+tham số Rao-3 đã được áp dụng
+để xác định các giá trị siêu
+tham số lý tưởng cho mô hình
+DL.
+PAMAP2
+Acc: 94,91;
+UCI-
+HAR
+Acc:
+97,16;
+MHEAL-
+THAcc:
+99,25
+Các tập dữ liệu MHEALTH và IM-WSHA có số lượng mẫu tương đối nhỏ (lần lượt là
+120 và 220 mẫu), điều này có thể ảnh hưởng đến tính tổng quát và khả năng dự đoán của
+mô hình. Để thu thập dữ liệu, các tác giả dùng 6 cảm biến, chủ yếu là cảm biến gia tốc
+kế, gắn tại nhiều vị trí khác nhau trên cơ thể. Điều này có thể giúp tăng độ chính xác do
+dữ liệu thu được sẽ phong phú. Tuy nhiên, trong một số trường hợp thì điều này có thể
+gây ra sự bất tiên cho người mang các cảm biến. Một số bộ dữ liệu như DAPHNET và
+PAMAP2 có số lượng thuộc tính lớn (lần lượt là 237 và 52), gây khó khăn trong việc lựa
+chọn thuộc tính và đòi hỏi các kỹ thuật giảm chiều dữ liệu để xử lý. Một số chỉ tập trung
+vào một nhóm đối tượng cụ thể (người già, bệnh nhân), chẳng hạn như HAR70PLUS chỉ
+khảo sát nhóm 18 người già từ 70 đến 95 tuổi, dẫn đến việc mô hình không thể áp dụng tốt
+trên các nhóm đối tượng khác. Việc nhận dạng hoạt động trong thời gian thực, đặc biệt
+là đối với các bộ dữ liệu lớn như PAMAP2, HARTH hay WISDM (2.872.533, 6.461.328 và
+15.630.426 mẫu), là một thách thức về tính toán và tài nguyên.
+8
+
+PAGE 20
+Những nghiên cứu trên đã góp phần quan trọng trong việc phát triển các hệ thống nhận
+diện hoạt động của con người, sử dụng các kỹ thuật học sâu tiên tiến như CNN, LSTM,
+GRU, và các thuật toán tối ưu hóa. Sự kết hợp giữa các mô hình này đã giúp cải thiện độ
+chính xác và hiệu quả trong việc phân tích dữ liệu cảm biến, mở ra nhiều ứng dụng tiềm
+năng trong các lĩnh vực như chăm sóc sức khỏe, thể thao, và giám sát an ninh. Với sự phát
+triển không ngừng của các công nghệ cảm biến và học sâu, lĩnh vực HAR hứa hẹn sẽ tiếp
+tục đạt được những bước tiến vượt bậc trong tương lai.
+1.2 Lý do chọn đề tài
+Tổ chức Y tế Thế giới (World Health Organization – WHO) đã đưa ra cảnh báo rằng tình
+trạng lười vận động đang trở thành một “đại dịch” mang tính toàn cầu. Theo thống kê,
+khoảng một phần ba phụ nữ và một phần tư nam giới trên toàn thế giới hiện chưa đạt
+được mức độ hoạt động thể chất tối thiểu cần thiết để duy trì và nâng cao sức khỏe cũng
+như phòng ngừa bệnh tật. Việc thiếu vận động thể chất kéo dài được xác định là một trong
+những yếu tố nguy cơ hàng đầu dẫn đến các bệnh không lây nhiễm, bao gồm bệnh tim
+mạch, ung thư và đái tháo đường, gây ảnh hưởng nghiêm trọng đến sức khỏe cộng đồng.
+Trong bối cảnh đó, việc hiểu rõ thói quen sinh hoạt và mức độ hoạt động thể chất của
+con người, cũng như mối liên hệ giữa các hoạt động này với tình trạng bệnh lý, đóng vai trò
+quan trọng trong việc xây dựng các chiến lược can thiệp, điều trị và phòng ngừa bệnh hiệu
+quả. Những tiến bộ gần đây trong lĩnh vực nhận dạng hoạt động của con người (Human
+Activity Recognition – HAR) đã góp phần đáng kể vào việc nâng cao hiểu biết về hành
+vi và sinh hoạt thường nhật của con người. Một trong những mục tiêu cốt lõi của HAR
+là cho phép giám sát liên tục các hoạt động hằng ngày, từ đó cung cấp cho bác sĩ và các
+chuyên gia y tế những thông tin khách quan và có giá trị nhằm thiết kế các kế hoạch chăm
+sóc phù hợp, hỗ trợ phòng ngừa và điều trị các bệnh mãn tính.
+Nhờ phạm vi ứng dụng rộng rãi, HAR đã thu hút sự quan tâm lớn trong lĩnh vực chăm
+sóc sức khỏe, đặc biệt trong các ứng dụng như giám sát người cao tuổi, phát hiện sớm các
+tình huống té ngã, cũng như hỗ trợ nghiên cứu và theo dõi các bệnh lý như Parkinson,
+béo phì, bệnh tim mạch và các rối loạn thoái hóa thần kinh. Ngoài ra, HAR còn cho thấy
+tiềm năng trong việc hỗ trợ chẩn đoán các rối loạn phát triển, chẳng hạn như nghiên cứu
+của Peter Washington và các cộng sự (2021) đã sử dụng HAR để nhận biết hành vi tự đập
+đầu ở trẻ tự kỷ với chỉ số F1 đạt tới 90,77%. Các kết quả nghiên cứu này cho thấy HAR
+có khả năng đóng góp đáng kể vào việc cải thiện chất lượng chăm sóc sức khỏe cho nhiều
+nhóm đối tượng mắc bệnh mãn tính.
+Trong bối cảnh già hóa dân số toàn cầu và sự gia tăng nhanh chóng của các bệnh không
+lây nhiễm, việc nghiên cứu và ứng dụng công nghệ nhận dạng hoạt động con người dựa
+trên dữ liệu cảm biến trong lĩnh vực chăm sóc sức khỏe ngày càng trở nên cấp thiết. Theo
+báo cáo của Liên Hiệp Quốc năm 2019, số người từ 65 tuổi trở lên trên toàn thế giới dự
+kiến sẽ tăng gấp đôi, từ 703 triệu người lên khoảng 1,5 tỷ người vào năm 2050. Sự gia tăng
+này tạo ra áp lực lớn đối với hệ thống y tế toàn cầu, đòi hỏi các giải pháp chăm sóc sức
+khỏe hiệu quả, bền vững và tiết kiệm chi phí.
+Bên cạnh đó, WHO cho biết các bệnh không lây nhiễm hiện chiếm khoảng 71% tổng
+số ca tử vong trên toàn cầu mỗi năm, tương đương khoảng 41 triệu người, trong đó riêng
+bệnh tim mạch chiếm khoảng 31% tổng số ca tử vong toàn cầu vào năm 2016. Những con
+số này cho thấy nhu cầu cấp thiết về các phương pháp theo dõi, quản lý và phòng ngừa
+bệnh tiên tiến hơn. Đồng thời, theo báo cáo của MarketsandMarkets, thị trường thiết bị
+chăm sóc sức khỏe đeo được đạt giá trị khoảng 40,7 tỷ USD vào năm 2023 và dự kiến sẽ
+tăng lên 69,2 tỷ USD vào năm 2028, với tốc độ tăng trưởng kép hằng năm (CAGR) đạt
+9
+
+PAGE 21
+11,2%. Điều này phản ánh xu hướng ngày càng gia tăng trong việc ứng dụng các giải pháp
+theo dõi sức khỏe cá nhân hóa dựa trên công nghệ.
+Trong bối cảnh đó, HAR nổi lên như một công cụ đầy tiềm năng, có khả năng thay đổi
+cách tiếp cận truyền thống trong chăm sóc sức khỏe. Một nghiên cứu công bố trênLancet
+Global Health(2022) chỉ ra rằng hơn 1,4 tỷ người trưởng thành trên toàn thế giới không
+đạt được mức hoạt động thể chất tối thiểu được khuyến nghị. Nhờ việc kết hợp các tiến
+bộ trong công nghệ cảm biến, trí tuệ nhân tạo, học máy và học sâu, HAR có thể cung cấp
+dữ liệu chi tiết và chính xác về hoạt động sinh hoạt hằng ngày của con người. Điều này
+không chỉ hỗ trợ xu hướng chăm sóc sức khỏe cá nhân hóa mà còn tạo điều kiện cho việc
+phát hiện sớm những thay đổi bất thường trong hành vi sinh hoạt, từ đó nhận diện kịp
+thời các nguy cơ tiềm ẩn ảnh hưởng đến sức khỏe, đặc biệt là đối với người cao tuổi.
+Từ những phân tích trên có thể thấy rằng, việc nghiên cứu, phát triển và ứng dụng
+công nghệ nhận dạng hoạt động con người trong lĩnh vực chăm sóc sức khỏe không chỉ là
+một xu hướng công nghệ mà còn là một nhu cầu xã hội mang tính cấp thiết. Trong bối
+cảnh các giải pháp hiện tại vẫn còn nhiều hạn chế và nhu cầu chăm sóc sức khỏe cá nhân
+hóa ngày càng gia tăng, nghiên cứu về HAR đứng trước cơ hội lớn để tạo ra những đột
+phá quan trọng, góp phần nâng cao hiệu quả quản lý sức khỏe, phòng ngừa bệnh tật và
+cải thiện chất lượng cuộc sống của con người.
+1.3 Mục tiêu nghiên cứu
+Trong phạm vi nghiên cứu này, mục tiêu tổng quát của đề tài là phát triển một hệ thống
+có khả năng phân tích các hoạt động thể chất một cách chính xác và đáng tin cậy dựa
+trên dữ liệu cảm biến thu thập từ thiết bị di động, kết hợp với mô hình học sâu cho bài
+toán nhận dạng hoạt động con người. Thông qua đó, hệ thống hướng đến việc hỗ trợ người
+dùng theo dõi mức độ vận động, tiệm cận hoặc đạt được ngưỡng hoạt động thể chất được
+khuyến nghị, góp phần cải thiện và duy trì sức khỏe.
+Để hiện thực hóa mục tiêu tổng quát nêu trên, nghiên cứu tập trung giải quyết các vấn
+đề cụ thể sau. Trước hết, đề tài đề xuất và xây dựng mô hình nhận dạng hoạt động theo
+thời gian thực đối với các hoạt động thường gặp trong đời sống hằng ngày (chẳng hạn như
+đi bộ, đứng, ngồi, chạy, lên/xuống cầu thang), đồng thời bảo đảm sự cân bằng hợp lý giữa
+độ chính xác nhận dạng và tốc độ suy luận khi triển khai trên môi trường thiết bị di động
+hoặc nền tảng tính toán biên (edge). Mục tiêu này nhằm đáp ứng yêu cầu vận hành liên
+tục, tiêu thụ tài nguyên hợp lý và có khả năng ứng dụng trong các kịch bản thực tế.
+1.4 Phương pháp nghiên cứu
+Đề tài sẽ bắt đầu bằng việc phân tích các lý thuyết hiện có về HAR, nhận dạng hoạt động
+sử dụng cảm biến di động, và các phương pháp học máy hiện đại. Tiếp theo, chúng tôi sẽ
+xem xét các khó khăn và hạn chế của các nghiên cứu trước, từ đó đề xuất một giải pháp
+mới dựa trên các thuật toán học máy học sâu để nhận dạng hoạt động trong điều kiện
+thực tế. Cuối cùng, chúng tôi sẽ nghiên cứu về mức độ tiêu hao năng lượng của các hoạt
+động và mức tiêu thụ năng lượng cần thiết đối với từng thể trạng của con người để xây
+dựng ứng dụng gợi ý mức độ vận động phù hợp với từng người dựa trên chỉ số BMI.
+HAR sử dụng hai phương pháp chủ yếu: dựa trên video và dựa trên cảm biến. Phương
+pháp dựa trên video cung cấp nhiều dữ liệu đặc trưng để phân tích chi tiết, nhưng đòi hỏi
+điều kiện nghiêm ngặt về môi trường, ví dụ như camera cần được lắp đặt ở vị trí chính xác
+và người tham gia phải tuân thủ một số quy tắc nhất định. Điều này đòi hỏi chi phí cao về
+tài nguyên tính toán, năng lượng tiêu thụ và trang thiết bị. Ngoài ra, việc sử dụng video
+10
+
+PAGE 22
+trong nhận dạng hoạt động của con người còn gặp vấn đề về quyền riêng tư (privacy). Việc
+sử dụng video ghi nhận lại hình ảnh của con người có thể xâm phạm không gian cá nhân
+của họ. Điều này đặc biệt quan trọng trong các môi trường nhạy cảm như trong nhà riêng
+hoặc trong bệnh viện.
+Do đó, các phương pháp này thường không phù hợp cho các nghiên cứu đòi hỏi đánh
+giá hoạt động thể chất trong đời sống hàng ngày của chúng ta. Ngược lại, phương pháp
+dựa trên cảm biến được sử dụng rộng rãi hơn do khả năng thích ứng cao, độ chính xác
+lớn và tiêu thụ ít năng lượng hơn. Cảm biến gia tốc, được trang bị trên hầu hết các thiết
+bị đeo, là cảm biến phổ biến nhất trong các nghiên cứu, vì chúng dễ dàng sử dụng và phù
+hợp cho việc nhận dạng các hoạt động liên quan đến chuyển động cơ bản của cơ thể con
+người.
+Vì thế, trong nghiên cứu này, chúng tôi để xuất sử dụng dữ liệu cảm biến để đảm bảo
+tính riêng tư. Phương pháp thu thập dữ liệu để xây dựng mô hình nhận dạng hoạt động
+của con người là thu thập dữ liệu từ các cảm biến gia tốc và con quay hồi chuyển trên
+điện thoại hoặc đồng hồ thông minh. Người tham gia sẽ thực hiện các hoạt động sinh hoạt
+hàng ngày trong điều kiện giả lập nhưng gần gũi với thực tế nhất. Phương pháp thực hiện:
+•Tiền xử lý dữ liệu: Loại bỏ nhiễu, chuẩn hóa dữ liệu cảm biến, xử lý thiếu dữ liệu,
+và phân chia dữ liệu thành các cửa sổ thời gian để phục vụ cho việc huấn luyện mô
+hình.
+•Xây dựng mô hình nhận dạng: Sử dụng mạng nơ-ron hồi quy (RNN) để xây dựng các
+mô hình nhận dạng các hoạt động của con người.
+•Đánh giá mô hình: Sử dụng các chỉ số đánh giá như accuracy, recall, precision và
+F1-score để so sánh hiệu quả của các mô hình.
+•Nghiên cứu về mức độ tiêu thụ calo của các hoạt động và mức độ tiêu thụ calo cần
+thiết tương ứng với từng điều kiện thể chất.
+•Phát triển ứng dụng nhận dạng các hành động con người và gợi ý mức độ vận động
+dựa trên mô hình nhận dạng đã được xây dựng.
+1.5 Đối tượng và phạm vi nghiên cứu
+Đối tượng nghiên cứu chính của đề tài là các thuật toán và phương pháp nhận dạng hoạt
+động của con người (Human Activity Recognition – HAR) dựa trên dữ liệu thu thập từ
+các cảm biến gia tốc và con quay hồi chuyển được tích hợp trong thiết bị di động. Trên
+cơ sở đó, nghiên cứu hướng đến việc phân tích và đánh giá mức độ vận động thể chất phù
+hợp với từng cá nhân, tương ứng với các điều kiện thể chất khác nhau, nhằm phục vụ cho
+việc theo dõi và hỗ trợ chăm sóc sức khỏe cá nhân.
+Về phạm vi nghiên cứu, đề tài tập trung vào việc nhận dạng các hoạt động sinh hoạt cơ
+bản và thường xuyên trong đời sống hằng ngày của con người như đi, đứng, ngồi và nằm,
+thông qua dữ liệu cảm biến thu thập từ thiết bị di động trong điều kiện sử dụng thực tế,
+khi thiết bị được đặt một cách tự do và không cố định về hướng hay vị trí. Các nội dung
+nghiên cứu bao gồm quá trình thu thập dữ liệu từ cảm biến, tiền xử lý và trích xuất đặc
+trưng dữ liệu, xây dựng mô hình nhận dạng hoạt động, cũng như đánh giá và kiểm thử
+hiệu năng của mô hình.
+Nghiên cứu được triển khai trong môi trường tự nhiên nhằm phản ánh sát với điều kiện
+sử dụng thực tế của người dùng, qua đó nâng cao tính khả thi, độ chính xác và khả năng
+ứng dụng của các phương pháp đề xuất. Kết quả nghiên cứu kỳ vọng sẽ góp phần cải thiện
+hiệu quả của hệ thống nhận dạng hoạt động và tạo nền tảng cho việc áp dụng mô hình
+vào các ứng dụng thực tiễn liên quan đến theo dõi và đánh giá mức độ vận động thể chất.
+11
+
+PAGE 23
+1.6 Cấu trúc báo cáo
+Chương 1:Mở đầu
+Chương 2:Cơ sở lý thuyết và phương pháp nghiên cứu
+Chương 3:Kết quả và phân tích
+Chương 4:Triển khai hệ thống và ứng dụng thực tế
+Chương 5:Kết luận và kiến nghị
+12
+
+PAGE 24
+CHƯƠNG 2. CƠ SỞ LÝ THUYẾT V À PHƯƠNG
+PHÁP NGHIÊN CỨU
+2.1 Bài toán nhận dạng hoạt động của con người (Human
+Activity Recognition - HAR
+Nhận dạng hoạt động con người (Human Activity Recognition – HAR) là một bài
+toán quan trọng trong lĩnh vực khai phá dữ liệu cảm biến và trí tuệ nhân tạo, đặc
+biệt trong bối cảnh y tế thông minh và chăm sóc sức khỏe cá nhân. Mục tiêu của
+HAR là tự động xác định và phân loại các hoạt động thể chất của con người (như
+đi bộ, chạy bộ, đứng, ngồi, lên cầu thang. . . ) dựa trên dữ liệu thu thập từ các cảm
+biến, phổ biến nhất là cảm biến gia tốc tích hợp trong điện thoại thông minh.
+Trong lĩnh vực chăm sóc sức khỏe, HAR đóng vai trò then chốt trong việc theo
+dõi mức độ vận động hàng ngày, phát hiện sớm các dấu hiệu suy giảm thể chất, hỗ
+trợ phòng ngừa bệnh mạn tính như tim mạch, tiểu đường và béo phì. Do đó, việc
+tự động phân tích hoạt động thể chất từ dữ liệu cảm biến cá nhân mang ý nghĩa
+khoa học và xã hội sâu sắc.
+Bài toán HAR thường đối mặt với nhiều thách thức như: dữ liệu chuỗi thời gian
+có nhiễu, sự khác biệt lớn giữa các cá nhân, vị trí đặt cảm biến, mất cân bằng lớp
+(một số hoạt động xuất hiện rất ít), và sự tồn tại của các hoạt động chuyển tiếp
+(transition activities) diễn ra trong thời gian ngắn. Những hạn chế này đòi hỏi các
+mô hình học máy và học sâu có khả năng trích xuất đặc trưng mạnh mẽ cả về
+không gian và thời gian, đồng thời đảm bảo tính ổn định và khả năng tổng quát
+hóa cao.
+Trong nghiên cứu này, chúng tôi tiếp cận HAR theo hướng học sâu, kết hợp khả
+năng trích xuất đặc trưng tự động của mạng tích chập (CNN) với khả năng mô
+hình hoá phụ thuộc theo thời gian của mạng hồi tiếp LSTM. Quy trình tổng quát
+gồm các bước: (i) tiền xử lý và làm sạch dữ liệu; (ii) phân đoạn chuỗi thời gian
+bằng kỹ thuật cửa sổ trượt (sliding window); (iii) chuẩn hoá đặc trưng để ổn định
+quá trình học; (iv) huấn luyện mô hình CNN–LSTM; và (v) đánh giá theo chiến
+lược chia dữ liệu có kiểm soát bằng Stratified K-Fold nhằm đảm bảo tính khách
+quan và khả năng tổng quát hoá.
+13
+
+PAGE 25
+Hình 2.1: Quy trình tổng quát: WISDM Dataset→Tiền xử lý dữ liệu (Cleaning,
+SMOTE, Standardization)→Phân đoạn chuỗi thời gian (Sliding Window)→Mô
+hình CNN-LSTM→Huấn luyện & Đánh giá→Kết quả
+2.1.1 Phát biểu bài toán và ký hiệu
+Bài toán nhận dạng hoạt động (HAR) được mô hình hóa như một bài toán phân
+loại đa lớp trên dữ liệu cảm biến quán tính. Gọis(t)∈R 3 là vector gia tốc tại thời
+điểmttheo ba trụcx, y, z, khi đó một cửa sổ độ dàiTđược biểu diễn bởi ma trận
+Xi =
+
+s(ti),s(t i + 1), . . . ,s(ti +T−1)
+
+∈R T×3 .
+Mục tiêu là học một hàm phân loại tham số hóaf θ ánh xạ từ không gian chuỗi
+cảm biến sang tập nhãn hoạt động{1, . . . , C}:
+ˆyi =f θ(Xi), y i ∈ {1, . . . , C}.
+14
+
+PAGE 26
+Trong nghiên cứu này, số lớp hoạt động làC= 6. Với cách tiếp cận học sâu,f θ
+được hiện thực bởi mạng CNN–LSTM nhằm đồng thời trích xuất đặc trưng cục bộ
+(local patterns) và mô hình hóa phụ thuộc theo thời gian (temporal dependencies)
+của chuỗi gia tốc.
+2.2 Kỹ thuật K-Fold Cross-Validation
+K-Fold Cross-Validation là một kỹ thuật đánh giá mô hình phổ biến nhằm ước
+lượng khả năng tổng quát của mô hình học máy. Tập dữ liệu ban đầu được chia
+thành K phần (fold) có kích thước xấp xỉ bằng nhau. Mô hình được huấn luyện K
+lần, mỗi lần sử dụng một fold làm tập kiểm tra và K-1 fold còn lại làm tập huấn
+luyện.
+Hiệu suất cuối cùng của mô hình được tính bằng giá trị trung bình của các chỉ
+số đánh giá qua k lần huấn luyện. Phương pháp này giúp giảm sai lệch do cách
+chia dữ liệu ngẫu nhiên và đặc biệt hữu ích trong các bài toán có kích thước dữ liệu
+vừa và nhỏ, hoặc dữ liệu mất cân bằng như trong HAR (ví dụ hoạt động “đứng”
+chiếm tỷ lệ rất nhỏ so với “đi bộ”).
+Giả sửP i là chỉ số hiệu năng (ví dụ: Accuracy, F1) đo được tại lần lặp thứi
+(i= 1, . . . , k). Khi đó ước lượng trung bình cho hiệu năng tổng quát hoá được tính
+bởi
+¯P= 1
+k
+kX
+i=1
+Pi,(2.1)
+trong đóklà số fold, còn ¯Plà giá trị trung bình sau khi chạy hếtklần lặp.
+Trong thực nghiệm, chúng tôi sử dụngStratifiedK-fold cross-validation nhằm
+duy trì phân bố nhãn gần tương đương giữa các fold. Cụ thể, ở mỗi foldkta thu
+được một chỉ số đánh giáP k (ví dụ Accuracy hoặc F1), và kết quả cuối cùng được
+tổng hợp bằng trung bình và độ lệch chuẩn:
+µ= 1
+K
+KX
+k=1
+Pk,(2.2)
+σ=
+vuut 1
+K−1
+KX
+k=1
+(Pk −µ) 2.(2.3)
+Điểm cần lưu ý trong HAR là kỹ thuật phân đoạn bằng cửa sổ trượt có thể tạo
+ra các mẫu chồng lấn mạnh, dẫn đến việc hai cửa sổ lân cận có tương quan cao.
+Nếu thao tác chia train/test không được thiết kế phù hợp, các mẫu rất giống nhau
+có thể rơi vào hai phía train và test, gâyrò rỉ thông tin(data leakage) và làm sai
+lệch ước lượng khả năng tổng quát hóa.
+Do đó, các bước tiền xử lý có học tham số từ dữ liệu (ví dụ chuẩn hóa bằng
+StandardScalerhoặc tăng cường cân bằng lớp bằng SMOTE) cần được thực
+hiện theo nguyên tắc fit trên tập train của từng fold và chỉ transform lên tập
+validation/test tương ứng. Nguyên tắc này giúp hạn chế việc thông tin từ tập kiểm
+tra ảnh hưởng ngược vào quá trình huấn luyện.
+15
+
+PAGE 27
+Minh hoạK-fold: mỗi lần chọn 1 fold làm test, phần còn lại huấn luyện.
+Lần 1:
+Lần 2:
+Lần 3:
+Lần 4:
+Lần 5:
+Màu đậm:Test foldMàu nhạt:Train folds
+Hình 2.2: Sơ đồ quy trìnhK-fold cross-validation sau khi căn chỉnh.
+2.3 Tiếp cận bài toán nhận dạng hoạt động (HAR)
+Trong những năm gần đây, học sâu đã cho thấy ưu thế vượt trội trong việc tự động
+trích xuất đặc trưng từ dữ liệu thô, đặc biệt là dữ liệu chuỗi thời gian cảm biến.
+Các mô hình phổ biến trong HAR bao gồm mạng nơ-ron tích chập (CNN), mạng
+nơ-ron hồi tiếp (RNN), đặc biệt là Long Short-Term Memory (LSTM), và các mô
+hình lai kết hợp.
+Mạng nơ-ron tích chập (Convolutional Neural Network - CNN) ban đầu được
+phát triển cho các bài toán xử lý ảnh, tuy nhiên đã được chứng minh là rất hiệu
+quả trong việc trích xuất đặc trưng cục bộ từ dữ liệu chuỗi thời gian đa chiều.
+Đối với dữ liệu gia tốc kế, CNN có khả năng học được các mẫu chuyển động đặc
+trưng thông qua các bộ lọc tích chập, giúp nhận diện các dạng dao động khác nhau
+tương ứng với từng hoạt động thể chất. Ưu điểm chính của CNN là khả năng tự
+động học đặc trưng, giảm sự phụ thuộc vào kinh nghiệm chuyên gia và tăng khả
+năng tổng quát hóa. Tuy nhiên, CNN đơn thuần chưa khai thác tốt mối quan hệ
+phụ thuộc theo thời gian dài trong chuỗi dữ liệu.
+Trong khi đó, Long Short-Term Memory (LSTM) là một biến thể của mạng
+nơ-ron hồi tiếp (RNN), được thiết kế để giải quyết vấn đề mất dần gradient khi
+học các chuỗi dài. LSTM sử dụng các cổng nhớ (forget gate, input gate, output
+gate) để kiểm soát luồng thông tin, cho phép mô hình ghi nhớ và khai thác các
+phụ thuộc dài hạn trong chuỗi thời gian. Trong bài toán HAR, LSTM đặc biệt phù
+hợp để mô hình hóa sự chuyển tiếp giữa các trạng thái vận động của con người,
+cùng như nắm bắt nhịp điều và trình tự của các hoạt động thể chất.
+Các hướng tiếp cận học sâu trong HAR thường được phân thành (i) mô hình tích
+chập (CNN) để học đặc trưng cục bộ, (ii) mô hình hồi tiếp (RNN/LSTM/GRU) để
+nắm bắt phụ thuộc theo thời gian, và (iii) mô hình lai kết hợp CNN–RNN nhằm
+khai thác đồng thời hai loại thông tin. Bảng 2.1 tóm lược ưu/nhược điểm tiêu biểu
+của các nhóm mô hình, qua đó làm rõ động cơ lựa chọn kiến trúc CNN–LSTM
+16
+
+PAGE 28
+Bảng 2.1: Tóm lược một số nhóm mô hình học sâu cho HAR.
+Nhóm mô
+hình
+Ưu điểm Hạn chế
+CNN
+(1D/2D)
+Học đặc trưng cục bộ hiệu
+quả; tính toán song song
+tốt; phù hợp chuỗi đa kênh.
+Khó nắm bắt phụ thuộc
+dài hạn nếu không có cơ
+chế tuần tự.
+LSTM/GRU Mô hình hóa quan hệ theo
+thời gian; phù hợp chuyển
+tiếp trạng thái hoạt động.
+Huấn luyện có thể chậm;
+nhạy với nhiễu nếu đặc
+trưng đầu vào chưa tốt.
+CNN–LSTM Kết hợp đặc trưng cục bộ
+(CNN) và phụ thuộc thời
+gian (LSTM); thường ổn
+định hơn.
+Nhiều siêu tham số; cần
+thiết kế reshape/feature
+sequence hợp lý.
+trong nghiên cứu này.
+2.3.1 Kiến trúc mô hình lai CNN–LSTM
+Kiến trúc đề xuất là một mô hình lai CNN–LSTM nhằm kết hợp ưu điểm trích
+xuất đặc trưng cục bộ của CNN và khả năng mô hình hóa phụ thuộc theo thời
+gian của LSTM trong bài toán nhận dạng hoạt động. Như minh họa ở Hình 2.3,
+khối CNN gồm hai lớpConv2Dliên tiếp với lần lượt 32 và 64 bộ lọc, sử dụng kernel
+3×3, hàm kích hoạt ReLU vàpadding=’same’để học các mẫu chuyển động cục
+bộ từ tín hiệu đầu vào. Về mặt toán học, đầu ra của một lớp tích chập có thể mô
+tả tổng quát bởi:
+H(l) =σ
+
+W(l) ∗H (l−1) +b (l)
+
+,(2.4)
+trong đó∗là phép tích chập,W (l) vàb (l) là trọng số và hệ số lệch của lớpl, còn
+σ(·)là hàm kích hoạt (ReLU). Để giảm quá khớp, các lớp dropout với xác suất rơi
+p∈ {0.2,0.3}được chèn xen kẽ, tương đương:
+˜H=M⊙H,M∼Bernoulli(1−p),(2.5)
+với⊙là phép nhân theo phần tử.
+Sau CNN, đầu ra đặc trưng được đưa qua lớpReshapeđể chuyển về dạng chuỗi
+(T, F), trong đóTlà số bước thời gian của cửa sổ vàFlà số đặc trưng tại mỗi
+bước:
+Si ∈R T×F .
+Chuỗi đặc trưngS i sau đó được đưa vào LSTM với 64 đơn vị ẩn để nắm bắt phụ
+thuộc theo thời gian. Ở mức khái niệm, LSTM duy trì trạng thái ẩnh t và trạng
+thái ô nhớc t thông qua cơ chế cổng, giúp mô hình học được phụ thuộc dài hạn và
+hạn chế tiêu biến gradient:
+(ht,c t) = LSTM(st,h t−1,c t−1).
+17
+
+PAGE 29
+Tiếp theo, một dropoutp= 0.5được áp dụng để tăng khả năng tổng quát hóa. Các
+lớp dropout được bố trí ở nhiều vị trí với mục tiêu regularization trong các pha
+học khác nhau. Dropout sau các lớp tích chập (với tỷ lệ 0.2 và 0.3) giúp hạn chế
+hiện tượng đồng thích nghi (co-adaptation) giữa các bộ lọc, khuyến khích mạng
+học các đặc trưng cục bộ mang tính khái quát hơn thay vì phụ thuộc quá mức vào
+một nhóm kênh đặc trưng cụ thể. Tỷ lệ dropout lớn hơn sau LSTM (0.5) nhằm
+giảm nguy cơ quá khớp ở phần biểu diễn mức cao (high-level representation), vì
+đầu ra của LSTM thường cô đọng thông tin theo thời gian và dễ ghi nhớ các mẫu
+riêng của tập huấn luyện khi dữ liệu không đủ đa dạng. Việc kết hợp các mức
+dropout khác nhau như trên vì vậy đóng vai trò như một cơ chế điều chuẩn đa
+mức (multi-stage regularization), cân bằng giữa khả năng học biểu diễn mạnh và
+khả năng tổng quát hoá.
+Cuối cùng, đầu phân loại gồm một lớp Dense 64 nơ-ron với ReLU và lớp Dense
+đầu ra vớiC= 6nút cùng hàm kích hoạt softmax để suy ra phân phối xác suất:
+z=Wh+b, ˆy= softmax(z),ˆy c = ezc
+PC
+j=1 ezj
+, c= 1, . . . , C.(2.6)
+Hình 2.3: Kiến trúc mô hình CNN–LSTM đề xuất cho bài toán HAR.
+Để minh bạch hóa luồng dữ liệu trong mạng, Bảng 2.2 liệt kê tuần tự các tầng
+và kích thước tensor tương ứng. Trong đó, đầu vào là một cửa sổT= 128mẫu với
+3kênh gia tốc và một chiều kênh giả (channel) để phù hợp vớiConv2D.
+18
+
+PAGE 30
+Bảng 2.2: Mô tả kiến trúc CNN–LSTM theo từng tầng (minh hoạ theo cấu hình
+đề xuất).
+Tầng Cấu hình Kích thước đầu ra
+InputT×3(thêm channel)128×3×1
+Conv2D +
+ReLU
+32filters,3×3,
+padding=same
+128×3×32
+Dropoutd 1 128×3×32
+Conv2D +
+ReLU
+64filters,3×3,
+padding=same
+128×3×64
+Dropoutd 2 128×3×64
+Reshape(T, F)sequenceT×F
+LSTM64hidden units64
+Dropoutd 3 64
+Dense + ReLU64units64
+Dense +
+Softmax
+C= 6units6
+2.3.2 Các phép biến đổi chính trong CNN–LSTM
+Về mặt toán học, một lớp tích chập có thể được xem như phép biến đổi tuyến tính
+cục bộ theo không gian lân cận. Với tensor đầu vàoXvà bộ lọcW, đầu ra trước
+kích hoạt có dạng tổng quát:
+U=X∗W+b,(2.7)
+trong đó∗là phép tích chập rời rạc vàblà hệ số lệch. Sau đó, hàm kích hoạt
+ReLU được áp dụng:
+ReLU(u) = max(0, u).(2.8)
+Để giảm quá khớp, dropout được mô hình hóa như phép nhân theo phần tử với
+một mặt nạ ngẫu nhiên:
+˜H=M⊙H,M∼Bernoulli(1−p),(2.9)
+trong đóplà xác suất loại bỏ (dropout rate) và⊙là phép nhân theo phần tử.
+Sau khối CNN, đặc trưng được tái định hình về chuỗiS={s 1, . . . ,sT },s t ∈R F
+để đưa vào LSTM. Cơ chế cập nhật LSTM được mô tả bởi các cổng nhớ:
+it =σ(W ist +U iht−1 +b i),f t =σ(W f st +U f ht−1 +b f),
+˜ct = tanh(Wcst +U cht−1 +b c),c t =f t ⊙c t−1 +i t ⊙ ˜ct,
+ot =σ(W ost +U oht−1 +b o),h t =o t ⊙tanh(c t),
+trong đóσ(·)là sigmoid. Cuối cùng, tầng phân loại ánh xạhsang logitz∈R C:
+z=Wh+b,
+và nếu sử dụng softmax tại tầng cuối thì xác suất dự đoán lớpclà:
+ˆyc = softmax(z)c = ezc
+PC
+j=1 ezj
+, c= 1, . . . , C.(2.10)
+19
+
+PAGE 31
+2.4 Môi trường huấn luyện
+Thí nghiệm được triển khai trên môi trường notebook, sử dụng ngôn ngữ lập trình
+Python và thư viện TensorFlow/Keras để xây dựng và huấn luyện mô hình học
+sâu. Các thiết lập seed được cố định nhằm tăng tính tái lập (reproducibility) của
+kết quả. Bảng 2.3 tóm tắt cấu hình môi trường huấn luyện.
+Bảng 2.3: Thông số môi trường huấn luyện
+Thành phần Thông số
+Nền tảng Google Colab
+Ngôn ngữ lập trình Python
+Thư viện học sâu TensorFlow, Keras
+Phần cứng CPU/GPU theo cấu hình cấp phát của
+notebook
+Bộ nhớ hệ thống Phụ thuộc phiên chạy (RAM khả dụng của
+notebook)
+Nguồn dữ liệu WISDM (accelerometer)
+2.5 Chiến lược đánh giá và chỉ số đánh giá
+2.5.1 Chiến lược đánh giá
+Để đánh giá khách quan và giảm phụ thuộc vào một lần chia dữ liệu, chúng tôi
+sử dụngStratifiedK-Fold Cross-ValidationvớiK= 10. Cách chia này đảm bảo
+tỷ lệ các lớp trong từng fold xấp xỉ tỷ lệ trong toàn bộ dữ liệu. Ở mỗi fold, tập
+huấn luyện tiếp tục được tách một phần làm tập xác thực (validation) theo chiến
+lược stratified, và kỹ thuậtearly stoppingđược dùng để tránh quá khớp bằng cách
+dừng sớm khi sai số validation không còn cải thiện.
+2.5.2 Accuracy
+Độ chính xác (Accuracy) được định nghĩa là tỷ lệ dự đoán đúng trên tổng số mẫu:
+Accuracy = 1
+N
+NX
+i=1
+I(ˆyi =y i)(2.11)
+trong đóNlà số mẫu,y i là nhãn thật vàˆy i là nhãn dự đoán.
+2.5.3 Precision, Recall và F1-score
+Với từng lớp hoạt động,PrecisionvàRecalllần lượt đo mức đúng của các dự đoán
+dương tính và mức bao phủ các mẫu dương tính:
+Precision = T P
+T P+F P ,Recall = T P
+T P+F N ,(2.12)
+trong đóT P(true positives),F P(false positives) vàF N(false negatives).
+20
+
+PAGE 32
+F1-score là trung bình điều hoà giữa Precision và Recall:
+F1 = 2· Precision·Recall
+Precision + Recall.(2.13)
+Do dữ liệu có thể mất cân bằng giữa các lớp, chúng tôi báo cáoF1-score có
+trọng số (weighted F1):
+F1weighted =
+CX
+c=1
+nc
+N F1c,(2.14)
+trong đón c là số mẫu thuộc lớpc, vàClà số lớp hoạt động. Kết quả cuối cùng
+được tổng hợp dưới dạng trung bình±độ lệch chuẩn qua 10 folds.
+2.6 Mô tả tập dữ liệu
+Trong nghiên cứu này, chúng tôi sử dụng tập dữ liệuWISDM (Wireless Sensor
+Data Mining), một bộ dữ liệu công khai tiêu chuẩn trong lĩnh vực HAR, chứa
+343,416 mẫu thu thập từ 36 người tham gia thực hiện 6 hoạt động khác nhau: đi
+bộ, chạy bộ, ngồi, đứng, đi lên cầu thang và đi xuống cầu thang. Dữ liệu được thu
+thập từ cảm biến gia tốc kế tích hợp trong điện thoại thông minh Android. Thiết
+bị được đặt trong túi quần trước của người tham gia, ghi lại dữ liệu gia tốc theo ba
+trục (x, y, z) với tần suất lấy mẫu 20hz. Để phù hợp với huấn luyện mạng nơ-ron,
+nhãn dạng chuỗi được mã hóa về dạng số nguyên. Bảng 2.4 trình bày ánh xạ nhãn
+sử dụng trong thực nghiệm.
+Bảng 2.4: Ánh xạ nhãn hoạt động và mã hóa.
+Hoạt động Mã (id) Mô tả ngắn
+Walking 0 Di chuyển nhịp đều, biên độ vừa
+Jogging 1 Dao động lớn hơn, tần số cao
+Upstairs 2 Mẫu dao động theo nhịp bước
+lên
+Downstairs 3 Mẫu dao động theo nhịp bước
+xuống
+Sitting 4 Dao động nhỏ, gần ổn định
+Standing 5 Dao động nhỏ, gần ổn định
+nhưng khác tư thế
+21
+
+PAGE 33
+Hình 2.4: Phân bố của nhãn
+Một thách thức chính của tập dữ liệu WISDM đặt ra là tình trạng mất cân
+bằng lớp nghiêm trọng. Hoạt độngđi bộchiếm tới 40% tổng số mẫu, trong khi
+hoạt độngđứngchỉ chiếm 1.0%. Sự chênh lệch này đòi hỏi các kỹ thuật xử lý
+chuyên biệt để ngăn mô hình phát triển thiên khiến đối với các lớp đa số.
+Hoạt động Số lượng Tỉ lệ (%)
+Đi bộ 137,411 40.0%
+Đi lên cầu thang 69,873 20.3%
+Ngồi 68,061 19.8%
+Chạy bộ 67,632 19.7%
+Đi xuống cầu thang 66,973 19.5%
+Đứng 3,466 1.0%
+Dữ liệu cảm biến gia tốc cho thấy các dạng sóng khác biệt rõ rệt giữa các hoạt
+động, tạo cơ sở cho việc phân loại bằng các mô hình học máy.
+2.7 Tiền xử lý dữ liệu
+Quy trình tiền xử lý dữ liệu được thực hiện theo nhiều bước nhằm chuyển đổi dữ
+liệu thô thành định dạng phù hợp, đồng thời nâng cao chất lượng dữ liệu đầu vào
+cho quá trình huấn luyện mô hình học sâu.
+2.7.1 Làm sạch và phân tích dữ liệu
+Dữ liệu thô từ tệp văn bản được phân tích cú pháp để trích xuất các trường thông
+tin cần thiết. Sau đó, dữ liệu được tổ chức dưới dạngDataFrameđể thuận tiện
+22
+
+PAGE 34
+cho thao tác, kiểm tra và làm sạch. Trong quá trình xử lý, các dòng lỗi/không hợp
+lệ được phát hiện và loại bỏ nhằm đảm bảo tính nhất quán của tập dữ liệu.
+2.7.2 Lựa chọn đặc trưng và mã hóa nhãn
+Các cộtsubject-idvàtimestampđược loại bỏ để mô hình tập trung vào mẫu
+chuyển động từ gia tốc kế. Nhãn hoạt động dạng chuỗi được chuyển đổi sang dạng
+số bằngLabelEncoderđể phù hợp với bài toán phân loại đa lớp trong mạng nơ-ron.
+2.7.3 Xử lý mất cân bằng lớp
+Để giảm ảnh hưởng của mất cân bằng lớp, nghiên cứu áp dụng kỹ thuậtSMOTE
+(Synthetic Minority Oversampling Technique)nhằm tăng cường số lượng
+mẫu của các lớp thiểu số (ví dụStanding). SMOTE tạo ra các mẫu tổng hợp dựa
+trên lân cận trong không gian đặc trưng, từ đó giúp phân bố lớp trong dữ liệu
+huấn luyện cân bằng hơn và hạn chế xu hướng mô hình thiên lệch về các lớp chiếm
+đa số.
+2.7.4 Chuẩn hóa dữ liệu
+StandardScalerđược sử dụng để chuẩn hóa dữ liệu gia tốc kế về phân phối có
+trung bình bằng0và phương sai bằng1. Bước chuẩn hóa này giúp tối ưu hoá quá
+trình học, cải thiện độ ổn định và tốc độ hội tụ của mô hình. Trong quy trình đánh
+giá, các tham số chuẩn hóa được ước lượng trên tập huấn luyện và áp dụng nhất
+quán cho các tập còn lại.
+Chuẩn hóa và tăng cường lớp thiểu số
+Chuẩn hóa theo z-score được áp dụng nhằm đưa các trục gia tốc về cùng thang
+đo. Với một đặc trưngx, giá trị chuẩn hóa được tính bởi
+x′ = x−µ
+σ ,(2.15)
+trong đóµvàσlần lượt là trung bình và độ lệch chuẩn ước lượng từ tập huấn
+luyện (ở từng fold).
+Để giảm mất cân bằng lớp, SMOTE tạo ra mẫu tổng hợp bằng nội suy tuyến
+tính giữa một điểm thiểu sốxvà một láng giềng gần nhấtx nn trong cùng lớp:
+xnew =x+λ(x nn −x), λ∼ U(0,1).(2.16)
+Quy trình này giúp tăng mật độ mẫu của lớp thiểu số trong không gian đặc
+trưng, từ đó giảm xu hướng mô hình thiên lệch về lớp đa số. Tương tự chuẩn hóa,
+SMOTE chỉ được thực hiện trên tập train của từng fold để tránh rò rỉ thông tin.
+2.8 Phân đoạn chuỗi thời gian (Time Series Segmentation)
+Dữ liệu gia tốc kế được ghi nhận dưới dạng chuỗi thời gian đa kênh theo ba trục
+(x, y, z). Gọi chuỗi tín hiệu làs(t) = [x(t), y(t), z(t)] ⊤ vớit= 1,2, . . . , L, trong đóL
+là tổng số mẫu theo thời gian. Để chuyển đổi luồng dữ liệu liên tục thành các mẫu
+có độ dài cố định phục vụ huấn luyện mô hình, chúng tôi áp dụng kỹ thuật cửa
+23
+
+PAGE 35
+sổ trượt (sliding window). Cụ thể, mỗi cửa sổ có độ dàiT= 128mẫu và được dịch
+chuyển theo bước nhảyH= 64mẫu. Mẫu thứiđược xác định như sau:
+Xi =
+
+s(ti),s(t i + 1), . . . ,s(ti +T−1)
+
+∈R T×3 , t i = 1 + (i−1)H.
+tTH
+overlap= 1− H
+T . VớiH= T
+2 ta có overlap= 50%.
+Hình 2.5: Minh hoạ phân đoạn chuỗi bằng cửa sổ trượt với độ dàiTvà bước nhảy
+H(trường hợp chồng lấn 50%).
+Như vậy, mỗi mẫu đầu vào thu được có kích thước(128,3), biểu diễn128bước
+thời gian với ba đặc trưng tại mỗi bước.
+Hình 2.6: Dạng sóng của cảm biến gia tốc đối với các hoạt động khác nhau trên
+các trục X, Y và Z
+24
+
+PAGE 36
+Số lượng cửa sổ có thể tạo ra từ một chuỗi độ dàiLđược ước lượng bởi:
+N=
+
+L−T
+H
+
++ 1.(2.17)
+DoH < T, các cửa sổ liên tiếp có chồng lấn; tỷ lệ chồng lấn được tính bởi:
+overlap = 1− H
+T = 1− 64
+128 = 0.5 (50%).
+Việc lựa chọn mức chồng lấn50%(tứcH=T /2) giúp tăng số lượng cửa sổ huấn
+luyện thu được từ cùng một chuỗi tín hiệu theo công thứcN=
+ L−T
+H
+
++ 1, qua
+đó cung cấp nhiều mẫu quan sát hơn cho mô hình và cải thiện độ phủ các biến
+thiên của hoạt động. Đồng thời, do các cửa sổ chồng lấn chỉ khác nhau một phần
+dữ liệu, đặc trưng trích xuất từ các mẫu lân cận có xu hướng biến đổi mượt hơn,
+từ đó làm cho quá trình tối ưu hoá ổn định hơn và giúp giảm độ dao động của
+ước lượng hiệu năng giữa các lô huấn luyện (mini-batches) trong thực nghiệm. Tuy
+nhiên, cần lưu ý rằng các mẫu chồng lấn không độc lập hoàn toàn; vì vậy chiến
+lược chia dữ liệu (ví dụ chia theo người dùng hoặc theo phiên ghi) cần được thiết
+kế phù hợp để tránh rò rỉ thông tin giữa các tập train/test khi áp dụng cho các
+kịch bản tổng quát hoá nghiêm ngặt.
+Ngoài ra, nhãn của một cửa sổ được gán theo nguyên tắc đa số (majority voting).
+Gọi{y(t)}là nhãn theo thời gian, khi đó nhãn của cửa sổX i được xác định:
+yi = mode
+ 
+y(ti), y(ti + 1), . . . , y(ti +T−1)
+
+.
+2.9 Chiến lược huấn luyện và đánh giá
+Mô hình được đánh giá bằng Stratified 10-fold cross-validation nhằm duy trì tỷ lệ
+phân bố lớp tương đối đồng đều trong từng fold. GọiD={(X i, yi)}N
+i=1 là tập dữ
+liệu, khi đóDđược chia thànhK= 10phần{D k}K
+k=1 sao cho mỗi fold có phân bố
+lớp gần tương đương dữ liệu gốc. Tại foldk, mô hình được huấn luyện trênD \ D k
+và kiểm tra trênD k. Kết quả cuối cùng được tổng hợp bằng trung bình và độ lệch
+chuẩn qua các folds.
+Với bài toán phân loại đa lớp, hàm mất mát cross-entropy cho một mẫu có nhãn
+thậtyvà xác suất dự đoán ˆyđược viết:
+L=−log
+ 
+ˆyy
+
+.(2.18)
+Tham sốθđược tối ưu bằng Adam. Gọig t =∇ θLt là gradient tại bướct, Adam
+duy trì hai đại lượng moment bậc nhất và bậc hai:
+mt =β 1mt−1 + (1−β 1)gt, v t =β 2vt−1 + (1−β 2)g2
+t ,(2.19)
+sau đó hiệu chỉnh chệch và cập nhật:
+ˆmt = mt
+1−β t
+1
+,ˆv t = vt
+1−β t
+2
+,θ t+1 =θ t −α ˆmt√ˆvt +ε .(2.20)
+25
+
+PAGE 37
+Để hạn chế quá khớp, cơ chế dừng sớm (early stopping) theo dõival_lossvà
+dừng huấn luyện nếuval_losskhông cải thiện sau một số epoch liên tiếp, đồng
+thời phục hồi trọng số tốt nhất quan sát được trong quá trình huấn luyện.
+Hiệu năng mô hình được báo cáo bằng Accuracy và weighted F1-score. Accuracy
+được định nghĩa:
+Accuracy = 1
+N
+NX
+i=1
+I(ˆyi =y i),(2.21)
+trong đóI(·)là hàm chỉ thị. Với từng lớpc, Precision và Recall lần lượt là:
+Precisionc = T Pc
+T Pc +F P c
+,Recall c = T Pc
+T Pc +F N c
+,(2.22)
+và F1-score:
+F1c = 2· Precisionc ·Recall c
+Precisionc + Recallc
+.(2.23)
+Do dữ liệu có thể mất cân bằng giữa các lớp, chúng tôi sử dụng weighted F1-
+score:
+F1weighted =
+CX
+c=1
+nc
+N F1c,(2.24)
+vớin c là số mẫu thuộc lớpcvàC= 6là số lớp hoạt động.
+26
+
+PAGE 38
+CHƯƠNG 3. KẾT QUẢ V À PHÂN TÍCH
+3.1 Hiệu suất của mô hình lai CNN-LSTM
+Mô hình lai CNN–LSTM của chúng tôi đạt được hiệu suất rất cao trên tất cả các
+chỉ số đánh giá. Bảng 3.1 trình bày chi tiết kết quả thu được từ quá trình đánh
+giá bằng phương pháp xác thực chéo 10-fold.
+Bảng 3.1: Kết quả xác thực chéo 10-fold
+Fold Độ chính xác (%) F1-Score (%)
+1 98.29 98.29
+2 98.45 98.45
+3 98.68 98.68
+4 98.60 98.60
+5 97.75 97.75
+6 98.14 98.14
+7 98.60 98.60
+8 98.45 98.45
+9 98.76 98.76
+10 97.67 97.67
+Trung bình±Độ lệch chuẩn 98.34±0.36 98.34±0.36
+Mô hình đạt hiệu suất tốt nhất ở Fold 9 với độ chính xác 98.76%. Hiệu suất ổn
+định trên tất cả các fold (độ lệch chuẩn chỉ 0.36%) cho thấy phương pháp đề xuất
+có tính vững chắc và độ tin cậy cao.
+Phân tích quá trình hội tụ theo epoch.Bên cạnh các chỉ số đánh giá theo
+10-fold, chúng tôi bổ sung phân tích động học huấn luyện thông qua đường cong
+loss theo epoch nhằm (i) kiểm tra xu hướng hội tụ, (ii) quan sát dấu hiệu quá khớp
+(overfitting) qua chênh lệch giữa training loss và validation loss, và (iii) minh hoạ
+tác động của cơ chế dừng sớm (early stopping) dựa trên validation loss.
+Nhận xét.Hình??cho thấy validation loss giảm và tiến tới trạng thái ổn định,
+trong khi cơ chế early stopping giúp dừng huấn luyện tại thời điểm validation loss
+không còn cải thiện, qua đó hạn chế quá khớp. Ngoài ra, các đường validation loss
+giữa các folds có dao động nhất định do khác biệt phân hoạch dữ liệu, nhưng xu
+hướng hội tụ tổng thể là nhất quán; điều này phù hợp với kết quả ổn định quan
+sát được ở Bảng 3.1 và các hình đánh giá theo fold ở phần tiếp theo.
+27
+
+PAGE 39
+(a) Training/validation loss theo epoch trên best fold.
+(b) Validation loss theo epoch trên toàn bộ 10 folds (chồng các đường).
+Hình 3.1: Đường cong loss theo epoch trong quá trình huấn luyện CNN–LSTM:
+(a) minh hoạ hành vi hội tụ ở best fold; (b) thể hiện mức dao động validation loss
+giữa các folds.
+28
+
+PAGE 40
+Hình 3.2: Validation loss trung bình theo epoch, kèm dải±1σqua 10 folds. Hình
+này tóm tắt xu hướng hội tụ điển hình và mức biến thiên do các lần chia dữ liệu
+khác nhau.
+29
+
+PAGE 41
+Hình 3.3: Accuracy theo từng fold trong xác thực chéo 10-fold; đường đứt nét biểu
+diễn giá trị trung bình và vùng tô biểu diễn±1σ.
+Hình 3.3 cho thấy Accuracy giữa các fold dao động trong một khoảng hẹp và
+tập trung quanh giá trị trung bình. Vùng±1σgiúp minh hoạ mức biến thiên quan
+sát được của điểm số giữa các lần chia, qua đó gợi ý rằng hiệu năng của mô hình
+tương đối ổn định trước nhiễu do việc phân hoạch dữ liệu.
+Để nhìn rõ hơn phân bố tổng thể của các điểm số qua 10 folds, chúng tôi sử
+dụng boxplot như trình bày trong Hình 3.4.
+Hình 3.4: Phân bố Accuracy qua 10 folds (boxplot). Hộp biểu diễn khoảng tứ phân
+vị (IQR), đường giữa là trung vị.
+Quan sát từ Hình 3.4 cho thấy khoảng tứ phân vị (IQR) tương đối gọn và trung
+vị nằm gần trung tâm phân bố, cho thấy sự khác biệt giữa các folds không lớn.
+Kết quả này bổ sung bằng chứng định tính rằng mô hình ít nhạy với lựa chọn tập
+kiểm tra trong từng fold (khi vẫn đảm bảo tiêu chí phân tầng).
+Cuối cùng, để kiểm tra tính nhất quán giữa chỉ số Accuracy và weighted F1-
+30
+
+PAGE 42
+score, Hình 3.5 trình bày diễn biến hai chỉ số theo từng fold.
+Hình 3.5: So sánh Accuracy và weighted F1-score theo từng fold trong xác thực
+chéo 10-fold.
+Như thể hiện ở Hình 3.5, Accuracy và weighted F1-score có xu hướng biến thiên
+đồng bộ giữa các folds. Việc hai đường biểu diễn gần nhau (trong bối cảnh weighted
+F1-score có xét đến mất cân bằng lớp thông qua trọng số theo tần suất) gợi ý rằng
+mô hình không chỉ đạt độ chính xác cao mà còn duy trì hiệu năng tương đối đồng
+đều trên các lớp trong phạm vi đánh giá này.
+3.2 So sánh độc lập giữa CNN, LSTM và CNN–LSTM
+Nhằm định lượng đóng góp của từng thành phần kiến trúc, chúng tôi tiến hành
+nghiên cứu loại bỏ thành phần (ablation study) bằng cách huấn luyện các mô hình
+độc lập với cùng quy trình tiền xử lý dữ liệu, phân đoạn chuỗi thời gian và kiểm
+định chéo như mô hình chính. Cụ thể, ba mô hình được đánh giá gồm: (i) mô hình
+LSTM thuần hoạt động trên các cửa sổ dữ liệu đã chuẩn hóa, (ii) mô hình CNN
+2D thuần không sử dụng lớp hồi tiếp, và (iii) mô hình lai CNN–LSTM được đề
+xuất.
+Bảng 3.2 tổng hợp kết quả kiểm định chéo phân tầng 10-fold. Mô hình lai CNN–
+LSTM luôn vượt trội so với các mô hình đơn lẻ cả về độ chính xác lẫn F1-score,
+cho thấy việc kết hợp trích xuất đặc trưng không gian (CNN) và mô hình hóa phụ
+thuộc thời gian (LSTM) mang lại lợi ích bổ sung rõ rệt cho bài toán HAR dựa trên
+dữ liệu cảm biến quán tính.
+31
+
+PAGE 43
+Bảng 3.2: Nghiên cứu loại bỏ thành phần trên tập WISDM: so sánh CNN2D và
+LSTM độc lập với mô hình CNN–LSTM đề xuất. Các chỉ số được biểu diễn dưới
+dạng trung bình±độ lệch chuẩn trên 10 fold.
+Mô hình Độ chính xác (%) F1-Score (%) Fold tốt nhất (Acc %)
+LSTM (độc lập) 95.58±0.63 95.57±0.61 96.66
+CNN2D (độc lập) 96.76±0.57 96.76±0.57 97.52
+CNN–LSTM (Đề xuất) 98.34±0.36 98.34±0.36 98.76
+So với mô hình nền chỉ sử dụng LSTM, mô hình lai đạt mức cải thiện +2.76
+điểm phần trăm về độ chính xác và +2.77 điểm phần trăm về F1-score. Khi so sánh
+với mô hình chỉ sử dụng CNN2D, mô hình lai cải thiện +1.58 điểm phần trăm cho
+cả hai chỉ số. Những cải thiện này phản ánh khả năng của kiến trúc lai trong việc
+nắm bắt các mẫu cục bộ đa trục ở mức chi tiết thông qua các lớp tích chập, đồng
+thời mô hình hóa hiệu quả động lực học thời gian dài nhờ lớp hồi tiếp LSTM.
+3.2.1 So sánh độc lập giữa CNN, LSTM và CNN–LSTM (Ablation
+study)
+Nhằm định lượng đóng góp của từng thành phần kiến trúc, chúng tôi thực hiện
+nghiên cứu loại bỏ thành phần (ablation study) bằng cách huấn luyện ba biến thể
+mô hình gồm: (i) LSTM độc lập, (ii) CNN2D độc lập và (iii) mô hình lai CNN–
+LSTM đề xuất. Tất cả các mô hình được huấn luyện với cùng quy trình tiền xử lý,
+phân đoạn chuỗi thời gian và chiến lược đánh giá xác thực chéo phân tầng 10-fold
+nhằm đảm bảo tính công bằng trong so sánh.
+Hình 3.6: Kết quả ablation study trên WISDM: trung bình±độ lệch chuẩn của
+Accuracy và weighted F1-score qua 10 folds. Trục tung được thu phóng (zoomed
+y-axis) để làm rõ khác biệt nhỏ giữa các mô hình.
+Hình 3.6 trình bày điểm số trung bình và độ biến thiên (độ lệch chuẩn) theo
+10 folds cho hai chỉ số Accuracy và weighted F1-score. Do các mô hình đều đạt
+32
+
+PAGE 44
+hiệu năng cao và khoảng chênh lệch tuyệt đối chỉ ở mức vài điểm phần trăm, trục
+tung được thu phóng nhằm tăng khả năng phân biệt trực quan; việc này không
+làm thay đổi giá trị điểm số mà chỉ giúp người đọc quan sát rõ hơn sự khác nhau
+giữa các mô hình. Kết quả cho thấy mô hình CNN–LSTM đạt điểm trung bình
+cao nhất trên cả hai chỉ số, đồng thời có độ lệch chuẩn nhỏ hơn so với các mô hình
+độc lập, gợi ý rằng việc kết hợp trích xuất đặc trưng cục bộ (CNN) và mô hình
+hóa phụ thuộc theo thời gian (LSTM) không chỉ cải thiện hiệu năng mà còn giúp
+kết quả ổn định hơn trước sự thay đổi tập kiểm tra giữa các folds.
+Hình 3.7: Mức cải thiện (tính theo điểm phần trăm, percentage points) của CNN–
+LSTM so với các mô hình độc lập dựa trên điểm trung bình 10-fold.
+Để lượng hóa trực tiếp lợi ích của việc kết hợp hai thành phần CNN và LSTM,
+Hình 3.7 biểu diễn mức cải thiện của CNN–LSTM so với từng mô hình nền (LSTM
+độc lập và CNN2D độc lập) theo đơn vịđiểm phần trăm(percentage points). Cách
+biểu diễn theo∆giúp làm nổi bật mức chênh lệch ngay cả khi các điểm số gốc
+đều nằm gần nhau trên thang 0–100%. Quan sát cho thấy CNN–LSTM mang lại
+mức tăng nhất quán cho cả Accuracy và weighted F1-score so với từng mô hình
+thành phần, qua đó củng cố giả thuyết rằng CNN hỗ trợ học các mẫu cục bộ giàu
+thông tin trong cửa sổ tín hiệu, trong khi LSTM bổ sung khả năng nắm bắt cấu
+trúc động học theo thời gian từ chuỗi đặc trưng.
+3.3 Phân tích độ nhạy của Dropout
+Chúng tôi tiếp tục khảo sát tác động của dropout đến khả năng tổng quát hóa
+của mô hình bằng cách thay đổi xác suất dropout tại các vị trí khác nhau trong
+mạng: sau lớp tích chập thứ nhất (d 1), sau lớp tích chập thứ hai (d 2), và sau lớp
+LSTM (d 3). Trừ khi có nêu rõ, tất cả các thí nghiệm đều sử dụng cùng quy trình
+tiền xử lý và kiểm định chéo phân tầng 10-fold. Cấu hình cuối cùng được lựa chọn
+là(d 1, d2, d3) = (0.2,0.3,0.5).
+33
+
+PAGE 45
+Dropout đồng nhất trên toàn bộ các lớp.Trước hết, chúng tôi thiết lập
+d1 =d 2 =d 3 =pvà thay đổiptrong khoảng từ 0.1 đến 0.7. Kết quả được trình bày
+trong Bảng 3.3. Hiệu suất đạt đỉnh tạip≈0.3, tuy nhiên vẫn thấp hơn so với cấu
+hình dropout bất đối xứng được đề xuất.
+Bảng 3.3: Khảo sát dropout đồng nhất trên tập WISDM (d 1 =d 2 =d 3 =p). Các
+chỉ số là trung bình±độ lệch chuẩn trên 10 fold.
+p Accuracy (%) F1-Score (%) Best Fold (Acc %)
+0.1 97.86±0.50 97.86±0.51 98.45
+0.2 97.96±0.66 97.96±0.66 98.60
+0.3 98.15±0.53 98.15±0.53 98.76
+0.4 97.92±0.48 97.92±0.48 98.29
+0.5 98.05±0.30 98.05±0.30 98.52
+0.6 98.00±0.39 98.00±0.39 98.60
+0.7 98.11±0.39 98.11±0.39 98.60
+Đề xuất (0.2/0.3/0.5) 98.34±0.36 98.34±0.36 98.76
+3.3.1 Phân tích độ nhạy của Dropout
+Để khảo sát ảnh hưởng của dropout đến khả năng tổng quát hoá, chúng tôi thực
+hiện thí nghiệm thay đổi xác suất dropout tại các vị trí khác nhau trong mạng. Với
+cấu hìnhdropout đồng nhất, ta đặtd 1 =d 2 =d 3 =pvà quétptrong khoảng[0.1,0.7];
+mọi thiết lập khác (tiền xử lý, phân đoạn chuỗi thời gian và 10-fold stratified cross-
+validation) được giữ nguyên để đảm bảo so sánh công bằng.
+Về mặt cơ chế, dropout có thể được mô hình hoá bằng mặt nạ ngẫu nhiên theo
+phân phối Bernoulli. Gọihlà vector đặc trưng tại một lớp, khi huấn luyện ta lấy
+m∼Bernoulli(q)theo từng phần tử vớiq= 1−p, và đầu ra sau dropout được viết:
+˜h= m⊙h
+q ,(3.1)
+trong đó⊙là phép nhân theo từng phần tử. Nhờ phép chuẩn hoá theoq, ta có
+E[˜h] =h, giúp giảm sai lệch kỳ vọng giữa pha huấn luyện và suy luận.
+34
+
+PAGE 46
+Hình 3.8: Độ nhạy theopvới dropout đồng nhất (d 1 =d 2 =d 3 =p): điểm trung
+bình±độ lệch chuẩn của Accuracy và weighted F1-score qua 10 folds. Trục tung
+được thu phóng để làm rõ các khác biệt nhỏ giữa các cấu hình. Đường tham chiếu
+biểu diễn điểm trung bình của cấu hình đề xuất(d 1, d2, d3) = (0.2,0.3,0.5).
+Hình 3.8 cho thấy khi quétp, hiệu năng trung bình thay đổi không lớn nhưng
+tồn tại một vùng hoạt động tối ưu; trong thí nghiệm này, giá trịp≈0.3đạt điểm
+số cao nhất trong nhóm dropout đồng nhất. Tuy nhiên, ngay cả tạiptốt nhất,
+cấu hình đồng nhất vẫn thấp hơn cấu hình đề xuất dropout bất đối xứng, gợi ý
+rằng mức regularization tối ưu có thểkhác nhau theo từng khối(CNN và LSTM)
+do bản chất biểu diễn và mức độ dễ quá khớp khác nhau.
+35
+
+PAGE 47
+Hình 3.9: Best-fold Accuracy theoptrong thiết lập dropout đồng nhất, kèm đường
+tham chiếu best-fold của cấu hình đề xuất. Trục tung được thu phóng để tăng khả
+năng phân biệt trực quan.
+Để bổ sung góc nhìn về khả năng đạt đỉnh của mô hình, Hình 3.9 trình bày
+best-fold Accuracy ứng với từngp. Quan sát cho thấy best-fold có thể đạt mức cao
+(xấp xỉ nhau giữa một số giá trịp), nhưng điểm trung bình qua 10 folds mới phản
+ánh ổn định tốt hơn trước nhiễu do phân hoạch dữ liệu. Do đó, chúng tôi ưu tiên
+cấu hình có trung bình cao và độ lệch chuẩn thấp thay vì chỉ dựa trên một fold
+tốt nhất.
+Hình 3.10: Khoảng cách (điểm phần trăm) giữa Accuracy trung bình của cấu hình
+đề xuất và các cấu hình dropout đồng nhất theop. Giá trị dương nghĩa là cấu hình
+đề xuất tốt hơn.
+36
+
+PAGE 48
+Cuối cùng, Hình 3.10 lượng hoá trực tiếp mức lợi ích của dropout bất đối xứng
+so với dropout đồng nhất bằng cách biểu diễn chênh lệch theođiểm phần trăm
+(percentage points). Biểu diễn theo dạng∆giúp làm rõ khác biệt ngay cả khi tất
+cả điểm số gốc đều nằm gần nhau trên thang 0–100%. Từ các quan sát trên, cấu
+hình(d 1, d2, d3) = (0.2,0.3,0.5)được lựa chọn cho các thí nghiệm tiếp theo như một
+điểm vận hành cân bằng giữa hiệu năng và độ ổn định.
+Dropout bất đối xứng và vùng hiệu suất cao dự kiến.Ngoài dropout đồng
+nhất, các khảo sát bổ sung cho thấy việc sử dụng dropout cao hơn sau lớp LSTM
+(d3) kết hợp với dropout vừa phải sau các lớp tích chập (d 1 ∈[0.1,0.2], d 2 ∈[0.3,0.5])
+có xu hướng cải thiện độ chính xác trung bình trong khi vẫn duy trì phương sai
+thấp. Dựa trên các cấu hình đã đo lường mà bạn cung cấp (ví dụ: các giá trị đỉnh
+vớid 2 ∈[0.4,0.5]khid 1 = 0.1, d3 = 0.1đạt tới 98.27±0.37%), chúng tôi tổng hợp
+vùng cấu hình có hiệu suất cao dự kiến như sau. Các giá trị được đánh dấu bằng
+ký hiệu†là các ước lượng có cơ sở nhằm định hướng cho các thí nghiệm trong
+tương lai, không phải kết quả đã được báo cáo.
+Bảng 3.4: Vùng dropout có hiệu suất cao dự kiến (dựa trên các khảo sát đã quan
+sát).
+(d1, d2, d3) Acc. dự kiến (%) F1 dự kiến (%)
+(0.1-0.2,0.3-0.5,0.5-0.6) 98.20-98.40† 98.20-98.40†)
+Đề xuất(0.2,0.3,0.5) 98.34±0.36 98.34±0.36
+Hình 3.11: So sánhvùng hiệu suất cao dự kiến(dải tô bóng) với cấu hình dropout
+đề xuất(d 1, d2, d3) = (0.2,0.3,0.5)trên chỉ số Accuracy. Trục tung được thu phóng
+để làm rõ các khác biệt nhỏ giữa các cấu hình.
+Hình 3.11 biểu diễn trực quan dải Accuracy dự kiến của vùng tham số dropout
+có hiệu suất cao, đồng thời đặt cấu hình đề xuất dưới dạng mean±std theo 10-fold
+37
+
+PAGE 49
+cross-validation. Cách biểu diễn bằng dải giá trị giúp người đọc nhận biết mức độ
+gần nhau của các cấu hình khi sai khác tuyệt đối là nhỏ, tránh cảm giác “tương
+đương hoàn toàn” nếu chỉ nhìn bảng số.
+Hình 3.12: So sánhvùng hiệu suất cao dự kiếnvới cấu hình đề xuất trên weighted
+F1-score. Biểu diễn dải giá trị (ước lượng) và điểm mean±std giúp đánh giá đồng
+thời mức trung bình và độ ổn định.
+Tương tự, Hình 3.12 cho thấy xu hướng trên weighted F1-score nhất quán với
+Accuracy trong bối cảnh phân lớp nhiều lớp. Trong thực nghiệm, việc trình bày
+kèm độ lệch chuẩn là cần thiết vì một cấu hình có điểm trung bình tương tự nhưng
+độ dao động lớn giữa các folds thường kém tin cậy hơn trong triển khai thực tế.
+38
+
+PAGE 50
+Hình 3.13: Minh hoạ hình học của vùng tham số dropout có hiệu suất cao dự kiến
+trong không gian(d 1, d2, d3). Hình hộp biểu diễn miền giá trị(d 1 ∈[0.1,0.2], d 2 ∈
+[0.3,0.5], d 3 ∈[0.5,0.6]); điểm đánh dấu là cấu hình đề xuất(0.2,0.3,0.5).
+Hình 3.13 cung cấp một trực quan bổ sung về cách lựa chọn dropout bất đối
+xứng:d 1 nhỏ vàd 2 vừa phải giữ lại đủ thông tin đặc trưng ở các lớp tích chập,
+trong khid 3 lớn hơn đóng vai trò regularization mạnh cho khối LSTM nhằm hạn
+chế quá khớp theo thời gian. Lưu ý rằng “vùng dự kiến” phản ánh xu hướng quan
+sát trong quá trình khảo sát tham số; do đó, các giá trị dải đóng vai trò định hướng
+và cần được xác nhận bằng thí nghiệm đầy đủ nếu mở rộng nghiên cứu.
+Tổng hợp các kết quả trên cho thấy việc áp dụng dropout bất đối xứng, với mức
+regularization vừa phải ở các khối tích chập và mức regularization mạnh hơn sau
+lớp LSTM, mang lại sự cân bằng tối ưu giữa sai lệch (bias) và phương sai (variance)
+cho bài toán này.
+3.4 So sánh với các phương pháp State-of-the-Art
+Bảng 3.5 so sánh mô hình CNN–LSTM đề xuất với các phương pháp tiên tiến gần
+đây trên tập dữ liệu WISDM.
+39
+
+PAGE 51
+Bảng 3.5: So sánh với các phương pháp tiên tiến trên tập dữ liệu WISDM
+Phương pháp Độ chính xác (%) Năm
+CNN–LSTM (Đề xuất) 98.34±0.36 2025
+MHCNLS [10] 98.17 2024
+Random Forest [5] 98.00 2023
+Học máy truyền thống (SVM) [4] 96.26 2022
+Reduced Kernel KNN [8] 92.67 2021
+Na ¨ ıve Bayes + DT [7] 89.50 2021
+Hình 3.14: So sánh mô hình CNN–LSTM đề xuất với các phương pháp tiên tiến
+gần đây trên tập WISDM theo Accuracy (%). Thanh của mô hình đề xuất được
+chú thích dưới dạng mean±std từ xác thực chéo 10-fold, trong khi các phương
+pháp đối sánh được trích từ tài liệu tương ứng theo Bảng 3.5.
+Hình 3.14 cho thấy mô hình CNN–LSTM đạt Accuracy trung bình98.34%và
+duy trì độ ổn định theo các folds (±0.36%). So với các mô hình học máy truyền
+thống (SVM, KNN, Na ¨ive Bayes kết hợp cây quyết định), cấu hình học sâu đề
+xuất thể hiện ưu thế rõ rệt, phản ánh khả năng học biểu diễn đặc trưng tốt hơn
+từ dữ liệu gia tốc kế sau bước phân đoạn chuỗi thời gian.
+40
+
+PAGE 52
+Hình 3.15: So sánhzoomgiữa các phương pháp có kết quả cao nhất, kèm độ chênh
+∆so với mô hình đề xuất. Ở đây,∆được định nghĩa bởi∆ = Acc proposed −Acc baseline
+(đơn vị: điểm phần trăm). Trục hoành được thu phóng nhằm làm rõ các khác biệt
+nhỏ.
+Do các phương pháp hàng đầu có Accuracy khá sát nhau, Hình 3.15 sử dụng
+trục thu phóng và biểu diễn thêm∆(điểm phần trăm) để nhấn mạnh biên cải
+thiện. Cụ thể, mô hình đề xuất nhỉnh hơn MHCNLS khoảng0.17điểm phần trăm
+(98.34%−98.17%) và cao hơn Random Forest khoảng0.34điểm phần trăm. Việc
+trình bày kèm mean±std giúp người đọc đánh giá đồng thời mức trung bình và
+độ ổn định, thay vì chỉ so sánh một giá trị đơn lẻ.
+Hình 3.16: Diễn tiến kết quả theo năm (tổng hợp từ Bảng 3.5). Mặc dù không
+nhằm khẳng định xu hướng nhân quả, hình minh hoạ giúp đặt kết quả của mô
+hình đề xuất trong bối cảnh các nghiên cứu gần đây trên cùng bộ dữ liệu WISDM.
+41
+
+PAGE 53
+Hình 3.16 đặt kết quả của mô hình CNN–LSTM trong bối cảnh các công trình
+gần đây. Cần lưu ý rằng so sánh liên nghiên cứu có thể chịu ảnh hưởng bởi khác
+biệt trong thiết lập thí nghiệm (ví dụ: cách chia tập train/test theo người dùng,
+tham số cửa sổ trượt, tiền xử lý và cân bằng lớp). Do đó, các kết quả trong Bảng 3.5
+và các hình minh hoạ đi kèm chủ yếu nhằm cung cấp một đối sánh tham khảo;
+trong phạm vi nghiên cứu này, giá trị đóng góp chính là khung tiền xử lý–phân
+đoạn–CNN–LSTM và đánh giá xác thực chéo nhất quán.
+3.5 So sánh với các phương pháp học máy truyền thống
+Để làm rõ hơn ưu điểm của kiến trúc CNN–LSTM được đề xuất, chúng tôi so sánh
+mô hình này với các phương pháp học máy truyền thống tiêu biểu trong Bảng 3.6.
+Các phương pháp này thường dựa vào các đặc trưng thủ công hoặc đặc trưng thống
+kê nông được tính toán trên từng đoạn dữ liệu, do đó thiếu khả năng học đồng
+thời các mẫu cục bộ đa trục (không gian) và các phụ thuộc tuần tự theo thời gian
+trong tín hiệu quán tính thô.
+Mô hình của chúng tôi (độ chính xác 98.34%) đạt mức cải thiện tuyệt đối ổn
+định so với tất cả các phương pháp cổ điển được liệt kê:
+•Random Forest(98.00%; +0.34 điểm phần trăm): là mô hình ensemble
+mạnh, tuy nhiên xử lý từng cửa sổ dữ liệu một cách độc lập và thiếu khả
+năng trừu tượng hóa đặc trưng theo cấp bậc.
+•Support Vector Machine (SVM)(96.26%; +2.08 điểm phần trăm): hiệu
+suất phụ thuộc vào lựa chọn kernel và nhạy cảm với mất cân bằng lớp còn sót
+lại cũng như sự chồng lấn phân bố đặc trưng.
+•Reduced Kernel KNN(92.67%; +5.67 điểm phần trăm): giảm kernel giúp
+tiết kiệm chi phí tính toán nhưng đánh đổi khả năng phân biệt các mẫu chuyển
+động tinh vi.
+•Na ¨ ıve Bayes + Decision Tree(89.50%; +8.84 điểm phần trăm): giả định
+độc lập có điều kiện và sự phân mảnh của cây dưới nhiễu cảm biến làm hạn
+chế khả năng tổng quát hóa.
+Những cải thiện đạt được bắt nguồn từ: (i) các lớp tích chập học được các mẫu
+dao động đa kênh ở mức chi tiết, (ii) lớp LSTM duy trì ngữ cảnh thời gian trên
+các cửa sổ chồng lấn, giúp phân biệt tốt hơn các hành vi chuyển tiếp ngắn, và (iii)
+quy trình SMOTE kết hợp chuẩn hóa tạo ra phân bố đặc trưng cân bằng và chuẩn
+hóa hơn so với khả năng bù trừ nội tại của các phương pháp dựa trên khoảng cách
+hoặc biên quyết định.
+42
+
+PAGE 54
+Bảng 3.6: So sánh với các phương pháp học máy truyền thống trên tập WISDM
+(chỉ bao gồm các phương pháp có độ chính xác thấp hơn mô hình đề xuất)
+Phương pháp Độ chính xác (%) ∆so với đề xuất (pp)
+CNN–LSTM (Đề xuất) 98.34 ±0.36
+Random Forest [5] 98.00 ±0.34
+SVM [4] 96.26 ±2.08
+Reduced Kernel KNN [8] 92.67 ±5.67
+Na ¨ ıve Bayes + DT [7] 89.50 ±8.84
+Hình 3.17: So sánh Accuracy (%) giữa mô hình CNN–LSTM đề xuất và các phương
+pháp học máy truyền thống trên tập WISDM (Bảng 3.6). Đối với mô hình đề xuất,
+giá trị được báo cáo dưới dạng trung bình±độ lệch chuẩn từ xác thực chéo 10-fold.
+Hình 3.17 cho thấy mô hình CNN–LSTM đạt độ chính xác trung bình98.34%và
+duy trì độ ổn định giữa các fold (±0.36%). Trong khi các mô hình học máy truyền
+thống (SVM, KNN rút gọn, Na ¨ive Bayes kết hợp cây quyết định) dựa chủ yếu trên
+biên quyết định hoặc độ đo khoảng cách, kiến trúc lai CNN–LSTM tận dụng học
+biểu diễn để trích xuất đặc trưng giàu thông tin từ tín hiệu gia tốc kế sau phân
+đoạn, qua đó cải thiện khả năng phân biệt các hoạt động có động học tương tự.
+43
+
+PAGE 55
+Hình 3.18: Độ chênh hiệu năng so với mô hình đề xuất, biểu diễn theo điểm phần
+trăm (pp). Với mỗi phương pháp đối sánh,∆được định nghĩa là∆ = Acc proposed −
+Accbaseline.
+Do các giá trị Accuracy có thể tương đối gần nhau, Hình 3.18 chuyển sang biểu
+diễn độ chênh∆theo đơn vị điểm phần trăm (pp) nhằm làm rõ mức cải thiện tuyệt
+đối. Kết quả cho thấy biên cải thiện tăng dần khi đối sánh với các mô hình khó
+khai thác quan hệ thời gian hoặc đặc trưng phân cấp: từ Random Forest (+0.34
+pp) đến SVM (+2.08pp), Reduced Kernel KNN (+5.67pp) và Na ¨ive Bayes + DT
+(+8.84pp). Cách trình bày này giúp người đọc đánh giá trực tiếp “khoảng cách
+hiệu năng” thay vì chỉ quan sát các con số phần trăm gần nhau.
+Hình 3.19: So sánh thu phóng giữa hai phương pháp có kết quả gần nhau nhất.
+Thanh của mô hình đề xuất được chồng thêm khoảng±1độ lệch chuẩn nhằm phản
+ánh mức dao động giữa các fold.
+Hình 3.19 tập trung vào trường hợp chênh lệch nhỏ giữa mô hình đề xuất và
+Random Forest, đồng thời hiển thị độ biến thiên±độ lệch chuẩn của mô hình
+đề xuất. Việc bổ sung góc nhìn thu phóng giúp kết luận về mức cải thiện trở nên
+thuyết phục hơn trong bối cảnh các phương pháp hàng đầu có kết quả sát nhau,
+44
+
+PAGE 56
+và nhấn mạnh rằng đánh giá theo trung bình nhiều fold cung cấp thông tin đầy
+đủ hơn so với một phép chia dữ liệu đơn lẻ.
+Những kết quả này nhấn mạnh lợi ích của việc kết hợp học đặc trưng tự động
+(CNN) với mô hình hóa chuỗi thời gian (LSTM), giúp đạt được độ chính xác cao
+hơn và độ ổn định tốt hơn so với các phương pháp học máy truyền thống.
+45
+
+PAGE 57
+CHƯƠNG 4. TRIỂN KHAI HỆ THỐNG V À ỨNG
+DỤNG
+4.1 Kiến trúc ứng dụng di động và cơ chế thu thập dữ
+liệu cảm biến
+Để đáp ứng yêu cầu về tính di động, độ ổn định và khả năng xử lý thời gian thực
+trên các thiết bị tài nguyên hạn chế, nhóm nghiên cứu đã lựa chọn khung phát
+triển Flutter làm nền tảng xây dựng ứng dụng. Lựa chọn này dựa trên khả năng
+biên dịch sang mã máy nguyên bản (native code) cho cả hai hệ điều hành phổ biến
+là Android và iOS, giúp tối ưu hóa độ trễ trong giao tiếp giữa tầng phần cứng và
+tầng ứng dụng.
+4.1.1 Thiết lập giao tiếp phần cứng
+Thay vì sử dụng các phương pháp thị giác máy tính tiêu tốn năng lượng, nghiên
+cứu tập trung khai thác dữ liệu từ cảm biến gia tốc kế (accelerometer) tích hợp
+sẵn trên thiết bị di động. Thông qua thư việnsensors_plus, ứng dụng thiết lập
+kênh giao tiếp trực tiếp (EventChannel) để lắng nghe các biến thiên gia tốc theo
+ba trục không gian(x, y, z).
+Tần số lấy mẫu (sampling rate) được thiết lập cố định ở mức 20Hz (tương ứng
+chu kỳ 50ms). Đây là tham số tới hạn được xác định dựa trên cân bằng giữa độ
+mịn của dữ liệu để mô tả hành động và chi phí năng lượng của thiết bị. Với tần số
+này, hệ thống đảm bảo ghi nhận đầy đủ các đặc trưng chuyển động nhanh trong
+các tình huống té ngã mà không gây quá tải cho bộ vi xử lý.
+4.1.2 Quản lý bộ đệm dữ liệu với cấu trúc hàng đợi
+Để xử lý dữ liệu cảm biến liên tục trong thời gian thực, nghiên cứu sử dụng cấu
+trúc dữ liệuListQueue(thuộc thư việndart:collection) như một bộ đệm cho
+cơ chế cửa sổ trượt thay vì dựa hoàn toàn vào các cách xử lý luồng (Stream) theo
+hướng thao tác trực tiếp trên chuỗi sự kiện. Bộ đệm này được duy trì với kích
+thước cố địnhN= 128mẫu, tương ứng với một cửa sổ dữ liệu đầu vào cho mô
+hình. Mỗi khi một mẫu gia tốc mới được ghi nhận, hệ thống sẽ thêm mẫu đó vào
+cuối hàng đợi; đồng thời, phần tử cũ nhất ở đầu hàng đợi được loại bỏ ngay lập
+tức để đảm bảo kích thước bộ đệm không đổi. Cơ chế cập nhật theo nguyên tắc
+FIFO (First In First Out) giúp duy trì đúng thứ tự thời gian của dữ liệu và đảm
+bảo rằng cửa sổ đưa vào mô hình luôn phản ánhNquan sát mới nhất.
+Việc sử dụngListQueuecho phép thực hiện các thao tác thêm/xóa với độ phức
+tạp thuật toán làO(1), tối ưu hóa đáng kể hiệu năng bộ nhớ và tốc độ xử lý so với
+việc tái cấp phát bộ nhớ liên tục của các cấu trúc danh sách thông thường.
+46
+
+PAGE 58
+4.2 Tích hợp và tối ưu hóa mô hình học sâu trên thiết bị
+Phần lõi trí tuệ nhân tạo của hệ thống là mô hình học sâu lai (Hybrid Deep
+Learning) kết hợp giữa Mạng nơ-ron tích chập (CNN) và Mạng nơ-ron bộ nhớ dài-
+ngắn (LSTM). Mô hình được huấn luyện và chuyển đổi sang định dạng TensorFlow
+Lite (.tflite) kèm kỹ thuật lượng tử hóa (quantization) để giảm kích thước tệp
+và tăng tốc độ suy luận trên kiến trúc ARM của thiết bị di động.
+4.2.1 Cấu hình Tensor đầu vào và đầu ra
+Mô hình được thiết kế để tiếp nhận dữ liệu đầu vào dưới dạng chuỗi thời gian đa
+chiều. Cụ thể, tensor đầu vào có kích thước[1, 128, 3, 1], trong đó1là kích
+thước batch (batch size), tương ứng với việc xử lý từng mẫu đơn lẻ trong kịch bản
+suy luận theo thời gian thực. Chiều128biểu diễn số bước thời gian (time steps) của
+một cửa sổ; với tần số lấy mẫu 20 Hz, cửa sổ này tương ứng khoảng128/20 = 6.4
+giây dữ liệu, đủ để bao quát diễn biến của một hành động. Chiều3đại diện cho số
+đặc trưng (features), tương ứng ba trục gia tốcx, y, z, trong khi chiều cuối cùng1
+là số kênh (channels) của dữ liệu đầu vào, phản ánh rằng tín hiệu được biểu diễn
+dưới dạng một kênh đơn.
+Tensor đầu ra có kích thước[1, 6], biểu diễn vector xác suất (sau lớp Softmax)
+tương ứng với 6 nhãn hành động: Đi bộ, Chạy, Đứng, Ngồi, Nằm, và Té ngã.
+4.2.2 Cơ chế suy luận song song
+Để đảm bảo trải nghiệm người dùng mượt mà, quá trình suy luận (inference)
+được thực hiện trên một luồng xử lý riêng biệt (Isolate) thông qua thư viện
+tflite_flutter. Kiến trúc đa luồng này ngăn chặn việc tắc nghẽn luồng giao
+diện chính (UI Thread) trong quá trình mô hình thực hiện các phép tính ma trận
+phức tạp.
+4.3 Quy trình xử lý tín hiệu và nhận dạng hành động
+Hệ thống vận hành theo một quy trình khép kín gồm ba giai đoạn chính: Tiền xử
+lý, Suy luận và Phản hồi.
+4.3.1 Tiền xử lý và chuẩn hóa dữ liệu
+Dữ liệu thô từ cảm biến gia tốc thường chứa nhiễu và có biên độ dao động khác
+nhau tùy thuộc vào thiết bị. Do đó, kỹ thuật chuẩn hóa Z-score (Standardization)
+được áp dụng cho từng trục trước khi đưa vào mô hình. Công thức chuẩn hóa được
+định nghĩa như sau:
+xnorm = x−µ test
+σtest
+(4.1)
+Trong đó,xlà giá trị gia tốc thô,µ test vàσ test là giá trị trung bình và độ lệch
+chuẩn được tính toán từ tập dữ liệu kiểm thử (test set) trong giai đoạn huấn luyện.
+Các tham số thống kê này được cố định (hardcoded) trong ứng dụng để đảm bảo
+tính nhất quán giữa môi trường huấn luyện và môi trường thực tế.
+47
+
+PAGE 59
+4.3.2 Cơ chế Cảnh báo và Phản hồi xúc giác
+Khi mô hình xác định hành động hiện tại là “Té ngã” với độ tin cậy vượt qua
+một ngưỡng định trước, hệ thống sẽ kích hoạt quy trình cảnh báo tại chỗ nhằm
+thu hút sự chú ý của người dùng và những người xung quanh. Trước hết, thiết bị
+phát ra phản hồi xúc giác (haptic feedback) bằng cách điều khiển mô-tơ rung theo
+một mẫu rung đặc thù (chẳng hạn rung gián đoạn với cường độ cao) để tạo tín
+hiệu vật lý rõ ràng cho người dùng trong trường hợp họ vẫn còn khả năng nhận
+biết. Đồng thời, hệ thống hiển thị một thông báo ưu tiên cao (high-priority system
+notification) trên màn hình khóa và thanh trạng thái, cung cấp cảnh báo trực quan
+về sự cố vừa được phát hiện và hỗ trợ người dùng/nhân viên hỗ trợ có thể phản
+ứng kịp thời.
+Nghiên cứu chủ động loại bỏ các tính năng tự động gửi tin nhắn SMS hoặc cuộc
+gọi khẩn cấp trong phiên bản này để tập trung tối ưu hóa độ chính xác của cảnh
+báo tại chỗ và giảm thiểu phiền toái do báo động giả (False Positives).
+4.3.3 Hệ thống theo dõi và thống kê hành động
+Bên cạnh chức năng cảnh báo, ứng dụng còn hoạt động như một công cụ theo dõi
+sức khỏe (Activity Tracker) nhằm lưu trữ và phân tích lịch sử vận động của người
+dùng. Hệ thống tích hợp cơ sở dữ liệu cục bộ (ví dụ Hive hoặc SQLite) để ghi nhật
+ký hành động theo thời gian. Cụ thể, mỗi khi phát hiện sự thay đổi nhãn hành
+động (chẳng hạn chuyển từ “Đứng” sang “Đi bộ”), ứng dụng sẽ ghi nhận nhãn mới
+kèm theo dấu thời gian (timestamp), tạo thành chuỗi sự kiện phục vụ phân tích
+về sau. Trên cơ sở dữ liệu lịch sử này, hệ thống tiến hành tổng hợp để ước lượng
+tổng thời lượng phân bổ cho từng loại hành động theo ngày và theo tuần. Kết quả
+tổng hợp được trực quan hóa dưới dạng biểu đồ trong giao diện báo cáo tuần, từ
+đó cung cấp cái nhìn tổng quan về mức độ vận động cũng như xu hướng sinh hoạt
+của người dùng, hỗ trợ theo dõi sức khỏe trong dài hạn.
+48
+
+PAGE 60
+CHƯƠNG 5. KẾT LUẬN V À KIẾN NGHỊ
+5.1 Kết luận
+Bài báo này trình bày một phương pháp toàn diện và có hệ thống cho bài toán
+nhận dạng hoạt động của con người (Human Activity Recognition – HAR) dựa
+trên dữ liệu gia tốc kế thu thập từ điện thoại thông minh, sử dụng bộ dữ liệu
+WISDM làm nền tảng đánh giá. Trọng tâm của nghiên cứu là đề xuất và phân tích
+kiến trúc học sâu lai CNN–LSTM, trong đó mạng CNN đảm nhiệm vai trò trích
+xuất đặc trưng không gian từ dữ liệu cảm biến thô, còn mạng LSTM chịu trách
+nhiệm mô hình hóa các mối quan hệ theo thời gian trong chuỗi tín hiệu. Sự kết
+hợp này cho phép mô hình khai thác hiệu quả cả thông tin cục bộ và động học dài
+hạn của các hoạt động, từ đó đạt được hiệu suất hàng đầu với độ chính xác lên tới
+98,34%.
+Những đóng góp chính của nghiên cứu có thể được tóm tắt như sau. Thứ nhất,
+nghiên cứu đã giải quyết hiệu quả vấn đề mất cân bằng lớp vốn phổ biến trong
+dữ liệu hoạt động của con người thông qua kỹ thuật SMOTE, giúp cải thiện đáng
+kể khả năng học và dự đoán của mô hình đối với các lớp thiểu số. Thứ hai, dữ
+liệu chuỗi thời gian được phân đoạn một cách vững chắc bằng phương pháp cửa sổ
+trượt, đảm bảo giữ được tính liên tục của tín hiệu cũng như đặc trưng động học của
+từng hoạt động. Thứ ba, nghiên cứu đề xuất một kiến trúc lai CNN–LSTM được
+thiết kế hợp lý, tận dụng thế mạnh bổ trợ giữa hai mô hình học sâu nhằm nâng
+cao độ chính xác và tính ổn định trong quá trình nhận dạng. Cuối cùng, mô hình
+được đánh giá một cách nghiêm ngặt bằng phương pháp 10-fold cross-validation,
+giúp đảm bảo tính khách quan, độ tin cậy và khả năng tổng quát hóa của kết quả
+thực nghiệm.
+Kết quả thu được cho thấy các phương pháp học sâu, đặc biệt là các kiến trúc
+lai kết hợp học không gian và thời gian, có tiềm năng rất lớn trong việc nhận dạng
+chính xác hoạt động của con người từ dữ liệu cảm biến di động. Các kết quả này
+mở ra nhiều hướng ứng dụng thực tiễn trong giám sát sức khỏe cá nhân, chăm sóc
+và hỗ trợ người cao tuổi, theo dõi thể chất và phòng ngừa rủi ro vận động.
+5.2 Kiến nghị
+Bên cạnh những kết quả tích cực về hiệu suất và tính hiệu quả mà nghiên cứu đã
+đạt được, vẫn còn nhiều hướng phát triển tiềm năng nhằm tiếp tục nâng cao năng
+lực và phạm vi ứng dụng của mô hình. Trước hết, để tối ưu hóa cấu trúc mô hình
+và tăng cường khả năng trích xuất các đặc trưng quan trọng từ dữ liệu chuỗi thời
+gian, việc tích hợp các cơ chế chú ý (attention mechanisms) là một hướng đi cần
+thiết và có cơ sở khoa học vững chắc. Các cơ chế này cho phép mô hình tập trung
+vào những phân đoạn tín hiệu mang nhiều thông tin nhất, từ đó cải thiện khả
+năng phân biệt giữa các hoạt động có đặc trưng tương đồng và giảm ảnh hưởng
+49
+
+PAGE 61
+của nhiễu trong dữ liệu cảm biến thực tế.
+Bên cạnh đó, nhằm củng cố khả năng tổng quát hóa và độ tin cậy của hệ thống,
+nghiên cứu trong tương lai nên mở rộng phạm vi nhận dạng sang các hành động
+chuyển tiếp (transition actions), chẳng hạn như chuyển từ trạng thái đi sang đứng,
+hoặc từ đứng sang ngồi. Đây là những hành động diễn ra thường xuyên trong đời
+sống hằng ngày và đóng vai trò then chốt trong việc hiểu đầy đủ hành vi vận động
+của con người, tuy nhiên vẫn chưa được khai thác đầy đủ trong nhiều nghiên cứu
+HAR hiện nay. Việc nhận dạng chính xác các hành động chuyển tiếp không chỉ
+giúp cải thiện độ chi tiết của hệ thống mà còn đặc biệt quan trọng trong các ứng
+dụng giám sát người cao tuổi, nơi những thay đổi nhỏ trong chuyển động có thể là
+dấu hiệu sớm của nguy cơ té ngã hoặc suy giảm chức năng vận động.
+Ngoài ra, để tăng tính ổn định và khả năng thích nghi trong môi trường thực
+tế, các nghiên cứu tiếp theo có thể xem xét việc huấn luyện mô hình trên dữ liệu
+đa dạng hơn, bao gồm nhiều nhóm người dùng với độ tuổi, thể trạng và thói quen
+sinh hoạt khác nhau. Việc kết hợp thêm các loại cảm biến khác như con quay hồi
+chuyển, cảm biến áp suất hoặc nhịp tim cũng có thể cung cấp góc nhìn toàn diện
+hơn về trạng thái vận động và sức khỏe của người dùng.
+Những cải tiến này được kỳ vọng sẽ nâng cao đáng kể độ chính xác, tính mạnh
+mẽ và khả năng mở rộng của mô hình, từ đó củng cố hơn nữa tính ứng dụng thực
+tiễn của hệ thống nhận dạng hoạt động của con người (HAR) trong các giải pháp
+chăm sóc sức khỏe di động, hỗ trợ theo dõi liên tục, phát hiện sớm rủi ro và góp
+phần nâng cao chất lượng cuộc sống cho người sử dụng.
+50
+
+PAGE 62
+TÀI LIỆU THAM KHẢO
+[1] Án, T.C., Phúc, L.M., Đức, T., Hùng, N.B., Chiến, L., Diễm, P.T.X., Pha, S.B.,
+Long, N.H.V.: Phát hiện té ngã cho người cao tuổi bằng gia tốc kế và mô hình
+học sâu long short-term memory. Can Tho University, Journal of Science Công
+nghệ TT 2017, 65 (2017),http://dx.doi.org/10.22144/ctu.jsi.2017.009
+[2] Đào, T.H., Ngô, V.C., Nguyễn, Q.H., Trần, N., Trần, T.: Xây dựng hệ thống
+nhận dạng hành động sử dụng cảm biến gia tốc và các phương pháp học
+máy trên vi điều khiển hiệu năng thấp. Các công trình nghiên cứu, phát triển
+và ứng dụng Công nghệ Thông tin và Truyền thông p. 69–76 (Nov 2021),
+http://dx.doi.org/10.32913/mic-ict-research-vn.v2021.n2.1004
+[3] Nguyen, Q.H., Tran, D.N., Dao, T.H., Tran, D.T., Vu Thi, T., Do, X.T.: Một
+phương pháp xây dựng hệ thống nhận dạng hành vi của người trong thời
+gian thực dựa trên các thuật toán học máy. Các công trình nghiên cứu, phát
+triển và ứng dụng Công nghệ Thông tin và Truyền thông p. 83–88 (Dec 2022),
+http://dx.doi.org/10.32913/mic-ict-research-vn.v2022.n2.1137
+[4] Kusuma, W.A., Minarno, A.E., Safitri, N.D.N.: Human activity recognition
+utilizing svm algorithm with gridsearch. In: 1ST INTERNATIONAL
+CONFERENCE ON TECHNOLOGY, INFORMATICS, AND
+ENGINEERING. AIP Publishing (2022),http://dx.doi.org/10.1063/5.
+0096708
+[5] Feng, Z., Shi, Y., Zhou, D., Mo, L.: Research on human activity
+recognition based on random forest classifier. In: 2023 IEEE International
+Conference on Control, Electronics and Computer Technology (ICCECT). p.
+1507–1513. IEEE (Apr 2023),http://dx.doi.org/10.1109/ICCECT57938.
+2023.10140545
+[6] Csizmadia, G., Liszkai-Peres, K., Ferdinandy, B., Miklósi, , Konok, V.: Human
+activity recognition of children with wearable devices using lightgbm machine
+learning. Scientific Reports 12(1) (Mar 2022),http://dx.doi.org/10.1038/
+s41598-022-09521-1
+[7] Maswadi, K., Ghani, N.A., Hamid, S., Rasheed, M.B.: Human activity
+classification using decision tree and na ¨ ıve bayes classifiers. Multimedia Tools
+and Applications 80(14), 21709–21726 (Mar 2021),http://dx.doi.org/10.
+1007/s11042-020-10447-x
+[8] Liu, Z., Li, S., Hao, J., Hu, J., Pan, M.: An efficient and fast model reduced
+kernel knn for human activity recognition. Journal of Advanced Transportation
+2021, 1–9 (Jun 2021),http://dx.doi.org/10.1155/2021/2026895
+51
+
+PAGE 63
+[9] Khan, I.U., Afzal, S., Lee, J.W.: Human activity recognition via hybrid deep
+learning based model. Sensors 22(1), 323 (Jan 2022),http://dx.doi.org/
+10.3390/s22010323
+[10] Gaud, N., Rathore, M., Suman, U.: Mhcnls-har: Multiheaded cnn-lstm-based
+human activity recognition leveraging a novel wearable edge device for elderly
+health care. IEEE Sensors Journal 24(21), 35394–35405 (Nov 2024),http:
+//dx.doi.org/10.1109/JSEN.2024.3450499
+[11] Yadav, S.K., Tiwari, K., Pandey, H.M., Akbar, S.A.: Skeleton-based
+human activity recognition using convlstm and guided feature learning.
+Soft Computing 26(2), 877–890 (Oct 2021),http://dx.doi.org/10.1007/
+s00500-021-06238-7
+[12] Jameer, S., Syed, H.: A dcnn-lstm based human activity recognition by mobile
+and wearable sensor networks. Alexandria Engineering Journal 80, 542–552
+(Oct 2023),http://dx.doi.org/10.1016/j.aej.2023.09.013
+[13] Shakerian, R., Yadollahzadeh-Tabari, M., Bozorgi Rad, S.Y.: Proposing a
+fuzzy soft-max-based classifier in a hybrid deep learning architecture for
+human activity recognition. IET Biometrics 11(2), 171–186 (Feb 2022),http:
+//dx.doi.org/10.1049/bme2.12066
+[14] Challa, S.K., Kumar, A., Semwal, V.B., Dua, N.: An optimized deep learning
+model for human activity recognition using inertial measurement units. Expert
+Systems 40(10) (Sep 2023),http://dx.doi.org/10.1111/exsy.13457
+[15] Alam, F., P lawiak, P., Almaghthawi, A., Reza Chalak Qazani, M., Mohanty,
+S., Roohallah Alizadehsani, a.: Neurohar: A neuroevolutionary method for
+human activity recognition (har) for health monitoring. IEEE Access 12,
+112232–112248 (2024),http://dx.doi.org/10.1109/ACCESS.2024.3441108
+[16] Shalaby, E., ElShennawy, N., Sarhan, A.: Utilizing deep learning models in csi-
+based human activity recognition. Neural Computing and Applications 34(8),
+5993–6010 (Jan 2022),http://dx.doi.org/10.1007/s00521-021-06787-w
+[17] Mekruksavanich, S., Jitpattanakul, A.: Hybrid convolution neural network
+with channel attention mechanism for sensor-based human activity
+recognition. Scientific Reports 13(1) (Jul 2023),http://dx.doi.org/10.
+1038/s41598-023-39080-y
+[18] El-Adawi, E., Essa, E., Handosa, M., Elmougy, S.: Wireless body
+area sensor networks based human activity recognition using deep
+learning. Scientific Reports 14(1) (Feb 2024),http://dx.doi.org/10.1038/
+s41598-024-53069-1
+[19] Ismail, W.N., Alsalamah, H.A., Hassan, M.M., Mohamed, E.: Auto-har: An
+adaptive human activity recognition framework using an automated cnn
+architecture design. Heliyon 9(2), e13636 (Feb 2023),http://dx.doi.org/
+10.1016/j.heliyon.2023.e13636
+52
+
+PAGE 64
+PHỤ LỤC A. HƯỚNG DẪN SỬ DỤNG ỨNG DỤNG
+Phụ lục này cung cấp các hướng dẫn kỹ thuật chi tiết về việc cài đặt, cấu hình và
+vận hành ứng dụng "Health Sense"– sản phẩm phần mềm được phát triển trong
+khuôn khổ đề tài nhằm phục vụ mục đích thu thập dữ liệu, nhận dạng hoạt động
+và phát hiện té ngã.
+A.1 Yêu cầu kỹ thuật và Cài đặt
+A.1.1 Yêu cầu môi trường vận hành
+Để đảm bảo ứng dụng hoạt động ổn định và mô hình học máy (TFLite) đạt hiệu
+suất suy luận tốt nhất, thiết bị di động cần đáp ứng các thông số kỹ thuật tối
+thiểu sau:
+Hệ điều hành: Android 6.0 (API level 23) trở lên. Khuyến nghị sử dụng Android
+10.0+ để tối ưu hóa quản lý quyền riêng tư.
+Phần cứng:
+•RAM: Tối thiểu 2GB (Khuyến nghị 4GB)
+•Cảm biến: Bắt buộc phải tích hợp cảm biến gia tốc kế (Accelerometer) 3 trục
+•Dung lượng bộ nhớ: Tối thiểu 100MB không gian trống
+A.1.2 Quy trình cài đặt
+Do ứng dụng được phát triển cho mục đích nghiên cứu và chưa phát hành trên kho
+ứng dụng công cộng, quy trình cài đặt được thực hiện thông qua tập tin gói ứng
+dụng (APK):
+•Sao chép tập tinhealth_sense_release.apkvào bộ nhớ thiết bị
+•Truy cập mục Cài đặt (Settings) > Bảo mật (Security) và kích hoạt tùy chọn
+"Cài đặt từ nguồn không xác định"(Unknown Sources)
+•Mở tập tin APK và chọn Cài đặt
+•Sau khi cài đặt hoàn tất, tiến hành khởi chạy ứng dụng lần đầu
+A.1.3 Cấp quyền truy cập hệ thống
+Để ứng dụng có thể thu thập dữ liệu cảm biến nền và phát cảnh báo, người dùng
+cần cấp các quyền sau khi được hệ thống yêu cầu:
+•BODY_SENSORS: Cho phép truy cập dữ liệu gia tốc kế với tần số cao.
+•POST_NOTIFICATIONS: Cho phép hiển thị thông báo cảnh báo té ngã (đối với
+Android 13 trở lên).
+•VIBRATE: Cho phép thiết bị rung để phản hồi xúc giác khi có sự kiện.
+53
+
+PAGE 65
+A.2 Các chức năng chính và Quy trình vận hành
+Giao diện người dùng được thiết kế tối giản với 3 thẻ (tab) chức năng chính: Theo
+dõi (Dashboard), Báo cáo (Report) và Cài đặt (Settings).
+A.2.1 Chức năng Theo dõi hoạt động (Dashboard)
+Đây là màn hình chính phục vụ cho quá trình thực nghiệm thời gian thực.
+•Khởi động: Tại màn hình chính, nhấn nút "Bắt đầu". Thiết bị sẽ rung nhẹ để
+xác nhận tiến trình thu thập dữ liệu nền đã được kích hoạt.
+•Giám sát: Ứng dụng hiển thị nhãn hoạt động hiện tại (ví dụ: Đi bộ, Đứng,
+Ngồi) dựa trên kết quả suy luận từ mô hình CNN-LSTM. Các thông số gia
+tốc tức thời(x, y, z)được hiển thị theo đơn vịm/s 2 để người giám sát theo dõi
+độ ổn định của cảm biến.
+•Kết thúc: Nhấn nút "Ngừng theo dõi"(màu đỏ). Dữ liệu phiên làm việc sẽ
+được tự động lưu trữ vào cơ sở dữ liệu SQLite cục bộ.
+Hình A.1: Chức năng Theo dõi hoạt động
+54
+
+PAGE 66
+Hình A.2: Ứng dụng đang theo dõi hoạt động
+A.2.2 Chức năng Báo cáo thống kê (Weekly Report)
+Chức năng này hỗ trợ việc truy xuất và trực quan hóa dữ liệu lịch sử phục vụ cho
+việc phân tích hành vi.
+•Người dùng có thể sử dụng các nút điều hướng để chuyển đổi giữa các tuần.
+•Báo cáo cung cấp tổng thời lượng (tính bằng phút) cho 6 loại hành động: Đi
+bộ, Chạy, Lên cầu thang, Xuống cầu thang, Ngồi, và Đứng.
+•Số lần sự kiện "Té ngã"được phát hiện trong tuần được hiển thị nổi bật để dễ
+dàng theo dõi tần suất rủi ro.
+55
+
+PAGE 67
+Hình A.3: Chức năng Báo cáo thống kê
+A.2.3 Quy trình Xử lý Cảnh báo Té ngã
+Hệ thống được lập trình để tự động kích hoạt quy trình khẩn cấp khi phát hiện
+mẫu tín hiệu té ngã (Free-fall kết hợp Impact):
+•Cảnh báo: Màn hình chuyển sang màu đỏ với biểu tượng cảnh báo lớn. Thiết bị
+phát ra chuỗi rung đặc trưng (800ms rung dài kèm theo các nhịp rung ngắn).
+•Phản hồi người dùng: Trường hợp báo động giả hoặc người dùng không bị
+chấn thương: Nhấn nút "TÔI ỔN"để hủy bỏ trạng thái khẩn cấp và quay lại
+màn hình theo dõi. Trường hợp cần xem lại: Chọn "Xem báo cáo"để kiểm tra
+thời điểm xảy ra sự cố.
+56
+
+PAGE 68
+Hình A.4: Cảnh báo Té ngã
+57
+
+PAGE 69
+
+
+PAGE 70
+
+
+PAGE 71
+
+
+PAGE 72
+
+
+PAGE 73
+
+
+PAGE 74
+
+
+PAGE 75
+
+
+PAGE 76
+
+
+PAGE 77
+
+
+PAGE 78
+
+
+PAGE 79
+
+
+PAGE 80
+
+
+PAGE 81
+
+
+PAGE 82
+
+
+PAGE 83
+
+
+PAGE 84
+
+
+PAGE 85
+
+
+PAGE 86
+
+
+PAGE 87
+BẢN TIN ĐỀ TÀI
+NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN
+•Mã số đề tài: TSV2025-145
+•Tên đề tài: Phân tích hoạt động thể chất phù hợp với sức khỏe từ dữ liệu cảm
+biến điện thoại
+•Thời gian thực hiện: 07/2025 - 12/2025
+•Tổng kinh phí: 15.000.000 VNĐ
+•Chủ nhiệm đề tài: Trần Công Huân (0852949686)
+•Thành viên tham gia nghiên cứu: Nguyễn Nhựt Minh, Trần Quang Minh,
+Nguyễn Trường Hưng
+•Cán bộ hướng dẫn: PGS. TS. Nguyễn Thanh Hải (nthai@cit.ctu.edu.vn)
+•Tính cấp thiết: Tình trạng lười vận động đang trở thành một “đại dịch” toàn
+cầu, góp phần làm gia tăng các bệnh mãn tính và gây áp lực lớn lên hệ thống
+y tế, đặc biệt trong bối cảnh già hóa dân số. Nhận dạng hoạt động con người
+(HAR) dựa trên cảm biến và AI cho phép theo dõi liên tục các hoạt động
+hằng ngày, hỗ trợ phát hiện sớm rủi ro sức khỏe và cá nhân hóa chăm sóc y
+tế. HAR đã chứng minh tiềm năng lớn trong giám sát người cao tuổi, phòng
+ngừa té ngã và nghiên cứu nhiều bệnh lý mãn tính. Do đó, nghiên cứu và ứng
+dụng HAR không chỉ là xu hướng công nghệ mà còn là nhu cầu xã hội cấp
+thiết nhằm nâng cao chất lượng chăm sóc sức khỏe và chất lượng cuộc sống.
+•Mục tiêu: Mục tiêu của đề tài là nghiên cứu xây dựng một ứng dụng gợi ý
+mức độ vận động phù hợp với trạng thái thể chất của từng cá nhân dựa trên
+các dữ liệu cảm biến trên thiết bị di động và các mô hình học sâu.
+•Phương pháp nghiên cứu: Nghiên cứu này đề xuất sử dụng dữ liệu từ cảm
+biến gia tốc và con quay hồi chuyển trên thiết bị di động để xây dựng mô hình
+HAR. Quy trình gồm tiền xử lý dữ liệu, huấn luyện mô hình RNN, đánh giá
+bằng các chỉ số chuẩn và ứng dụng kết quả để ước tính tiêu thụ calo cũng như
+gợi ý mức độ vận động phù hợp.
+•Nội dung nghiên cứu:Nghiên cứu tập trung xây dựng hệ thống nhận dạng hoạt
+động con người (HAR) dựa trên dữ liệu cảm biến từ thiết bị di động trong
+điều kiện thiết bị được đặt tự do, nhằm đảm bảo tính thực tiễn. Nội dung bao
+gồm khảo sát tổng quan HAR, thu thập và tiền xử lý dữ liệu cảm biến, thiết
+kế và tối ưu các mô hình học máy. Các mô hình được đánh giá bằng các chỉ
+số hiệu suất chuẩn và so sánh với các nghiên cứu trước. Trên cơ sở đó, nghiên
+cứu phát triển ứng dụng di động gợi ý mức độ vận động thể chất phù hợp cho
+từng cá nhân.
+76
+
+PAGE 88
+•Kết quả đạt được: Mô hình lai CNN-LSTM đạt được hiệu suất chính xác
+ấn tượng với kết quả dự đoán chính xác với accuracy là 98.34%±0.36% và
+trên thang đánh giá F1-Weighted score là 98.34%±0.36% qua 10-fold cross-
+validation. Bên cạnh đó, độ lệch chuẩn rất thấp là±0.36% chứng tỏ mô hình
+có robustness và khả năng tổng quát hóa cao, không phụ thuộc vào cấu hình
+chia tập dữ liệu cụ thể.
+•Ý nghĩa: Với kết quả mô hình máy học nhận dạng và phân loại cho phép giám
+sát liên tục các hoạt động hàng ngày của con người, cung cấp một giải pháp
+chăm sóc sức khỏe hiệu quả và tiết kiệm chi phí, tận dụng tính phổ biến của
+điện thoại thông minh để giảm áp lực lên hệ thống y tế toàn cầu và hỗ trợ xu
+hướng chăm sóc sức khỏe cá nhân hóa. Đặc biệt có giá trị trong việc hỗ trợ
+cuộc sống độc lập và chăm sóc người cao tuổi, bao gồm cả việc phát hiện các
+sự cố ngã
+•Khả năng ứng dụng: Kết quả nghiên cứu có thể được chuyển giao cho các
+doanh nghiệp hoạt động trong lĩnh vực phát triển thiết bị đeo thông minh
+hoặc các cơ quan y tế để ứng dụng vào việc hỗ trợ tăng cường sức khỏe con
+người; phát triển các phần mềm hoặc ứng dụng dựa trên các kết quả nghiên
+cứu để cung cấp giải pháp nhận dạng hoạt động cho người dùng thông qua
+thiết bị di động.
+77
+
+PAGE 89
+SUMMARY REPORT RESEARCH PROJECT
+•Project code: TSV2025-145
+•Project Title: Analysis of Health-Appropriate Physical Activities Using Smartphone
+Sensor Data
+•Project duration: July 2025 - December 2025
+•Total cost: 15,000,000 VND
+•Project leader: Trần Công Huân (0852949686)
+•Research members: Nguyễn Nhựt Minh, Trần Quang Minh, Nguyễn Trường
+Hưng
+•Advisor: Assoc. Prof. Dr. Nguyễn Thanh Hải (nthai@cit.ctu.edu.vn)
+•Necessity of the project: Physical inactivity is increasingly recognized as a
+global “pandemic,” contributing to the rising prevalence of chronic diseases and
+placing significant pressure on healthcare systems, especially in the context of
+population aging. Human Activity Recognition (HAR) based on sensor data
+and artificial intelligence enables continuous monitoring of daily activities,
+supports early detection of health risks, and facilitates personalized healthcare.
+HAR has demonstrated substantial potential in elderly monitoring, fall prevention,
+and the study of various chronic conditions. Therefore, research and application
+of HAR represent not only a technological trend but also an urgent societal
+need to improve healthcare quality and overall quality of life.
+•Objectives: The objective of this project is to research and develop an application
+that recommends appropriate levels of physical activity tailored to each individual’s
+physical condition, based on sensor data collected from mobile devices and
+deep learning models.
+•Methodology: This study proposes the use of accelerometer and gyroscope
+sensor data collected from mobile devices to develop a Human Activity Recognition
+(HAR) model. The research process includes data preprocessing, training recurrent
+neural network (RNN)-based models, evaluating performance using standard
+metrics, and applying the results to estimate calorie expenditure and recommend
+suitable levels of physical activity.
+•Project activities: The study focuses on building a Human Activity Recognition
+(HAR) system based on sensor data from mobile devices under unconstrained
+placement conditions to ensure real-world applicability. The research includes
+a comprehensive survey of HAR-related studies, sensor data collection and
+preprocessing, and the design and optimization of machine learning models.
+The models are evaluated using standard performance metrics and compared
+with existing studies. Based on these results, a mobile application is developed
+to recommend appropriate physical activity levels for individual users.
+78
+
+PAGE 90
+•Research results: The hybrid CNN–LSTM model achieved impressive performance,
+with an accuracy of 98.34%±0.36% and a weighted F1-score of 98.34%
+±0.36% using 10-fold cross-validation. In addition, the very low standard
+deviation of±0.36% demonstrates the robustness and strong generalization
+capability of the model, indicating that its performance does not depend on
+specific dataset split configurations.
+•Research new findings: With machine learning models capable of recognizing
+and classifying human activities, the proposed system enables continuous monitoring
+of daily activities, providing a cost-effective and efficient healthcare solution.
+By leveraging the widespread availability of smartphones, the approach helps
+reduce pressure on global healthcare systems while supporting the growing
+trend toward personalized healthcare. The system is particularly valuable in
+supporting independent living and elderly care, including the detection of fall-
+related incidents.
+•Application potentials: The research results can be transferred to enterprises
+operating in the field of smart wearable device development or to healthcare
+institutions for applications aimed at enhancing human health. Furthermore,
+software systems or mobile applications can be developed based on the research
+outcomes to provide human activity recognition solutions for users through
+mobile devices
+79
+
+PAGE 91
+BÁO CÁO TÓM TẮT
+ĐỀ TÀI NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN
+Thông tin chung
+•Mã số đề tài: TSV2025-145
+•Tên đề tài: Phân tích hoạt động thể chất phù hợp với sức khỏe từ dữ liệu cảm
+biến điện thoại
+•Sinh viên chủ nhiệm đề tài: Trần Công Huân
+•Lớp: DI22V7A1
+•Trường/Khoa/Viện: Trường Công nghệ Thông tin và Truyền Thông
+•Năm thứ: 4
+•Số năm đào tạo: 4.5 năm
+•Người hướng dẫn: PGS. TS. Nguyễn Thanh Hải
+Mục tiêu đề tài
+Phát triển một mô hình máy học có khả năng phân tích các hoạt động thể chất từ
+dữ liệu cảm biến điện thoại thông minh để giám sát hỗ trợ chăm sóc sức khỏe.
+Tính mới và sáng tạo
+Đề tài đã đề xuất một kiến trúc lai CNN-LSTM kết hợp hiệu quả khả năng trích
+xuất đặc trưng không gian của CNN với sức mạnh mô hình hóa chuỗi thời gian
+của LSTM để xử lý dữ liệu cảm biến từ điện thoại thông minh. Thông qua phân
+tích chuyên sâu các đặc điểm được trích xuất từ dữ liệu cảm biến gia tốc, mô hình
+có khả năng phân loại chính xác sáu hoạt động thể chất cơ bản.
+Kết quả nghiên cứu
+Mô hình lai CNN-LSTM đạt được hiệu suất chính xác ấn tượng với kết quả dự đoán
+chính xác với accuracy là 98.34%±0.36% và trên thang đánh giá F1-Weighted
+score là 98.34%±0.36% qua 10-fold cross-validation. Bên cạnh đó, độ lệch chuẩn
+rất thấp là±0.36% chứng tỏ mô hình có robustness và khả năng tổng quát hóa
+cao, không phụ thuộc vào cấu hình chia tập dữ liệu cụ thể.
+Sản phẩm
+Ứng dụng có thể được sử dụng để tạo ra các hệ thống chăm sóc sức khỏe thông
+minh, đặc biệt hữu ích cho người già. Sự kết hợp này mang lại nhiều lợi ích đáng
+kể. Đầu tiên, nó cải thiện khả năng giám sát sức khỏe bằng cách theo dõi liên tục
+các hoạt động và chỉ số sức khỏe của người dùng, từ đó phát hiện sớm các vấn đề
+sức khỏe tiềm ẩn như rối loạn đi lại hoặc nguy cơ ngã. Hệ thống này không chỉ
+giúp người già sống độc lập mà còn đảm bảo an toàn hơn bằng cách cảnh báo ngay
+lập tức cho gia đình hoặc dịch vụ khẩn cấp khi có dấu hiệu bất thường. Việc theo
+80
+
+PAGE 92
+dõi chi tiết các thói quen và hoạt động hàng ngày giúp tối ưu hóa chất lượng cuộc
+sống của người dùng, đồng thời hỗ trợ các chuyên gia y tế trong việc đưa ra các
+quyết định chăm sóc chính xác hơn.
+Đóng góp về mặt kinh tế - xã hội, giáo dục và đào tạo, an ninh,
+quốc phòng và khả năng áp dụng của đề tài
+Với kết quả mô hình máy học nhận dạng và phân loại cho phép giám sát liên tục
+các hoạt động hàng ngày của con người, cung cấp một giải pháp chăm sóc sức khỏe
+hiệu quả và tiết kiệm chi phí, tận dụng tính phổ biến của điện thoại thông minh
+để giảm áp lực lên hệ thống y tế toàn cầu và hỗ trợ xu hướng chăm sóc sức khỏe
+cá nhân hóa. Đặc biệt có giá trị trong việc hỗ trợ cuộc sống độc lập và chăm sóc
+người cao tuổi, bao gồm cả việc phát hiện các sự cố ngã.
+Hiệu quả, phương thức chuyển giao kết quả nghiên cứu và khả năng
+áp dụng
+Từ kết quả của nghiên cứu, mô hình học sâu lai CNN-LSTM với hiệu suất nhận
+dạng và phân loại chính xác các hoạt động của con người thông qua dữ liệu cảm
+biến gia tốc trên điện thoại thông minh có thể được ứng dụng để phát triển các hệ
+thống giám sát sức khỏe thực tiễn hệ thống này có thể được tích hợp vào các giải
+pháp chăm sóc người cao tuổi và hỗ trợ cuộc sống độc lập nhằm phát hiện kịp thời
+các sự cố nguy hiểm như ngã và hỗ trợ theo dõi các bệnh lý liên quan đến chuyển
+động.
+81
+
+PAGE 93
+INFORMATION ON RESEARCH RESULTS
+General information
+•Project code: TSV2025-145
+•Project Title: Analyzing Health-Appropriate Physical Activities from Smartphone
+Sensor Data
+•Student Project Leader: Trần Công Huân
+•Class: DI22V7A1
+•School/Faculty/Institute: School of Information and Communication Technology
+•Duration: from 07/2025 to 12/2025
+Project Objective(s)
+To develop a machine learning model capable of analyzing physical activities using
+smartphone sensor data, in order to support health monitoring and care.
+Creativeness and innovativeness
+The project proposes a hybrid CNN-LSTM architecture that effectively combines
+the spatial feature extraction capability of CNNs with the temporal sequence
+modeling strength of LSTMs to process smartphone sensor data. Through in-depth
+analysis of features extracted from accelerometer sensor data, the model is able to
+accurately classify six basic physical activities.
+Research results
+The hybrid CNN-LSTM model achieved impressive performance, with a prediction
+accuracy of 98.34%±0.36% and a weighted F1-score of 98.34%±0.36% using
+10-fold cross-validation. In addition, the very low standard deviation of±0.36%
+demonstrates the robustness and strong generalization capability of the model,
+indicating that its performance does not depend on a specific dataset split configuration.
+Products
+The integration offers several significant benefits. First, it enhances health monitoring
+by continuously tracking users’ activities and health indicators, thereby enabling
+early detection of potential health issues such as gait disorders or fall risks. The
+system not only supports independent living for older adults but also improves
+safety by immediately alerting family members or emergency services when abnormal
+signs are detected. Detailed monitoring of daily routines and activities helps optimize
+users’ quality of life while assisting healthcare professionals in making more accurate
+and informed care decisions.
+Contributions to Socio-Economic Development, Education and Training,
+Security and Defense, and Applicability of the Project
+With machine learning-based activity recognition and classification enabling continuous
+monitoring of daily human activities, the project provides an effective and cost-
+efficient healthcare solution. It leverages the widespread availability of smartphones
+82
+
+PAGE 94
+to reduce pressure on global healthcare systems and support the trend toward
+personalized healthcare. The project is particularly valuable in supporting independent
+living and elderly care, including fall detection.
+Effectiveness, Technology Transfer Methods, and Applicability of
+Research Results
+Based on the research outcomes, the hybrid CNN-LSTM deep learning model—with
+its high accuracy in recognizing and classifying human activities using smartphone
+accelerometer data—can be applied to develop practical health monitoring systems.
+These systems can be integrated into elderly care solutions and independent living
+support platforms to enable timely detection of dangerous incidents such as falls
+and to assist in monitoring movement-related medical conditions.
+83

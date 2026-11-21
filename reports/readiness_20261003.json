@@ -1,0 +1,15 @@
+{
+  "sessions": [],
+  "blockers": [
+    "No collected sessions found",
+    "No subject-disjoint manifest supplied; no evaluation can be released",
+    "No reviewed validation sessions"
+  ],
+  "test_annotations_read": false,
+  "validation_summary": {
+    "subjects": 0,
+    "positive_events": 0,
+    "negative_minutes": 0.0
+  },
+  "ready_for_selection": false
+}

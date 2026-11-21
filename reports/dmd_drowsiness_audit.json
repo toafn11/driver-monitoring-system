@@ -1,0 +1,105 @@
+{
+  "kind": "drowsiness",
+  "camera": "face",
+  "records": [
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gA\\1\\s5\\gA_1_s5_2019-03-14T14;26;17+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gA\\1\\s5\\gA_1_s5_2019-03-14T14;26;17+01;00_rgb_face.mp4",
+      "subject": 1,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "b6ab5c4a4bbd148382076307f1c1ac08b826c107187060811b9013b9aa61cf02"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gA\\5\\s5\\gA_5_s5_2019-03-13T09;06;49+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gA\\5\\s5\\gA_5_s5_2019-03-13T09;06;49+01;00_rgb_face.mp4",
+      "subject": 5,
+      "split": "val",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "981fa45ed54131d4b6fe8e709e68473b0f527499e0ce34b705f867546f9b0809"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-12T10;35;20+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-12T10;35;20+01;00_rgb_face.mp4",
+      "subject": 10,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "5e89d382a0dbaf8dbd9e07f17aeb5f75b970501a83622036774613cfe8450e87"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-13T14;17;28+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-13T14;17;28+01;00_rgb_face.mp4",
+      "subject": 10,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "d31cff8cdf736300e6efa2b6bef4900932c1f316703aa7a740e3a8d39b807435"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\6\\s5\\gB_6_s5_2019-03-13T13;37;11+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\6\\s5\\gB_6_s5_2019-03-13T13;37;11+01;00_rgb_face.mp4",
+      "subject": 6,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "04f5d89d0aec9b5b80194c04d965e085f423532d5c76759a1b8bfef2bfe22097"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\7\\s5\\gB_7_s5_2019-03-13T13;55;52+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\7\\s5\\gB_7_s5_2019-03-13T13;55;52+01;00_rgb_face.mp4",
+      "subject": 7,
+      "split": "test",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "35da46e038f563355d705da22ec7a7bccb9a4c2419136e1d9de932843d0cda0c"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\9\\s5\\gB_9_s5_2019-03-07T16;31;48+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\9\\s5\\gB_9_s5_2019-03-07T16;31;48+01;00_rgb_face.mp4",
+      "subject": 9,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "48cadb701f9e2585d9b7a636416b0add7fce8422f32879ffbd47338a4b2781f3"
+    }
+  ],
+  "classes": {
+    "eyes": [
+      "close",
+      "closing",
+      "open",
+      "opening"
+    ],
+    "yawn": [
+      "no_yawn",
+      "yawning_with_hand",
+      "yawning_without_hand"
+    ]
+  },
+  "split_subjects": {
+    "train": [
+      1,
+      6,
+      9,
+      10,
+      14,
+      28,
+      33,
+      37
+    ],
+    "val": [
+      5,
+      13,
+      29
+    ],
+    "test": [
+      7,
+      23,
+      36
+    ]
+  },
+  "errors": []
+}

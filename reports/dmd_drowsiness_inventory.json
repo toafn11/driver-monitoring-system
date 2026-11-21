@@ -1,0 +1,186 @@
+{
+  "kind": "drowsiness",
+  "camera": "face",
+  "records": [
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gA\\1\\s5\\gA_1_s5_2019-03-14T14;26;17+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gA\\1\\s5\\gA_1_s5_2019-03-14T14;26;17+01;00_rgb_face.mp4",
+      "subject": 1,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "b6ab5c4a4bbd148382076307f1c1ac08b826c107187060811b9013b9aa61cf02"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gA\\5\\s5\\gA_5_s5_2019-03-13T09;06;49+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gA\\5\\s5\\gA_5_s5_2019-03-13T09;06;49+01;00_rgb_face.mp4",
+      "subject": 5,
+      "split": "val",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "981fa45ed54131d4b6fe8e709e68473b0f527499e0ce34b705f867546f9b0809"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-12T10;35;20+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-12T10;35;20+01;00_rgb_face.mp4",
+      "subject": 10,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "5e89d382a0dbaf8dbd9e07f17aeb5f75b970501a83622036774613cfe8450e87"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-13T14;17;28+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\10\\s5\\gB_10_s5_2019-03-13T14;17;28+01;00_rgb_face.mp4",
+      "subject": 10,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "d31cff8cdf736300e6efa2b6bef4900932c1f316703aa7a740e3a8d39b807435"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\6\\s5\\gB_6_s5_2019-03-13T13;37;11+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\6\\s5\\gB_6_s5_2019-03-13T13;37;11+01;00_rgb_face.mp4",
+      "subject": 6,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "04f5d89d0aec9b5b80194c04d965e085f423532d5c76759a1b8bfef2bfe22097"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\7\\s5\\gB_7_s5_2019-03-13T13;55;52+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\7\\s5\\gB_7_s5_2019-03-13T13;55;52+01;00_rgb_face.mp4",
+      "subject": 7,
+      "split": "test",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "35da46e038f563355d705da22ec7a7bccb9a4c2419136e1d9de932843d0cda0c"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gB\\9\\s5\\gB_9_s5_2019-03-07T16;31;48+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gB\\9\\s5\\gB_9_s5_2019-03-07T16;31;48+01;00_rgb_face.mp4",
+      "subject": 9,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "48cadb701f9e2585d9b7a636416b0add7fce8422f32879ffbd47338a4b2781f3"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gC\\13\\s5\\gC_13_s5_2019-03-12T10;03;00+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gC\\13\\s5\\gC_13_s5_2019-03-12T10;03;00+01;00_rgb_face.mp4",
+      "subject": 13,
+      "split": "val",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "77227ef815776167e57082e9ef89cc7ae9da7278f885d9e7b27ba35a627d8f3c"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gC\\14\\s5\\gC_14_s5_2019-03-12T09;18;58+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gC\\14\\s5\\gC_14_s5_2019-03-12T09;18;58+01;00_rgb_face.mp4",
+      "subject": 14,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "2cc93fac4b7611a28814f8cb1f8d955db5d8db380ae42b7f2c5ac0131eb0ec82"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gE\\29\\s5\\gE_29_s5_2019-03-15T13;51;09+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gE\\29\\s5\\gE_29_s5_2019-03-15T13;51;09+01;00_rgb_face.mp4",
+      "subject": 29,
+      "split": "val",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "172db565ab358e713130d657feb2391cd34c17cb835f8ef41236d44d6731342b"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gF\\23\\s5\\gF_23_s5_2019-03-11T10;19;19+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gF\\23\\s5\\gF_23_s5_2019-03-11T10;19;19+01;00_rgb_face.mp4",
+      "subject": 23,
+      "split": "test",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "ebf1e6aea50d41988ff625cd0f6a3b2d70263edae8a0c6f18c3143707ce2c58a"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gF\\23\\s5\\gF_23_s5_2019-03-14T13;49;53+01;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gF\\23\\s5\\gF_23_s5_2019-03-14T13;49;53+01;00_rgb_face.mp4",
+      "subject": 23,
+      "split": "test",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "bc93632783c82d4eb17b09bc68ed4f13f7b6b163e5313a787676d302fccf5765"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gZ\\33\\s5\\gZ_33_s5_2019-04-04T09;29;07+02;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gZ\\33\\s5\\gZ_33_s5_2019-04-04T09;29;07+02;00_rgb_face.mp4",
+      "subject": 33,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "5ca1f91e35b305402506aa7a656e012e786960d1a01e245bd33a851cebc4fb54"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gZ\\33\\s5\\gZ_33_s5_2019-04-04T15;02;29+02;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gZ\\33\\s5\\gZ_33_s5_2019-04-04T15;02;29+02;00_rgb_face.mp4",
+      "subject": 33,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "4a5ab68455d6ff2e0af503ab355bdbded0272f7e490a617f80d9a411a9a9ed83"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gZ\\36\\s5\\gZ_36_s5_2019-04-09T10;49;32+02;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gZ\\36\\s5\\gZ_36_s5_2019-04-09T10;49;32+02;00_rgb_face.mp4",
+      "subject": 36,
+      "split": "test",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "dfbb636334347645c0aaf3cd6e68ecd3319e0a5608da4f8433b836aeb5d66827"
+    },
+    {
+      "annotation": "E:\\dataset\\2\\dmd\\gZ\\37\\s5\\gZ_37_s5_2019-04-29T12;06;35+02;00_rgb_ann_drowsiness.json",
+      "video": "E:\\dataset\\2\\dmd\\gZ\\37\\s5\\gZ_37_s5_2019-04-29T12;06;35+02;00_rgb_face.mp4",
+      "subject": 37,
+      "split": "train",
+      "camera": "face",
+      "delay": 0,
+      "annotation_sha256": "819f9a8072abdbb65879a7808d815c2ef3288cd2398e4ea6aa49a3dbe8cce264"
+    }
+  ],
+  "classes": {
+    "eyes": [
+      "close",
+      "closing",
+      "open",
+      "opening"
+    ],
+    "yawn": [
+      "no_yawn",
+      "yawning_with_hand",
+      "yawning_without_hand"
+    ]
+  },
+  "split_subjects": {
+    "train": [
+      1,
+      6,
+      9,
+      10,
+      14,
+      28,
+      33,
+      37
+    ],
+    "val": [
+      5,
+      13,
+      29
+    ],
+    "test": [
+      7,
+      23,
+      36
+    ]
+  },
+  "errors": []
+}

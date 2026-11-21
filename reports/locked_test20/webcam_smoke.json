@@ -1,0 +1,13 @@
+{
+  "duration_s": 30.030999999988126,
+  "samples": 295,
+  "detected_faces": 0,
+  "sampled_fps": 9.823182711202312,
+  "face_valid_fraction": 0.0,
+  "predictions": 0,
+  "gap_resets": 0,
+  "threshold": 0.45,
+  "processing_ms_median": 7.52799998736009,
+  "inference_ms_median": null,
+  "note": "Unlabelled live smoke test; no accuracy or alarm-rate claims"
+}

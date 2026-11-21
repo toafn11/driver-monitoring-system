@@ -1,0 +1,205 @@
+{
+  "verification": "ZIP CRC, report hash, model identities, all 15 frame matrices, temporal replay and event metrics passed",
+  "frame_pooled": {
+    "gaze": {
+      "samples": 2240,
+      "accuracy": 0.7571428571428571,
+      "macro_f1": 0.7570808622081703,
+      "coverage": 0.9339285714285714
+    },
+    "eyes": {
+      "samples": 3886,
+      "accuracy": 0.9897066392177046,
+      "macro_f1": 0.9791324774831638,
+      "coverage": 0.9997426659804426
+    },
+    "yawn": {
+      "samples": 5384,
+      "accuracy": 0.9765973254086181,
+      "macro_f1": 0.9103346382531742,
+      "coverage": 0.99981426448737
+    },
+    "action": {
+      "samples": 21180,
+      "accuracy": 0.8937204910292729,
+      "macro_f1": 0.8245638081211333,
+      "coverage": 1.0
+    }
+  },
+  "events": {
+    "gaze": {
+      "videos": 3,
+      "samples": 5871,
+      "events": 10,
+      "detected": 4,
+      "false_starts": 0,
+      "negative_seconds": 31.48521505376343,
+      "delays": [
+        0.30241935483870996,
+        4.905913978494624,
+        0.10080645161290391,
+        23.18548387096774
+      ],
+      "event_recall": 0.4,
+      "delay_median_s": 2.604166666666667
+    },
+    "drowsiness": {
+      "videos": 3,
+      "samples": 5387,
+      "events": 12,
+      "detected": 1,
+      "false_starts": 0,
+      "negative_seconds": 300.53763440860206,
+      "delays": [
+        0.0
+      ],
+      "event_recall": 0.08333333333333333,
+      "delay_median_s": 0.0
+    },
+    "distraction": {
+      "videos": 9,
+      "samples": 21964,
+      "events": 83,
+      "detected": 39,
+      "false_starts": 2,
+      "negative_seconds": 928.4610215053765,
+      "delays": [
+        0.0,
+        0.0,
+        0.0,
+        3.192204301075268,
+        3.797043010752688,
+        1.9825268817204318,
+        2.2849462365591364,
+        5.6115591397849585,
+        1.915322580645153,
+        3.696236559139777,
+        2.688172043010752,
+        1.713709677419331,
+        0.10080645161292523,
+        0.5040322580645125,
+        2.88978494623656,
+        2.688172043010752,
+        0.0,
+        0.10080645161291102,
+        0.10080645161289681,
+        2.083333333333343,
+        7.392473118279554,
+        3.59543010752688,
+        19.018817204301087,
+        7.795698924731198,
+        3.8978494623656275,
+        0.6048387096774164,
+        0.0,
+        0.0,
+        0.0,
+        2.0833333333333357,
+        9.206989247311824,
+        1.7137096774193594,
+        1.5120967741935658,
+        7.022849462365599,
+        1.3104838709677438,
+        1.3104838709677438,
+        1.3104838709677438,
+        0.10080645161292523,
+        6.3172043010752645
+      ],
+      "event_recall": 0.46987951807228917,
+      "delay_median_s": 1.915322580645153
+    }
+  },
+  "diagnostics": [
+    {
+      "id": "000_gaze_5",
+      "positive_samples": 700,
+      "positive_signal_samples": 326,
+      "unknown_signal_on_positive": 373
+    },
+    {
+      "id": "001_gaze_13",
+      "positive_samples": 571,
+      "positive_signal_samples": 272,
+      "unknown_signal_on_positive": 298
+    },
+    {
+      "id": "002_gaze_29",
+      "positive_samples": 645,
+      "positive_signal_samples": 0,
+      "unknown_signal_on_positive": 645
+    },
+    {
+      "id": "003_drowsiness_5",
+      "positive_samples": 182,
+      "positive_signal_samples": 182,
+      "unknown_signal_on_positive": 0
+    },
+    {
+      "id": "004_drowsiness_13",
+      "positive_samples": 57,
+      "positive_signal_samples": 57,
+      "unknown_signal_on_positive": 0
+    },
+    {
+      "id": "005_drowsiness_29",
+      "positive_samples": 323,
+      "positive_signal_samples": 76,
+      "unknown_signal_on_positive": 245
+    },
+    {
+      "id": "006_distraction_5",
+      "positive_samples": 640,
+      "positive_signal_samples": 342,
+      "unknown_signal_on_positive": 247
+    },
+    {
+      "id": "007_distraction_5",
+      "positive_samples": 2890,
+      "positive_signal_samples": 2490,
+      "unknown_signal_on_positive": 361
+    },
+    {
+      "id": "008_distraction_5",
+      "positive_samples": 116,
+      "positive_signal_samples": 101,
+      "unknown_signal_on_positive": 14
+    },
+    {
+      "id": "009_distraction_13",
+      "positive_samples": 700,
+      "positive_signal_samples": 582,
+      "unknown_signal_on_positive": 113
+    },
+    {
+      "id": "010_distraction_13",
+      "positive_samples": 2659,
+      "positive_signal_samples": 1138,
+      "unknown_signal_on_positive": 1501
+    },
+    {
+      "id": "011_distraction_13",
+      "positive_samples": 113,
+      "positive_signal_samples": 60,
+      "unknown_signal_on_positive": 51
+    },
+    {
+      "id": "012_distraction_29",
+      "positive_samples": 995,
+      "positive_signal_samples": 515,
+      "unknown_signal_on_positive": 398
+    },
+    {
+      "id": "013_distraction_29",
+      "positive_samples": 3484,
+      "positive_signal_samples": 2971,
+      "unknown_signal_on_positive": 507
+    },
+    {
+      "id": "014_distraction_29",
+      "positive_samples": 159,
+      "positive_signal_samples": 6,
+      "unknown_signal_on_positive": 145
+    }
+  ],
+  "policy_selected": false,
+  "source": "D:\\download\\results (9).zip"
+}

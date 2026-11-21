@@ -1,0 +1,7 @@
+{
+  "tests_passed": 13,
+  "merge_preserves_other_alerts": true,
+  "synthetic_video_with_actual_checkpoints": "passed",
+  "package_crc": "passed",
+  "real_world_validated": false
+}

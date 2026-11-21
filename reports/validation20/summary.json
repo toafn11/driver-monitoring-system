@@ -1,0 +1,30 @@
+[
+  {
+    "config": "baseline",
+    "feature_dim": 12,
+    "mean_macro_f1": 0.6961876961037,
+    "std_macro_f1": 0.013526624582134378,
+    "mean_drowsy_recall": 0.6395735011361651
+  },
+  {
+    "config": "baseline",
+    "feature_dim": 20,
+    "mean_macro_f1": 0.6677253471164898,
+    "std_macro_f1": 0.010157756490240671,
+    "mean_drowsy_recall": 0.6469148750218493
+  },
+  {
+    "config": "regularized",
+    "feature_dim": 12,
+    "mean_macro_f1": 0.7508147963444628,
+    "std_macro_f1": 0.01138437224289205,
+    "mean_drowsy_recall": 0.7343995804929208
+  },
+  {
+    "config": "regularized",
+    "feature_dim": 20,
+    "mean_macro_f1": 0.7223815566102282,
+    "std_macro_f1": 0.001627685731282534,
+    "mean_drowsy_recall": 0.6975179164481734
+  }
+]

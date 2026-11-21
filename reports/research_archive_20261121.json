@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-21",
+  "repository": "toafn11/driver-monitoring-system",
+  "format": "content-addressed-checkpoints-v1",
+  "files": [
+    {
+      "path": "exports/distraction11_locked_seed43/best.pt",
+      "sha256": "bab541c67d87b904fc15cb04e5042fe389e1d976a37d0f622b26ad4c264ec3fc",
+      "bytes": 44799115,
+      "archive_member": "blobs/bab541c67d87b904fc15cb04e5042fe389e1d976a37d0f622b26ad4c264ec3fc"
+    },
+    {
+      "path": "exports/driver_system_v1/distraction.pt",
+      "sha256": "bab541c67d87b904fc15cb04e5042fe389e1d976a37d0f622b26ad4c264ec3fc",
+      "bytes": 44799115,
+      "archive_member": "blobs/bab541c67d87b904fc15cb04e5042fe389e1d976a37d0f622b26ad4c264ec3fc"
+    },
+    {
+      "path": "exports/driver_system_v1/drowsiness.pt",
+      "sha256": "01eb9e1288444b74bc9957fa9d4a40d13402ffddd4e0bf11fd0887471ca0b83f",
+      "bytes": 44787265,
+      "archive_member": "blobs/01eb9e1288444b74bc9957fa9d4a40d13402ffddd4e0bf11fd0887471ca0b83f"
+    },
+    {
+      "path": "exports/driver_system_v1/face_landmarker.task",
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "bytes": 3758596,
+      "archive_member": "blobs/64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+    },
+    {
+      "path": "exports/driver_system_v1/gaze.pt",
+      "sha256": "9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717",
+      "bytes": 44814411,
+      "archive_member": "blobs/9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717"
+    },
+    {
+      "path": "exports/drowsiness_v3_locked_seed43/best.pt",
+      "sha256": "01eb9e1288444b74bc9957fa9d4a40d13402ffddd4e0bf11fd0887471ca0b83f",
+      "bytes": 44787265,
+      "archive_member": "blobs/01eb9e1288444b74bc9957fa9d4a40d13402ffddd4e0bf11fd0887471ca0b83f"
+    },
+    {
+      "path": "exports/gaze_v3_locked_seed43/best.pt",
+      "sha256": "9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717",
+      "bytes": 44814411,
+      "archive_member": "blobs/9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717"
+    },
+    {
+      "path": "exports/gaze_v3_release_1/best.pt",
+      "sha256": "9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717",
+      "bytes": 44814411,
+      "archive_member": "blobs/9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717"
+    },
+    {
+      "path": "exports/gaze_v3_release_1/face_landmarker.task",
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "bytes": 3758596,
+      "archive_member": "blobs/64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+    },
+    {
+      "path": "models/selected20/best.pt",
+      "sha256": "5ea76ae9fa2a6e6708db524cfba687719e028911257acfdd1ba6380031221b7f",
+      "bytes": 27996,
+      "archive_member": "blobs/5ea76ae9fa2a6e6708db524cfba687719e028911257acfdd1ba6380031221b7f"
+    }
+  ],
+  "archive": {
+    "name": "research-checkpoints-20261121.zip",
+    "bytes": 128442591,
+    "sha256": "92235d02f01d2a79df272729f08e06c583b00f3dfbb241a26033aec5ae609d4c",
+    "release_url": "https://github.com/toafn11/driver-monitoring-system/releases/tag/research-archive-20261121"
+  }
+}

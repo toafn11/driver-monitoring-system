@@ -1,0 +1,662 @@
+
+BỘ GIÁO DỤC VÀ ĐÀO TẠO
+ĐẠI HỌC CẦN THƠ
+
+
+
+
+
+
+
+BÁO CÁO TỔNG KẾT
+ĐỀ TÀI NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN
+
+
+
+
+XÂY DỰNG HỆ THỐNG HỎI – ĐÁP DỰA TRÊN 
+MÔ HÌNH NGÔN NGỮ LỚN VÀ 
+THỊ GIÁC MÁY TÍNH
+
+
+
+Mã số đề tài: THS2026-85
+
+
+
+Chủ nhiệm đề tài: Sinh viên Hoàng Vũ Khánh Uyên
+
+
+
+
+
+
+
+
+
+
+
+
+Cần Thơ, 10/2026
+
+BỘ GIÁO DỤC VÀ ĐÀO TẠO
+ĐẠI HỌC CẦN THƠ
+
+
+
+
+
+BÁO CÁO TỔNG KẾT
+ĐỀ TÀI NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN
+                  
+
+
+XÂY DỰNG HỆ THỐNG HỎI – ĐÁP DỰA TRÊN 
+MÔ HÌNH NGÔN NGỮ LỚN VÀ 
+THỊ GIÁC MÁY TÍNH
+
+
+
+Mã số đề tài: THS2026-85
+
+Sinh viên chủ nhiệm đề tài:
+Hoàng Vũ Khánh Uyên
+Giới tính:
+Nữ
+Dân tộc:
+Kinh
+Lớp:
+DI23V7F1
+Trường/Khoa/Viện:
+Trường CNTT&TT
+Năm thứ:
+4
+Số năm đào tạo:
+4.5
+Ngành học:
+Công nghệ thông tin (Chương trình chất lượng cao)
+
+
+Người hướng dẫn: TS. Lâm Nhựt Khang
+
+
+Cần Thơ, 10/2026
+DANH SÁCH THÀNH VIÊN THAM GIA NGHIÊN CỨU
+
+1. Hoàng Vũ Khánh Uyên MSSV: B2306693
+Lớp: DI23V7F1Khóa: 49
+Email: uyenb2306693@student.ctu.edu.vn
+
+2. Trần Hiểu ViMSSV: B2306695
+Lớp: DI23V7F1Khóa: 49
+Email: vib2306695@student.ctu.edu.vn
+
+3. Đào Ngọc Trâm AnhMSSV: B2306656
+Lớp: DI23V7F1Khóa: 49
+Email: anhb2306656@student.ctu.edu.vn
+
+4. Mai Lê Anh ThyMSSV: B2306683
+Lớp: DI23V7F1Khóa: 49
+Email: thyb2306683@student.ctu.edu.vn
+
+5. Huỳnh Quang VinhMSSV: B2306696
+Lớp: DI23V7F1Khóa: 49
+Email: vinhb2306696@student.ctu.edu.vn
+
+
+MỤC LỤC
+PHẦN 1: MỞ ĐẦU1
+1. Tổng quan tình hình nghiên cứu1
+1.1. Tình hình nghiên cứu trong nước1
+1.2. Tình hình nghiên cứu ngoài nước1
+2. Lý do chọn đề tài3
+3. Mục tiêu đề tài3
+4. Đối tượng và phạm vi nghiên cứu3
+4.1. Đối tượng nghiên cứu3
+4.2. Phạm vi nghiên cứu3
+5. Phương pháp nghiên cứu4
+6. Cấu trúc báo cáo4
+PHẦN 2: NỘI DUNG VÀ KẾT QUẢ NGHIÊN CỨU5
+CHƯƠNG 1. CƠ SỞ LÝ THUYẾT VÀ CÁC NGHIÊN CỨU LIÊN QUAN5
+1.1. Trí tuệ nhân tạo5
+1.2. Machine Learning và Deep Learning5
+1.3. Xử lý ngôn ngữ tự nhiên5
+1.4. Kiến trúc Transformer6
+1.5. Mô hình ngôn ngữ lớn (LLM)7
+1.6. Các mô hình sử dụng trong đề tài7
+1.7. Kỹ thuật tinh chỉnh mô hình7
+1.8. Ứng dụng AI trong hỗ trợ học lập trình7
+1.9. Các nghiên cứu và hệ thống liên quan8
+1.10. Nhận xét và định hướng của đề tài8
+CHƯƠNG 2. PHƯƠNG PHÁP NGHIÊN CỨU VÀ XÂY DỰNG DỮ LIỆU9
+2.1. Quy trình nghiên cứu9
+2.2. Thu thập dữ liệu9
+2.3. Tiền xử lý dữ liệu9
+2.4. Cấu trúc tập dữ liệu9
+2.5. Phân chia dữ liệu9
+2.6. Phương pháp huấn luyện/tinh chỉnh9
+2.7. Phương pháp đánh giá9
+2.8. Thiết kế thực nghiệm9
+CHƯƠNG 3. PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG DATRIX11
+3.1. Giới thiệu hệ thống DATRIX11
+3.2. Đối tượng sử dụng11
+3.3. Yêu cầu chức năng11
+3.4. Yêu cầu phi chức năng11
+3.5. Use Case Diagram11
+3.6. Môi trường và công nghệ phát triển Kiến trúc tổng thể hệ thống11
+3.7. Thiết kế cơ sở dữ liệu11
+3.8. Thiết kế API11
+3.9. Thiết kế giao diện11
+CHƯƠNG 4. XÂY DỰNG VÀ TÍCH HỢP HỆ THỐNG12
+4.1. Môi trường và công nghệ phát triển12
+4.2. Xây dựng Frontend12
+4.3. Xây dựng Backend12
+4.4. Xây dựng AI Service12
+4.5. Tích hợp các mô hình AI12
+4.6. Quy trình xử lý một câu hỏi12
+4.7. Kết quả xây dựng giao diện12
+4.8. Kiểm thử chức năng12
+CHƯƠNG 5. KẾT QUẢ THỰC NGHIỆM VÀ ĐÁNH GIÁ13
+4.1. Môi trường thực nghiệm13
+4.2. Kết quả huấn luyện13
+4.3. Kết quả của từng mô hình13
+4.4. So sánh các mô hình13
+4.5. Thử nghiệm trên các nhóm câu hỏi thực tế13
+4.6. Đánh giá hệ thống web13
+4.7. Đánh giá tổng thể13
+4.8. Bàn luận kết quả13
+PHẦN 3: KẾT LUẬN VÀ KIẾN NGHỊ15
+1. Kết luận15
+2. Đóng góp của đề tài15
+3. Hạn chế của đề tài15
+4. Kiến nghị và hướng phát triển15
+TÀI LIỆU THAM KHẢO16
+
+DANH MỤC BẢNG BIỂU
+
+DANH MỤC HÌNH ẢNH
+
+
+DANH MỤC TỪ VIẾT TẮT
+Từ viết tắt
+Diễn giải
+MQA
+Multimodal Question Answering
+
+
+
+BỘ GIÁO DỤC VÀ ĐÀO TẠO
+ĐẠI HỌC CẦN THƠ
+
+THÔNG TIN KẾT QUẢ NGHIÊN CỨU CỦA ĐỀ TÀI
+1. Thông tin chung:
+- Mã số đề tài: THS2026-85
+- Tên đề tài: Xây dựng hệ thống hỏi - đáp dựa trên mô hình ngôn ngữ lớn và thị giác máy tính
+- Sinh viên chủ nhiệm đề tài: Hoàng Vũ Khánh Uyên
+- Lớp: DI23V7F1
+- Trường/Khoa/Viện:Trường Công nghệ Thông tin và Truyền Thông
+- Năm thứ: 4        
+- Số năm đào tạo: 4.5 năm
+- Người hướng dẫn: TS. Lâm Nhựt Khang
+2. Mục tiêu đề tài:
+
+
+3. Tính mới và sáng tạo:
+
+
+
+4. Kết quả nghiên cứu:
+
+
+
+5. Sản phẩm:
+
+
+6. Công bố khoa học từ kết quả nghiên cứu của đề tài, hoặc nhận xét, đánh giá của cơ sở đã áp dụng các kết quả nghiên cứu (nếu có): Không
+
+7. Đóng góp về mặt kinh tế - xã hội, giáo dục và đào tạo, an ninh, quốc phòng và khả năng áp dụng của đề tài: 
+
+
+8. Hiệu quả, phương thức chuyển giao kết quả nghiên cứu và khả năng áp dụng:
+                                                                                                
+
+
+                                                                                         
+Ngày        tháng        năm  
+Chủ nhiệm đề tài
+
+
+
+
+
+
+
+
+Hoàng Vũ Khánh Uyên
+
+Nhận xét của người hướng dẫn về những đóng góp khoa học của sinh viên thực hiện đề tài (phần này do người hướng dẫn ghi):
+
+
+
+
+
+  Ngày        tháng        năm  
+Xác nhận của Đại học Cần Thơ
+Người hướng dẫn
+
+
+
+
+
+
+
+
+
+Lâm Nhựt Khang
+
+
+
+
+
+
+
+
+
+
+
+
+
+INFORMATION ON RESEARCH RESULTS
+1. General information:
+Project code: THS2026-85
+Project title: Development of a Question-Answering System Based on Large Language Models and Computer Vision
+Coordinator: Hoàng Vũ Khánh Uyên
+Implementing institution: School of Information and Communication Technology
+Duration: from 05/2026 to 10/2026
+2. Objective(s):
+3. Creativeness and innovativeness:
+4. Research results:
+5. Products:
+6. Effects, technology transfer means and applicability:
+
+
+
+
+
+
+       BỘ GIÁO DỤC VÀ ĐÀO TẠO
+ĐẠI HỌC CẦN THƠ
+
+THÔNG TIN VỀ SINH VIÊN CHỦ NHIỆM ĐỀ TÀI 
+
+I. SƠ LƯỢC VỀ SINH VIÊN: Ảnh 4 x 6CHÈN FILE ẢNH VÀO Ô NÀY
+Ảnh 4 x 6
+CHÈN FILE ẢNH 
+VÀO Ô NÀY
+Họ và tên: Hoàng Vũ Khánh Uyên
+Sinh ngày:      13        tháng       01       năm        2005
+Nơi sinh: Thành phố Cần Thơ
+Lớp: DI23V7F1                                    Khóa: 49
+Trường/Khoa/Viện: Trường Công Nghệ Thông Tin và Truyền Thông
+Địa chỉ liên hệ: 17/3a Khu vực Thạnh Mỹ, Phường Cái Răng, Thành phố Cần Thơ
+Điện thoại:  0798081636                      Email: uyenb2306693@student.ctu.edu.vn
+II. QUÁ TRÌNH HỌC TẬP (kê khai thành tích của sinh viên từ năm thứ 1 đến năm đang học):
+* Năm thứ 1:
+    Ngành học: Công Nghệ Thông Tin CLC       
+    Trường/Khoa/Viện: Trường Công Nghệ Thông Tin và Truyền Thông
+    Kết quả xếp loại học tập: Xuất sắc
+* Năm thứ 2:
+    Ngành học: Công Nghệ Thông Tin CLC                                     
+    Trường/Khoa/Viện: Trường Công Nghệ Thông Tin và Truyền Thông
+    Kết quả xếp loại học tập: Xuất sắc
+* Năm thứ 3:
+    Ngành học: Công Nghệ Thông Tin CLC                                     
+    Trường/Khoa/Viện: Trường Công Nghệ Thông Tin và Truyền Thông
+    Kết quả xếp loại học tập: Xuất sắc
+
+  Ngày        tháng        năm  
+Xác nhận của Đại học Cần Thơ
+Chủ nhiệm đề tài
+
+
+
+
+
+
+
+
+   Hoàng Vũ Khánh Uyên
+TÓM TẮT
+Môn Cấu trúc dữ liệu là học phần nền tảng trong chương trình đào tạo Công nghệ thông tin, trong đó người học thường phải đồng thời tiếp cận các mô tả bằng văn bản, thuật toán và các biểu diễn trực quan như cây, đồ thị hoặc sơ đồ thao tác. Đối với sinh viên học tập bằng Tiếng Anh, việc liên kết giữa thuật ngữ chuyên ngành, nội dung lý thuyết và hình ảnh bài giảng có thể làm tăng độ khó trong quá trình tự học. Trên cơ sở đó, đề tài “Xây dựng hệ thống Hỏi – Đáp dựa trên mô hình ngôn ngữ lớn và thị giác máy tính” hướng tới phát triển một hệ thống Hỏi – Đáp đa phương thức có khả năng khai thác đồng thời thông tin văn bản và hình ảnh từ tài liệu môn Cấu trúc dữ liệu bằng Tiếng Anh.
+Nghiên cứu được tổ chức theo các bước gồm tổng quan tài liệu, chuẩn bị dữ liệu, lựa chọn và tích hợp mô hình ngôn ngữ lớn với thành phần xử lý hình ảnh, xây dựng hệ thống, sau đó thử nghiệm và đánh giá. Phạm vi của đề tài tập trung vào các câu hỏi giúp làm rõ khái niệm, nguyên lý hoạt động và cách biểu diễn trực quan các thuật toán, trong không gian nghiên cứu tại Đại học Cần Thơ và thời gian thực hiện từ tháng 5 đến tháng 10 năm 2026.
+Đoạn mô tả kết quả định lượng, kết quả kiểm thử và kết luận chính sẽ được bổ sung sau khi hoàn tất thực nghiệm. Vì vậy, Tóm tắt hiện tại là bản dự thảo và chưa phải phiên bản dùng để nộp nghiệm thu.
+Từ khóa: mô hình ngôn ngữ lớn; thị giác máy tính; Hỏi – Đáp đa phương thức; Cấu trúc dữ liệu; giáo dục.
+
+
+ABSTRACT
+
+PHẦN 1: MỞ ĐẦU
+Tổng quan tình hình nghiên cứu
+Tình hình nghiên cứu trong nước
+Trong quá trình đào tạo Công nghệ thông tin tại các trường đại học ở Việt Nam, môn Cấu trúc dữ liệu đóng vai trò là môn học nền tảng, cung cấp kiến thức cơ bản về tổ chức và xử lý dữ liệu, làm tiền đề cho nhiều môn học chuyên ngành sau này. Nội dung môn học thường bao gồm các khái niệm trừu tượng, thuật toán phức tạp cùng nhiều sơ đồ minh họa như cây, đồ thị và quá trình hoạt động của thuật toán đòi hỏi sinh viên phải có khả năng liên kết hiệu quả giữa nội dung văn bản và hình ảnh, điều mà không phải sinh viên nào cũng đáp ứng tốt.
+Trong những năm gần đây, tại Việt Nam đã xuất hiện một số nghiên cứu bước đầu ứng dụng mô hình ngôn ngữ lớn vào hỗ trợ học tập. Tiêu biểu là công trình “Phát triển trợ lý ảo học tập tích hợp Large Language Model (LLM) hỗ trợ học môn Cấu trúc dữ liệu và Giải thuật” của Hoàng Ngọc Long, Võ Hải Đăng và Lê Hiếu Nghiêm (Trường Đại học Quốc tế Hồng Bàng), trong đó các tác giả xây dựng trợ lý học tập dựa trên mô hình ngôn ngữ lớn nhằm hỗ trợ sinh viên tiếp cận và ôn tập kiến thức các môn học nền tảng [1]. Tuy nhiên, nghiên cứu này chủ yếu xử lý dữ liệu văn bản và chưa khai thác thông tin từ hình ảnh bài giảng hoặc sơ đồ thuật toán. 
+Ở hướng nghiên cứu Hỏi – Đáp đa phương thức, công trình OpenViVQA của Nghĩa Hiếu Nguyễn và cộng sự đã đề xuất bộ dữ liệu và các mô hình kết hợp văn bản – hình ảnh cho bài toán Visual Question Answering trong Tiếng Việt, góp phần đặt nền móng cho nghiên cứu Hỏi – Đáp đa phương thức trong điều kiện ngôn ngữ hạn chế tài nguyên [2].
+Từ những phân tích trên có thể thấy rằng, tại Việt Nam, các nghiên cứu liên quan đến mô hình ngôn ngữ lớn, trợ lý học tập và Hỏi – Đáp đa phương thức đa phần ở giai đoạn phát triển tổng quan, còn thiếu các hệ thống hoàn chỉnh gắn với một môn học cụ thể, sử dụng Tiếng Anh và khai thác đồng thời cả văn bản và hình ảnh bài giảng. Do đó, việc xây dựng hệ thống Hỏi – Đáp đa phương thức dựa trên LLM và Computer Vision (CV) nhằm hỗ trợ sinh viên CICT học tập môn Cấu trúc dữ liệu bằng Tiếng Anh là cần thiết, có ý nghĩa thực tiễn. Đề tài không chỉ góp phần nâng cao hiệu quả học tập cho sinh viên mà còn góp phần bổ sung hướng nghiên cứu mới ứng dụng trí tuệ nhân tạo và LLM trong xây dựng công cụ học tập thông minh và cá nhân hoá vào môi trường giáo dục đại học.
+Tình hình nghiên cứu ngoài nước
+Trong kỷ nguyên lịch sử phát triển của nhân loại, mỗi cuộc cách mạng khoa học – công nghệ đều kiến tạo nên những đổi mới sâu sắc trong cách con người lao động, giao tiếp và tổ chức xã hội. Ở thế kỷ XXI, thời đại 4.0 đã và đang thúc đẩy sự kết nối con người và công nghệ thông qua Trí Tuệ Nhân Tạo (Artificial Intelligence). Từ một khái niệm mang tính học thuật trong gần một thế kỷ trước, AI đã trở thành động lực thực tiễn đang định hình thế giới xung quanh.
+Ở phạm vi quốc tế, sự tiến bộ của lĩnh vực xử lý ngôn ngữ tự nhiên (Natural Language Processing – NLP) đã mở ra khả năng thúc đẩy ranh giới tri thức và cho phép máy móc hiểu ngôn ngữ con người. Đặc biệt là sự ra đời của mô hình hệ thống Hỏi – Đáp (Question Answering System - QAS) đang khẳng định vị thế trên thị trường AI thế giới và dự đoán trở thành tiềm năng chủ chốt cho nền tảng hoạch định nguồn lực của các nhà doanh nghiệp. Thuật ngữ mô hình Hỏi – Đáp (Question Answering System – QAS) xuất hiện từ những năm 1960, bắt nguồn từ các nghiên cứu về xử lý ngôn ngữ tự nhiên (Natural Language Processing – NLP) trong lĩnh vực trí tuệ nhân tạo với những hệ thống dựa trên luật (rule-based). Theo bài tổng quan của Ojokoh và Adebisi [3], quá trình phát triển của QAS đã được tổng hợp từ nhiều công trình nghiên cứu tiêu biểu, trong đó có các nghiên cứu của Androutsopoulos và cộng sự, Kolomiyets, Mishra và Jain, Höffner cùng các cộng sự. Ngày nay, các hệ thống Hỏi - Đáp không chỉ đáp ứng các văn bản thông thường mà còn hướng đến việc khai thác đồng thời nhiều nguồn dữ liệu như văn bản, hình, bảng biểu và tài liệu trình chiếu, phản ánh sát hơn cách con người tiếp nhận và xử lý thông tin trên thế giới. Trên thế giới, các mô hình ngôn ngữ lớn đã trở thành một hướng đi chủ đạo trong việc xây dựng và phát triển các hệ thống Hỏi - Đáp đa phương thức (Multimodal Question Answering – MQA) hiện đại, nhờ khả năng hiểu sâu, tổng hợp thông tin và suy luận ngữ cảnh. Bên cạnh đó, nhằm tăng tính hiện đại hoá, các nghiên cứu đã kết hợp mạnh mẽ ngôn ngữ lớn và các mô đun thị giác máy tính đã tạo nền tảng cho các hệ thống QA có khả năng làm việc trong các môi trường phức tạp, đặc biệt là giáo dục khoa học công nghệ - nơi mà máy móc có thể tương tác với con người dưới các dạng thông tin và phân tán bằng nhiều tài liệu khác nhau.
+Một công trình nghiên cứu tiêu biểu ở Trung Quốc là MMHQA-ICL: Multimodal In-context Learning for Hybrid Question Answering over Text, Tables and Images, tác giả đã đề cập việc sử dụng các mô hình ngôn ngữ lớn thông qua cơ chế In-Context learning (ICL) để giải quyết các vấn đề QA. Kết quả thực nghiệm đã cho thấy kết quả vượt trội hơn so với các phương pháp cơ bản, đạt kết quả cao nhất trong huấn luyện ít dữ liệu (few-shot). Nghiên cứu MMHQA-ICL đã cho thấy rõ được xu hướng quốc tế khai thác LLM như một trung tâm suy luận, tránh xây dựng các mô hình chuyên biệt cho từng dạng dữ liệu khác nhau [4]. Ở Đại học Arizona State, các tác giả đã đề xuất nghiên cứu Multimodal Question Answering (MQA) - một hệ thống tập trung giải quyết các hạn chế của hệ thống Hỏi - Đáp đa phương thức truyền thống bằng cách áp dụng kiến trúc “đa tác nhân” (multi-agent). Trong đó, mỗi tác nhân trong hệ thống đảm nhiệm một modality cụ thể, sau đó tổng hợp kết quả để tạo ra câu trả lời cuối cùng. Cách tiếp cận của nghiên cứu này nâng cao độ suy luận chính xác và tính minh bạch của hệ thống đa phương thức. Thu về kết quả thực nghiệm, đánh giá cao độ hiệu năng và tiềm năng thiết kế khi kết hợp LLM với kiến trúc đa tác nhân trong hệ thống Hỏi - Đáp hiện đại [5]. Bên cạnh đó, nghiên cứu SparrowVQE: Visual Question Explanation for Course Content Understanding của các nghiên cứu sinh từ Graduate Computer Science and Engineering Department từ trường Đại học Yeshiva University, công trình này đã phát triển phạm vi QA đa phương thức bằng cách cung cấp thông tin chi tiết gắn liền với nội dung trực quan. Mô hình được huấn luyện theo ba giai đoạn: kết hợp biểu diễn đa phương thức, tinh chỉnh hướng dẫn và fine-tuning trên dữ liệu QA. Mục tiêu của nghiên cứu đã tạo ra những khác biệt tích cực chẳng hạn như hỗ trợ người khiếm thị, hỗ trợ các công cụ giáo dục và phát triển giao diện người dùng tương tác người-máy tính. Qua nghiên cứu chứng tỏ tính khả thi và hiệu quả của việc tích hợp lời giải thích chi tiết vào QA cho nội dung khoá học. Nghiên cứu này mở ra hướng phát triển các hệ thống QA giáo dục đa phương thức cung cấp kiến thức và lý giải một cách sâu rộng hơn cho sinh viên và người học [6]. Những nghiên cứu được liệt kê trên đã nhấn mạnh xu hướng nghiên cứu Question Answering theo hướng LLM và kết hợp cả CV trong bối cảnh giáo dục, đặc biệt liên quan tới các môn học công nghệ.
+Xuất phát từ các thực tiễn đó, chúng tôi nhận thấy xu hướng nghiên cứu quốc tế hiện nay là khai thác các mô hình ngôn ngữ lớn như một trung tâm suy luận trong các hệ thống Hỏi - Đáp (QASs) đa phương thức kết hợp linh hoạt CV với các dữ liệu trực quan nhằm nâng cao hiệu quả hỗ trợ học tập trong Giáo dục đào tạo nói chung và ngành công nghệ thông tin nói riêng. Chúng tôi mong muốn đề xuất đề tài “Xây dựng hệ thống Hỏi – Đáp đa phương thức dựa trên mô hình ngôn ngữ lớn hỗ trợ học tập môn Cấu trúc dữ liệu bằng Tiếng Anh cho sinh viên CICT thông qua tài liệu và hình ảnh bài giảng” nhằm kế thừa và phát huy những thành tựu, đồng thời điều chỉnh và phát triển QA đa phương thức dựa vào LLM có sử dụng CV phù hợp với đối tượng sinh viên đang theo các lĩnh vực thuộc ngành Công Nghệ Thông Tin hoặc các ngành có liên quan. Nhận thức được khó khăn của sinh viên khi tiếp cận các môn học nền tảng mang tính thuật toán cao như Cấu trúc dữ liệu, đặc biệt là sự hạn chế trong việc liên hệ giữa mô tả lý thuyết và thực hành của nội dung bài giảng. Từ đó, đề tài ưu tiên hướng tới xây dựng một hệ thống Hỏi - Đáp đa phương thức nhằm hỗ trợ quá trình tự học và nâng cao hiệu quả tiếp thu kiến thức của sinh viên CICT.
+Lý do chọn đề tài
+[Gợi ý khi viết: Dẫn từ khó khăn của người học lập trình → nhu cầu hỗ trợ tức thời → tiềm năng của LLM → hạn chế của mô hình tổng quát → nhu cầu xây dựng hệ thống chuyên biệt.]
+
+Mục tiêu đề tài
+Nghiên cứu này hướng đến việc đề xuất và triển khai hệ thống Hỏi – Đáp đa phương thức tích hợp LLM và công nghệ CV, nhằm xây dựng một nền tảng có khả năng hiểu ngữ cảnh câu hỏi, xử lý đồng thời dữ liệu văn bản và dữ liệu trực quan từ các tài liệu và bài giảng môn Cấu trúc dữ liệu bằng Tiếng Anh để đưa ra câu trả lời phù hợp cho người học. Hệ thống Hỏi - Đáp được đề xuất để giải quyết vấn đề hỗ trợ học tập của sinh viên CICT, trong việc củng cố kiến thức nền tảng và phát triển tư duy chuyên sâu đối với môn Cấu trúc dữ liệu.
+Đối tượng và phạm vi nghiên cứu
+Đối tượng nghiên cứu
+Nghiên cứu tập trung xây dựng cơ sở lý thuyết và phát triển hệ thống Hỏi - Đáp đa phương thức dựa trên mô hình ngôn ngữ lớn, nhằm hỗ trợ sinh viên CICT học tập môn Cấu trúc dữ liệu bằng Tiếng Anh. Bằng cách tích hợp thị giác máy tính để phân tích tài liệu và hình ảnh bài giảng, hệ thống sẽ giúp cho sinh viên tối ưu hóa việc tìm kiếm thông tin và có thể hiểu sâu hơn về các khái niệm cũng như các dạng bài tập trong bộ môn Cấu trúc dữ liệu thông qua việc xử lý từ ngữ từ văn bản và hình ảnh.
+Phạm vi nghiên cứu
+Hệ thống hướng đến việc xử lý các tài liệu học tập môn Cấu trúc dữ liệu dưới dạng văn bản và hình ảnh, trong đó toàn bộ nội dung hỏi – đáp được thực hiện bằng Tiếng Anh. Các câu hỏi và trả lời trong hệ thống chủ yếu tập trung vào việc làm rõ khái niệm, nguyên lý hoạt động và cách biểu diễn trực quan các thuật toán của môn Cấu trúc dữ liệu.
+Thời gian thực hiện đề tài nghiên cứu: 6 tháng (05/2026 - 10/2026).
+Không gian: nghiên cứu trong phạm vi Đại học Cần Thơ.
+Phương pháp nghiên cứu
+Nghiên cứu cơ sở lý thuyết: Thu thập, phân tích các tài liệu và công trình nghiên cứu liên quan đến mô hình ngôn ngữ lớn, hệ thống Hỏi – Đáp đa phương thức, thị giác máy tính và ứng dụng trí tuệ nhân tạo trong hỗ trợ học tập.
+Thu thập và xử lý dữ liệu: Tổng hợp tài liệu học tập và hình ảnh bài giảng môn Cấu trúc dữ liệu bằng Tiếng Anh, thực hiện tiền xử lý dữ liệu văn bản và hình ảnh phục vụ cho mô hình.
+Thiết kế và triển khai hệ thống: Lựa chọn và tích hợp mô hình ngôn ngữ lớn với mô hình xử lý hình ảnh để xây dựng hệ thống Hỏi – Đáp đa phương thức.
+Thực nghiệm và đánh giá: Thử nghiệm trên tập tài liệu và hình ảnh bài giảng thực tế, sử dụng các công cụ và nền tảng phổ biến, các thư viện xử lý ngôn ngữ và hình ảnh, đánh giá hiệu quả thông qua độ chính xác câu trả lời và phản hồi của sinh viên.
+Cấu trúc báo cáo
+Phần 1: Mở đầu
+Phần 2: Cơ sở lý thuyết và phương pháp nghiên cứu
+Chương 1: …
+Phần 3: Kết quả và phân tích
+SỬA CUỐI
+
+
+
+PHẦN 2: NỘI DUNG VÀ KẾT QUẢ NGHIÊN CỨU
+CHƯƠNG 1. CƠ SỞ LÝ THUYẾT VÀ CÁC NGHIÊN CỨU LIÊN QUAN
+Trí tuệ nhân tạo
+Trí tuệ nhân tạo (Artificial Intelligence - AI) là lĩnh vực xây dựng hệ thống có thể thực hiện các nhiệm vụ như nhận dạng, suy luận, hiểu ngôn ngữ và lập kế hoạch. Trong đề tài này, AI được dùng cho một việc cụ thể như: nhận câu hỏi của sinh viên, khai thác thông tin từ học liệu môn Cấu trúc dữ liệu và tạo câu trả lời bằng tiếng Anh.
+Các thành phần liên quan gồm học máy, học sâu, xử lý ngôn ngữ tự nhiên và thị giác máy tính. Học máy giúp mô hình học từ dữ liệu; học sâu xây dựng biểu diễn qua nhiều tầng. NLP xử lý câu hỏi và phần văn bản trong tài liệu; CV xử lý thông tin từ ảnh bài giảng; LLM đảm nhiệm phần diễn giải và tạo câu trả lời.
+Machine Learning và Deep Learning
+Học máy (Machine Learning - ML) nghiên cứu các thuật toán cải thiện kết quả trên một nhiệm vụ dựa vào kinh nghiệm hoặc dữ liệu. Trong học máy có giám sát, dữ liệu đi kèm nhãn hoặc đáp án mẫu; còn trong học máy không giám sát, mô hình tìm cấu trúc trong dữ liệu chưa gán nhãn; còn ở học tự giám sát sẽ tạo tín hiệu huấn luyện từ chính dữ liệu đầu vào. Trong đề tài, dữ liệu không chỉ là các câu hỏi và câu trả lời về Cấu trúc dữ liệu: hệ thống còn phải khai thác đoạn giáo trình, nội dung slide và hình biểu diễn cây hoặc đồ thị. Vì vậy, khi nói đến khả năng học của mô hình, cần xác định rõ dữ liệu nào được dùng và nhiệm vụ nào được đánh giá; phân biệt học có giám sát, không giám sát hay tự giám sát chỉ có ý nghĩa khi gắn với cách tạo dữ liệu cụ thể. 
+Học sâu (Deep Learning - DL) là một nhánh của học máy, trong đó mạng nơ-ron nhiều tầng tự học các mức biểu diễn từ dữ liệu. Đây là nền tảng của nhiều mô hình ngôn ngữ và thị giác hiện đại. Khả năng học, biểu diễn phức tạp không bảo đảm mô hình đúng trên mọi đầu vào như: chất lượng phụ thuộc dữ liệu huấn luyện, miền sử dụng và cách kiểm thử. Với đề tài này, cần đánh giá riêng câu trả lời về khái niệm, thuật toán và thông tin thể hiện trong hình bài giảng, hình minh họa. Đây cũng là lý do kết quả nên được kiểm tra theo từng dạng câu hỏi, thay vì suy ra hiệu quả của cả hệ thống từ một chỉ số tổng quát. 
+Xử lý ngôn ngữ tự nhiên
+Xử lý ngôn ngữ tự nhiên (Natural Language Processing - NLP) cung cấp các kỹ thuật để hệ thống tiếp nhận và tạo văn bản. Trong luồng hỏi–đáp, câu hỏi tiếng Anh cần được chuyển thành biểu diễn mà mô hình xử lý được, rồi đối chiếu với phần học liệu có liên quan. Token có thể không trùng với một từ hoàn chỉnh; các thuật ngữ như stack, queue, và ký hiệu vì thế có thể bị chia thành nhiều đơn vị. Cách biểu diễn đầu vào ảnh hưởng đến ngữ cảnh mà mô hình dùng để trả lời.
+Đối với câu hỏi môn Cấu trúc dữ liệu, NLP cần giữ đúng nghĩa của thuật ngữ và nhận ra người học đang hỏi về định nghĩa, thao tác hay kết quả một bước chạy. Chẳng hạn, câu “Which node is visited next?” đòi hỏi hệ thống xác định node và trạng thái thuật toán trong tài liệu đang xét; câu “What is a queue?” chủ yếu cần giải thích khái niệm từ văn bản. Nếu câu hỏi chỉ vị trí như “the node on the left”, xử lý ngôn ngữ phải được nối với kết quả phân tích hình ảnh thay vì tự suy ra câu trả lời từ câu chữ.
+Kiến trúc Transformer
+Transformer là kiến trúc xử lý chuỗi dựa trên cơ chế attention, được Vaswani và cộng sự giới thiệu năm 2017 [1]. Self-attention cho phép mỗi token kết hợp thông tin từ các token khác; dạng scaled dot-product attention được viết là Attention(Q,K,V) = softmax(QKᵀ/√dₖ)V. Trong câu hỏi về Cấu trúc dữ liệu, cơ chế này giúp biểu diễn quan hệ ngữ cảnh giữa các từ như “parent”, “child” và tên node, nhưng bản thân công thức chỉ mô tả cách kết hợp biểu diễn, không xác nhận nội dung trong câu trả lời là đúng.
+Transformer cần thông tin vị trí để phân biệt thứ tự trong chuỗi. Khi câu hỏi nhắc đến hình, việc xử lý thêm ảnh đòi hỏi biểu diễn thị giác và cơ chế liên kết biểu diễn đó với văn bản; self-attention trên các token văn bản không tự thực hiện bước này. Các hệ thống hỏi-đáp đa phương thức như MuRAG và MMCoQA minh họa việc kết hợp nguồn ảnh và văn bản trong một nhiệm vụ hỏi-đáp [2, 3]. Phần này nêu cơ sở lý thuyết cho yêu cầu phối hợp hai loại đầu vào, không khẳng định nhóm sử dụng một kiến trúc Transformer cụ thể.
+
+[1] S. Russell and P. Norvig, Artificial Intelligence: A Modern Approach, 4th ed. Pearson, 2021. 
+[2] W. Chen, H. Hu, X. Chen, P. Verga, and W. Cohen, “MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text,” in Proceedings of EMNLP, pp. 5558–5570, 2022, doi: 10.18653/v1/2022.emnlp-main.375. 
+[3] Y. Li, W. Li, and L. Nie, “MMCoQA: Conversational Question Answering over Text, Tables, and Images,” in Proceedings of ACL, pp. 4220–4231, 2022, doi: 10.18653/v1/2022.acl-long.290. 
+Mô hình ngôn ngữ lớn (LLM)
+Mô hình ngôn ngữ lớn (Large Language Model - LLM) được tiền huấn luyện trên lượng văn bản lớn để dự đoán và sinh chuỗi ngôn ngữ. Brown và cộng sự khảo sát GPT-3 trong các thiết lập zero-shot, one-shot và few-shot, trong đó chỉ dẫn hoặc ví dụ được đưa vào ngữ cảnh mà không cập nhật trọng số cho từng nhiệm vụ [4]. Điều này giải thích vì sao LLM có thể tiếp nhận câu hỏi tiếng Anh và tạo lời giải thích theo yêu cầu; nó không bảo đảm mô hình nắm đúng nội dung của một slide hoặc kiến thức riêng trong học liệu nhóm.
+Khi trả lời câu hỏi về cấu trúc cây, đồ thị hay hàng đợi, LLM cần được cung cấp đúng đoạn tài liệu hoặc bằng chứng trích từ hình để câu trả lời bám vào nguồn. Nếu thiếu căn cứ, mô hình có thể tạo lời giải thích trôi chảy nhưng nhầm nhãn node, thứ tự thao tác hoặc quy tắc thuật toán. Công trình về RAG kết hợp truy xuất tri thức với sinh văn bản nhằm hỗ trợ các nhiệm vụ cần kiến thức [5]. Vì thế, chất lượng hệ thống cần được xem xét cả ở câu trả lời lẫn mức độ khớp với học liệu được dùng.
+[4] T. B. Brown et al., “Language Models are Few-Shot Learners,” Advances in Neural Information Processing Systems, vol. 33, 2020. 
+[5] P. Lewis et al., “Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,” Advances in Neural Information Processing Systems, vol. 33, 2020. 
+Các mô hình sử dụng trong đề tài
+[Gợi ý khi viết: Mỗi mô hình cần nêu nguồn, kiến trúc/quy mô, ưu điểm, hạn chế và lý do lựa chọn. Chỉ giữ các model thực sự sử dụng trong đề tài.]
+
+Kỹ thuật tinh chỉnh mô hình
+[Gợi ý khi viết: Trình bày SFT, LoRA/QLoRA, PEFT, quantization... nhưng chỉ đối với các kỹ thuật thực tế có sử dụng.]
+
+Ứng dụng AI trong hỗ trợ học lập trình
+Các câu hỏi học tập cần hệ thống xử lý có thể gắn với một khái niệm hoặc trạng thái cụ thể như: giải thích phép duyệt cây theo thứ tự trên hình, xác định cạnh nối trong đồ thị, hoặc mô tả phần tử được lấy ra khỏi hàng đợi sau một chuỗi thao tác. Những ví dụ này cho thấy câu trả lời không chỉ cần đúng tiếng Anh mà còn phải phù hợp với đúng nội dung tài liệu hoặc slide. Các nghiên cứu về trợ lý học tập môn Cấu trúc dữ liệu và giải thích nội dung khóa học là cơ sở tham khảo gần với ngữ cảnh sử dụng của đề tài.
+Để đánh giá hệ thống theo đúng phạm vi đó, bộ câu hỏi nên tách ít nhất ba trường hợp: câu hỏi chỉ cần văn bản, câu hỏi phụ thuộc vào hình và câu hỏi cần kết hợp cả hai. Khi phân tích lỗi, cần ghi rõ hệ thống lấy sai đoạn tài liệu, đọc nhầm nhãn, bỏ qua quan hệ giữa các node hay tự sinh thông tin không có trong học liệu. Cách phân loại này giúp nhóm xác định vấn đề nằm ở truy xuất, nhận biết hình hay diễn đạt câu trả lời, thay vì chỉ nhận xét chung rằng đáp án đúng hoặc sai.
+Các nghiên cứu và hệ thống liên quan
+[Gợi ý khi viết: Tổng hợp nghiên cứu theo bảng so sánh: công trình, dữ liệu/mô hình, chức năng, kết quả, hạn chế.]
+
+Nhận xét và định hướng của đề tài
+Những nghiên cứu đã dẫn cho thấy bài toán của nhóm gồm các khâu liên quan nhưng cần phân biệt: lấy đúng thông tin từ học liệu, hiểu nội dung thể hiện trong hình, kết hợp bằng chứng và diễn đạt câu trả lời có ích cho người học. Một hệ thống hoạt động tốt ở câu hỏi văn bản chưa đủ để chứng minh hệ thống xử lý được câu hỏi về sơ đồ cây hoặc đồ thị.
+Do đó, định hướng của đề tài là xây dựng hệ thống hỏi-đáp dựa trên LLM và CV cho câu hỏi tiếng Anh về môn Cấu trúc dữ liệu, sử dụng tài liệu và hình ảnh bài giảng theo thuyết minh. Khi báo cáo kết quả, nhóm cần chỉ rõ câu trả lời dựa trên nguồn nào, đánh giá riêng câu hỏi có ảnh và câu hỏi cần phối hợp hai nguồn, đồng thời ghi nhận lỗi nhận dạng hoặc suy diễn. Tên mô hình, cách kết hợp các thành phần và kỹ thuật tinh chỉnh chỉ nên nêu như cấu hình đã dùng khi được xác nhận bằng phần triển khai thực tế.
+Bảng gợi ý tổng hợp nghiên cứu liên quan
+Nghiên cứu/Hệ thống
+Dữ liệu/Mô hình
+Chức năng
+Kết quả chính
+Hạn chế
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+1.1. Hệ thống Hỏi – Đáp
+Hệ thống Hỏi – Đáp (Question Answering System - QAS) hướng đến việc nhận câu hỏi được biểu đạt bằng ngôn ngữ tự nhiên và cung cấp câu trả lời trực tiếp, thay vì chỉ trả về danh sách tài liệu có liên quan. Theo tổng quan của Ojokoh và Adebisi, một khung QA truyền thống thường bao gồm ba nhóm chức năng chính: phân tích câu hỏi, truy hồi thông tin hoặc đoạn văn liên quan, và trích xuất/hình thành câu trả lời [3]. Tùy theo bài toán, hệ thống có thể sử dụng nguồn tri thức có cấu trúc, văn bản không cấu trúc, dữ liệu Web hoặc kết hợp nhiều nguồn.
+Sự phát triển của QA cho thấy phạm vi bài toán ngày càng mở rộng. Nếu các hệ thống trước đây dựa nhiều vào luật và mẫu ngôn ngữ, các phương pháp hiện đại sử dụng mô hình học sâu để biểu diễn ngữ nghĩa câu hỏi và ngữ cảnh. Với sự xuất hiện của mô hình ngôn ngữ lớn, QA không còn chỉ là bài toán trích xuất một đoạn có sẵn mà có thể trở thành bài toán sinh câu trả lời có cấu trúc, giải thích và tổng hợp thông tin từ nhiều nguồn. Tuy nhiên, khả năng sinh tự do cũng làm xuất hiện yêu cầu mới về độ chính xác, mức độ bám nguồn và tính phù hợp với miền kiến thức.
+1.2. Xử lý ngôn ngữ tự nhiên và mô hình ngôn ngữ lớn
+Xử lý ngôn ngữ tự nhiên (NLP) nghiên cứu các phương pháp giúp máy tính phân tích, biểu diễn và tạo ngôn ngữ của con người. Trong hệ thống Hỏi – Đáp, NLP được sử dụng để nhận diện ý định câu hỏi, biểu diễn nội dung tài liệu, xác định ngữ cảnh liên quan và sinh câu trả lời. Các mô hình hiện đại thường dựa trên biểu diễn ngữ cảnh thay vì chỉ dựa trên từ khóa, nhờ đó có thể xử lý tốt hơn các câu hỏi có nhiều cách diễn đạt khác nhau. 
+Mô hình ngôn ngữ lớn (LLM) là các mô hình được huấn luyện trên lượng dữ liệu ngôn ngữ lớn với số lượng tham số đáng kể, cho phép thực hiện nhiều nhiệm vụ như sinh văn bản, tóm tắt, trả lời câu hỏi, giải thích và suy luận theo ngữ cảnh. Trong một hệ thống giáo dục, LLM có ưu thế ở khả năng tương tác tự nhiên và tạo lời giải thích phù hợp với truy vấn người học. Tuy nhiên, nếu chỉ dựa trên tri thức tham số, mô hình có thể tạo ra thông tin không chính xác hoặc không bám sát tài liệu môn học. Vì vậy, việc kiểm soát nguồn dữ liệu, thiết kế prompt, truy hồi tài liệu hoặc tinh chỉnh mô hình thường là các vấn đề cần xem xét khi triển khai.
+1.3. Kiến trúc Transformer
+Transformer được Vaswani và cộng sự giới thiệu năm 2017 với cơ chế attention là thành phần trung tâm, loại bỏ sự phụ thuộc bắt buộc vào kiến trúc hồi quy hoặc tích chập trong bài toán xử lý chuỗi [4]. Self-attention cho phép mỗi phần tử trong chuỗi xem xét mối quan hệ với các phần tử khác, nhờ đó mô hình có thể học phụ thuộc ngữ cảnh ở khoảng cách xa và xử lý song song hiệu quả hơn.
+Đối với đề tài, Transformer có ý nghĩa như nền tảng kiến trúc của nhiều mô hình ngôn ngữ và mô hình đa phương thức hiện đại. Tuy nhiên, báo cáo chỉ sử dụng phần lý thuyết này để giải thích nền tảng chung; tên và cấu hình mô hình cụ thể của hệ thống sẽ chỉ được trình bày sau khi xác nhận từ phần triển khai thực tế.
+1.4. Thị giác máy tính và Visual Question Answering
+Thị giác máy tính (Computer Vision - CV) nghiên cứu các phương pháp giúp máy tính khai thác thông tin từ hình ảnh và dữ liệu trực quan. Trong bối cảnh của đề tài, CV không chỉ dùng để nhận dạng đối tượng trong ảnh mà còn đóng vai trò chuyển nội dung trực quan của bài giảng thành thông tin có thể được kết hợp với câu hỏi ngôn ngữ.
+Visual Question Answering (VQA) là bài toán kết hợp CV và NLP. Theo Antol và cộng sự, hệ thống nhận một hình ảnh cùng câu hỏi bằng ngôn ngữ tự nhiên và phải đưa ra câu trả lời phù hợp với nội dung hình ảnh [5]. So với mô tả ảnh đơn thuần, VQA yêu cầu hệ thống tập trung vào phần hình ảnh liên quan đến câu hỏi và có thể cần suy luận để tạo câu trả lời. Điều này phù hợp với các câu hỏi về cấu trúc cây, đồ thị hoặc sơ đồ thao tác, nơi ý nghĩa của hình ảnh phụ thuộc trực tiếp vào yêu cầu của người học.
+1.5. Hỏi – Đáp đa phương thức
+Hỏi – Đáp đa phương thức (Multimodal Question Answering - MQA) mở rộng QA bằng cách kết hợp nhiều dạng dữ liệu như văn bản, bảng biểu và hình ảnh. Điểm cốt lõi của MQA không phải là xử lý từng nguồn riêng lẻ mà là tổng hợp thông tin từ các modality để hình thành một câu trả lời thống nhất. Trong môi trường học tập, một câu hỏi có thể cần đồng thời đọc phần mô tả trong tài liệu và quan sát sơ đồ trên slide, vì vậy mô hình phải duy trì được mối liên hệ giữa hai nguồn thông tin.
+MMHQA-ICL cho thấy LLM có thể được sử dụng như trung tâm suy luận trong một hệ thống kết hợp văn bản, bảng và hình ảnh, với chiến lược in-context learning được điều chỉnh theo loại dữ liệu [6]. Trong khi đó, nghiên cứu đa tác nhân của Rajput và cộng sự phân chia nhiệm vụ theo modality rồi tổng hợp kết quả, nhằm tăng tính minh bạch và khả năng kiểm soát quá trình suy luận [7]. Hai hướng này minh họa rằng không có một kiến trúc duy nhất cho MQA; việc lựa chọn phương pháp cần phụ thuộc vào dữ liệu, tài nguyên tính toán và mục tiêu ứng dụng.
+1.6. Hỏi – Đáp đa phương thức trong giáo dục
+Ứng dụng QA trong giáo dục cần quan tâm không chỉ đến việc câu trả lời đúng hay sai mà còn đến khả năng giải thích và mức độ phù hợp với nội dung khóa học. Nghiên cứu của Hoàng Ngọc Long và cộng sự cho thấy việc xây dựng trợ lý học tập chuyên biệt cho Cấu trúc dữ liệu và Giải thuật có thể được đánh giá thông qua cấu trúc câu trả lời, chất lượng nội dung và độ liên quan đến truy vấn [1]. Đây là các tiêu chí có thể tham khảo khi hoàn thiện phương pháp đánh giá của đề tài.
+SparrowVQE tiếp cận trực tiếp bài toán hiểu nội dung khóa học từ hình ảnh và transcript, đồng thời nhấn mạnh việc tạo lời giải thích chi tiết thay vì chỉ trả lời ngắn [8]. Trong bối cảnh Cấu trúc dữ liệu, cách tiếp cận này đặc biệt có ý nghĩa vì người học thường cần biết không chỉ kết quả của một phép thao tác mà còn cần hiểu vì sao cấu trúc thay đổi theo từng bước.
+
+CHƯƠNG 2. PHƯƠNG PHÁP NGHIÊN CỨU VÀ XÂY DỰNG DỮ LIỆU
+Quy trình nghiên cứu
+[Gợi ý khi viết: Vẽ lưu đồ: Thu thập dữ liệu → Tiền xử lý → Huấn luyện → Đánh giá → Lựa chọn mô hình → Tích hợp website → Kiểm thử.]
+
+Thu thập dữ liệu
+[Gợi ý khi viết: Nguồn dữ liệu, tiêu chí chọn, số lượng mẫu, ngôn ngữ lập trình, dạng câu hỏi và bản quyền/điều kiện sử dụng nếu có.]
+
+Tiền xử lý dữ liệu
+[Gợi ý khi viết: Làm sạch, loại trùng, chuẩn hóa, loại mẫu lỗi, xử lý code và chuẩn hóa đầu vào/đầu ra.]
+
+Cấu trúc tập dữ liệu
+[Gợi ý khi viết: Trình bày schema dữ liệu thực tế của đề tài, ví dụ instruction/input/output hoặc định dạng chat template.]
+
+Phân chia dữ liệu
+[Gợi ý khi viết: Nêu tỷ lệ train/validation/test và cách đảm bảo không rò rỉ dữ liệu.]
+
+Phương pháp huấn luyện/tinh chỉnh
+[Gợi ý khi viết: Nêu base model, phương pháp fine-tuning, hyperparameter, epoch, batch size, learning rate, max sequence length và phần cứng.]
+
+Phương pháp đánh giá
+[Gợi ý khi viết: Mô tả metric tự động và/hoặc đánh giá thủ công; giải thích vì sao metric phù hợp với bài toán.]
+
+Thiết kế thực nghiệm
+[Gợi ý khi viết: Mô tả cách so sánh các model trên cùng tập test, các biến được kiểm soát và tiêu chí chọn mô hình cuối.]
+
+Bảng gợi ý cấu hình huấn luyện
+Tham số
+Giá trị
+Base model
+[Điền]
+Số mẫu huấn luyện
+[Điền]
+Epoch
+[Điền]
+Batch size
+[Điền]
+Learning rate
+[Điền]
+Max sequence length
+[Điền]
+Fine-tuning method
+[Điền]
+GPU/Phần cứng
+[Điền]
+
+
+
+
+CHƯƠNG 3. PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG DATRIX
+Giới thiệu hệ thống DATRIX
+[Gợi ý khi viết: Mô tả mục đích, người dùng mục tiêu và luồng sử dụng tổng quát.]
+
+Đối tượng sử dụng
+[Gợi ý khi viết: Ví dụ: sinh viên/người học lập trình, quản trị viên; mô tả quyền và nhu cầu chính.]
+
+Yêu cầu chức năng
+[Gợi ý khi viết: Liệt kê và mô tả các chức năng thực tế của hệ thống: đăng nhập, hỏi đáp, giải thích code, sửa lỗi, sinh code, lịch sử hội thoại...]
+
+Yêu cầu phi chức năng
+[Gợi ý khi viết: Hiệu năng, độ ổn định, bảo mật, khả năng mở rộng, khả năng sử dụng và thời gian phản hồi.]
+
+Use Case Diagram
+[Gợi ý khi viết: Chèn sơ đồ Use Case và mô tả các use case quan trọng.]
+
+Môi trường và công nghệ phát triển Kiến trúc tổng thể hệ thống
+[Gợi ý khi viết: Nên có sơ đồ Người dùng → Frontend → Backend/API → AI Service → Model → Database.]
+
+Thiết kế cơ sở dữ liệu
+[Gợi ý khi viết: Chèn ERD, mô tả bảng và các quan hệ chính.]
+
+Thiết kế API
+[Gợi ý khi viết: Mô tả các nhóm API: xác thực, chat, lịch sử, inference/model và quản trị nếu có.]
+
+Thiết kế giao diện
+[Gợi ý khi viết: Trình bày wireframe/mockup hoặc thiết kế giao diện chính, không cần đưa quá nhiều ảnh.]
+
+
+CHƯƠNG 4. XÂY DỰNG VÀ TÍCH HỢP HỆ THỐNG
+Môi trường và công nghệ phát triển
+[Gợi ý khi viết: Frontend, backend, cơ sở dữ liệu, framework AI, thư viện, hệ điều hành và phần cứng triển khai.]
+
+Xây dựng Frontend
+[Gợi ý khi viết: Mô tả các màn hình/chức năng chính và công nghệ sử dụng.]
+
+Xây dựng Backend
+[Gợi ý khi viết: Kiến trúc backend, xử lý tài khoản, phiên hội thoại, dữ liệu và giao tiếp API.]
+
+Xây dựng AI Service
+[Gợi ý khi viết: Mô tả quá trình nhận prompt, tiền xử lý, inference, hậu xử lý và trả kết quả.]
+
+Tích hợp các mô hình AI
+[Gợi ý khi viết: Cách load model, quản lý model, định dạng input/output, lựa chọn model và xử lý lỗi.]
+
+Quy trình xử lý một câu hỏi
+[Gợi ý khi viết: Chèn sequence diagram: User → Web → Backend → AI Model → Backend → User.]
+
+Kết quả xây dựng giao diện
+[Gợi ý khi viết: Đưa ảnh giao diện thật của hệ thống. Mỗi hình cần có chú thích và phần mô tả ý nghĩa.]
+
+Kiểm thử chức năng
+[Gợi ý khi viết: Trình bày test case, kết quả đạt/không đạt và cách xử lý các lỗi quan trọng.]
+
+
+CHƯƠNG 5. KẾT QUẢ THỰC NGHIỆM VÀ ĐÁNH GIÁ
+Môi trường thực nghiệm
+[Gợi ý khi viết: GPU, CPU, RAM, hệ điều hành, phiên bản framework/thư viện và cấu hình inference.]
+
+Kết quả huấn luyện
+[Gợi ý khi viết: Training loss, validation loss, thời gian huấn luyện, tài nguyên sử dụng và các biểu đồ cần thiết.]
+
+Kết quả của từng mô hình
+[Gợi ý khi viết: Trình bày kết quả định lượng và định tính của từng model trên cùng tập đánh giá.]
+
+So sánh các mô hình
+[Gợi ý khi viết: Phân tích sự khác biệt về chất lượng, tốc độ, bộ nhớ và độ ổn định; không chỉ đưa bảng số liệu.]
+
+Thử nghiệm trên các nhóm câu hỏi thực tế
+[Gợi ý khi viết: Ví dụ: kiến thức lập trình, giải thích code, tìm lỗi, sửa lỗi, sinh code, giải thích thuật toán.]
+
+Đánh giá hệ thống web
+[Gợi ý khi viết: Đánh giá chức năng, thời gian phản hồi, trải nghiệm sử dụng và độ ổn định.]
+
+Đánh giá tổng thể
+[Gợi ý khi viết: Đối chiếu kết quả với các mục tiêu nghiên cứu ban đầu.]
+
+Bàn luận kết quả
+[Gợi ý khi viết: Giải thích vì sao có kết quả như vậy; phân tích lỗi, hallucination, hạn chế dữ liệu, phần cứng và khả năng khái quát.]
+
+Bảng gợi ý so sánh mô hình
+Mô hình
+Metric 1
+Metric 2
+Thời gian phản hồi
+Bộ nhớ/Tài nguyên
+Model A
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+Model B
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+Model C
+[Điền]
+[Điền]
+[Điền]
+[Điền]
+
+PHẦN 3: KẾT LUẬN VÀ KIẾN NGHỊ
+Kết luận
+[Gợi ý khi viết: Tóm tắt những nội dung đã thực hiện, kết quả chính và mức độ hoàn thành mục tiêu.]
+
+Đóng góp của đề tài
+[Gợi ý khi viết: Tách đóng góp khoa học/phương pháp và đóng góp thực tiễn/sản phẩm nếu phù hợp.]
+
+Hạn chế của đề tài
+[Gợi ý khi viết: Nêu trung thực hạn chế về dữ liệu, mô hình, phần cứng, phạm vi câu hỏi, tốc độ hoặc đánh giá người dùng.]
+
+Kiến nghị và hướng phát triển
+[Gợi ý khi viết: Đề xuất mở rộng dữ liệu, hỗ trợ thêm ngôn ngữ lập trình, cải thiện mô hình, RAG nếu phù hợp, cá nhân hóa và triển khai hạ tầng tốt hơn.]
+
+
+TÀI LIỆU THAM KHẢO
+[1] H. N. Long, V. H. Đăng, and L. H. Nghiêm, "Phát triển trợ lý ảo học tập tích hợp LLM hỗ trợ học môn Cấu trúc dữ liệu và Giải thuật," Tạp chí Khoa học Trường Đại học Quốc tế Hồng Bàng, no. 36, 2025, doi: 10.59294/HIUJS2025058.
+[2] N. H. Nguyen, D. T. D. Vo, K. V. Nguyen, and N. L. T. Nguyen, "Open ViVQA: Task, Dataset, and Multimodal Fusion Models for Visual Question Answering in Vietnamese," Information Fusion, vol. 100, p. 101868, Dec. 2023, doi: 10.1016/j.inffus.2023.101868.
+[3] B. Ojokoh and E. Adebisi, "A Review of Question Answering Systems," Journal of Web Engineering, vol. 17, no. 8, pp. 717–758, 2019, doi: 10.13052/jwe1540-9589.1785.
+[4] W. Liu, F. Lei, T. Luo, J. Lei, S. He, J. Zhao, and K. Liu, "MMHQA-ICL: Multimodal In-context Learning for Hybrid Question Answering over Text, Tables and Images" arXiv preprint arXiv:2309.04790, Sep. 2023, doi: 10.48550/arXiv.2309.04790.
+[5] K. S. Rajput et al., "Rethinking Information Synthesis in Multimodal Question Answering: A Multi-Agent Perspective," arXiv preprint arXiv:2505.20816, 2025.
+[6] J. Li, M. K. Thota, R. Gokhman, R. Holik, and Y. Zhang, "SparrowVQE: Visual Question Explanation for Course Content Understanding," arXiv preprint arXiv:2411.07516, Nov. 2024, doi: 10.48550/arXiv.2411.07516.
+
+PHỤ LỤC
+PHỤ LỤC A. MẪU DỮ LIỆU
+[Gợi ý khi viết: Đưa một số mẫu dữ liệu đại diện; không cần chèn toàn bộ dataset nếu quá dài.]
+
+PHỤ LỤC B. CẤU HÌNH VÀ HYPERPARAMETER
+[Gợi ý khi viết: Ghi đầy đủ thông số huấn luyện/inference.]
+
+PHỤ LỤC C. BỘ CÂU HỎI ĐÁNH GIÁ
+[Gợi ý khi viết: Liệt kê bộ test dùng để so sánh các mô hình.]
+
+PHỤ LỤC D. KẾT QUẢ TRẢ LỜI CHI TIẾT CỦA CÁC MÔ HÌNH
+[Gợi ý khi viết: Đưa các ví dụ đầy đủ để hỗ trợ phân tích định tính.]
+
+PHỤ LỤC E. DANH SÁCH API
+[Gợi ý khi viết: Mô tả endpoint, method, input và output.]
+
+PHỤ LỤC F. GIAO DIỆN HỆ THỐNG
+[Gợi ý khi viết: Các ảnh giao diện bổ sung không cần đặt trong nội dung chính.]
+
+PHỤ LỤC G. HƯỚNG DẪN CÀI ĐẶT VÀ SỬ DỤNG
+[Gợi ý khi viết: Hướng dẫn ngắn gọn cho người dùng hoặc người triển khai.]
+
+PHỤ LỤC H. MINH CHỨNG SẢN PHẨM
+[Gợi ý khi viết: Bổ sung minh chứng các sản phẩm đã đăng ký trong thuyết minh đề tài.]
+
+
+BẢN COPY THUYẾT MINH ĐỀ TÀI ĐÃ ĐƯỢC PHÊ DUYỆT
+[Gợi ý khi viết: Chèn bản copy thuyết minh đề tài đã được phê duyệt, có ký tên/đóng dấu theo yêu cầu của đơn vị.]
+
+MINH CHỨNG CÁC SẢN PHẨM CỦA ĐỀ TÀI
+[Gợi ý khi viết: Chèn minh chứng các sản phẩm đã đăng ký trong thuyết minh: bài báo/bản tin/báo cáo tóm tắt/sản phẩm phần mềm và các minh chứng liên quan theo yêu cầu.]
+

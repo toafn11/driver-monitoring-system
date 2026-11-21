@@ -1,0 +1,71 @@
+{
+  "source_report_sha256": "0d5d54070220f88ff6455e09dc9fc74b0b0b9105fdc4f4742650f858c3161dfd",
+  "policy_sha256": "1de4f428f9dede0db579b8c491dd5ef63146fd13f73fc4cfdc95b2088320da13",
+  "policy_or_weights_modified": false,
+  "definitions": "Detection = any overlap with fixed reference episode. Delay after reference starts once behavior has met reference hold. Onset delay uses first observed active sample within the contiguous labeled positive segment (can precede reference; zero may mean already active); episodes can include multiple action labels.",
+  "summary": [
+    {
+      "kind": "gaze",
+      "videos": 4,
+      "events": 10,
+      "hits": 10,
+      "missed": 0,
+      "event_recall": 1.0,
+      "false_starts": 1,
+      "negative_seconds": 56.88844086021507,
+      "false_active_seconds": 2.3857526881720377,
+      "unknown_starts": 25,
+      "delay_reference_median_s": 0.0,
+      "delay_reference_p95_s": 5.799731182795699,
+      "delay_reference_max_s": 5.981182795698925,
+      "delay_behavior_onset_median_s": 1.008064516129032,
+      "delay_behavior_onset_max_s": 7.997311827956989,
+      "detected_within_2s_after_reference": 7,
+      "note": "2-second count is post-hoc descriptive only, not an acceptance criterion or a tuning target."
+    },
+    {
+      "kind": "drowsiness",
+      "videos": 4,
+      "events": 22,
+      "hits": 21,
+      "missed": 1,
+      "event_recall": 0.9545454545454546,
+      "false_starts": 7,
+      "negative_seconds": 422.98387096774223,
+      "false_active_seconds": 3.494623655914012,
+      "unknown_starts": 36,
+      "delay_reference_median_s": 0.0,
+      "delay_reference_p95_s": 0.0,
+      "delay_reference_max_s": 0.0,
+      "delay_behavior_onset_median_s": 0.20161290322580783,
+      "delay_behavior_onset_max_s": 0.5712365591398054,
+      "detected_within_2s_after_reference": 21,
+      "note": "2-second count is post-hoc descriptive only, not an acceptance criterion or a tuning target."
+    },
+    {
+      "kind": "distraction",
+      "videos": 13,
+      "events": 98,
+      "hits": 91,
+      "missed": 7,
+      "event_recall": 0.9285714285714286,
+      "false_starts": 2,
+      "negative_seconds": 1354.368279569893,
+      "false_active_seconds": 4.53629032258069,
+      "unknown_starts": 5,
+      "delay_reference_median_s": 0.0,
+      "delay_reference_p95_s": 2.402553763440853,
+      "delay_reference_max_s": 38.97849462365588,
+      "delay_behavior_onset_median_s": 1.3104838709677153,
+      "delay_behavior_onset_max_s": 40.99462365591398,
+      "detected_within_2s_after_reference": 84,
+      "note": "2-second count is post-hoc descriptive only, not an acceptance criterion or a tuning target."
+    }
+  ],
+  "sessions": 21,
+  "subjects": [
+    7,
+    23,
+    36
+  ]
+}

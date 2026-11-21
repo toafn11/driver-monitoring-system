@@ -1,212 +1,35 @@
-> Cập nhật sau lỗi FPS: dùng 3 notebook `kaggle_01_extract20.ipynb`, `kaggle_02_build20.ipynb`, `kaggle_03_train20.ipynb`. Xem [hướng dẫn từng bước](HUONG_DAN_KAGGLE_TUNG_BUOC.md). Bản `kaggle_train20.ipynb` một lượt đã ngừng dùng.
+# Driver Monitoring System — THS2026-77
 
-# 🚗 Driver Monitoring System — THS2026-77
+> Cập nhật lưu trữ 21/11/2026: repo private này giữ toàn bộ mã nghiên cứu, notebook và báo cáo lịch sử đã có trên máy. Bản demo hiện hành nằm ở [driver-monitoring-results](https://github.com/toafn11/driver-monitoring-results), commit `68b2b40`. Xem [bản đồ quá trình và cách khôi phục](PROJECT_PROGRESS_ARCHIVE_20261121.md). Nội dung pipeline ngày 03/10 phía dưới là mốc lịch sử, không phải mô tả phiên bản cuối.
 
-> **Hệ thống AI nhận diện buồn ngủ và mất tập trung tài xế**  
-> Đại học Cần Thơ · Trường CNTT-TT · 2026
+Hệ thống nghiên cứu nhận diện dấu hiệu buồn ngủ và nhìn lệch kéo dài trong môi trường mô phỏng. Chưa được xác nhận phù hợp cho cảnh báo an toàn khi lái xe thật. Cập nhật 03/10/2026.
 
-> **Phiên bản 20 đặc trưng đang chuẩn bị train:** dùng [hướng dẫn Kaggle mới](KAGGLE_20_FEATURES.md)
-> và `kaggle_train20.ipynb`. Checkpoint cũ là 12 đặc trưng; phần hướng dẫn legacy bên dưới
-> chưa áp dụng cho checkpoint mới. Chưa có kết quả thực nghiệm của phiên bản 20 đặc trưng.
+## Pipeline hiện hành
+- Buồn ngủ: MediaPipe camera-v2 → geometric20-v2 → GRU12 regularized, checkpoint đã khóa; threshold 0,45. Test macro-F1 61,96%, recall 70,99%; còn báo nhầm cao.
+- Nhìn lệch: calibration + head-pose/time + hysteresis/cooldown + UNKNOWN. Có unit tests và công cụ thu/đánh giá; chưa có pilot người thật đã rà nhãn.
+- Điện thoại: chưa triển khai/kiểm chứng.
 
----
-
-## ⚡ Chạy nhanh (Rule-Based, không cần train)
-
-```bash
-cd driver_monitoring
-pip install -r requirements.txt
-python demo/live_demo.py --no-lstm
+```powershell
+.\.venv-review\Scripts\python.exe -m demo.live_locked20 --distraction-only
 ```
+Bỏ --distraction-only để hiển thị GRU nếu đã có checkpoint/lock và Face Landmarker local. R hiệu chỉnh lại, Q thoát. Không đưa artifact riêng lên Git nếu chưa được phép.
 
----
+## Tài liệu làm việc
+- [Đánh giá và kế hoạch03–04/10](DANH_GIA_VA_KE_HOACH_2_NGAY_20261003.md)
+- [Khung báo cáo](report/BAO_CAO_KHUNG.md)
+- [Thu/gán nhãn/quét ngưỡng nhìn lệch](HUONG_DAN_DU_LIEU_NHIN_LECH.md)
+- [Demo nhìn lệch](HUONG_DAN_NHIN_LECH.md)
+- [Kết quả model/ngưỡng đã khóa](BAO_CAO_KHOA_MODEL_20261002.md)
 
-## 📁 Cấu Trúc Dự Án
-
+## Kiểm tra
+```powershell
+.\.venv-review\Scripts\python.exe -m unittest discover -s tests
+.\.venv-review\Scripts\python.exe -m training.distraction_readiness --output reports/readiness_new.json
 ```
-driver_monitoring/
-├── core/
-│   ├── face_analyzer.py       ← MediaPipe + EAR/MAR/Head Pose/Gaze
-│   └── attention_scorer.py    ← Tính điểm tập trung 0-100%
-├── models/
-│   ├── lstm_classifier.py     ← Kiến trúc Bi-LSTM + Attention
-│   └── saved/                 ← Weights đã train (.pt)
-├── training/
-│   ├── dataset_builder.py     ← Xử lý NTHU-DDD + anti-bias
-│   ├── train_lstm.py          ← Script huấn luyện
-│   ├── evaluate.py            ← Đánh giá chi tiết
-│   └── download_pretrained.py ← Tải model HuggingFace
-├── demo/
-│   └── live_demo.py           ← Real-time webcam demo
-├── collect_data.py            ← Thu thập data tùy chỉnh
-└── requirements.txt
-```
+Các unit tests không phải số liệu độ chính xác nhận diện. Chưa có dữ liệu thì readiness báo chưa sẵn sàng.
 
----
+## Thư mục chính
+core/:feature/head pose/head-away/âm thanh. models/temporal20.py:GRU/LSTM phiên bản mới. training/:chuẩn bị/train/khóa ngưỡng/replay/benchmark. demo/live_locked20.py:demo hiện hành. collect_distraction.py:thu có nhãn người quan sát. tests/:kiểm thử. reports/:kết quả thực nghiệm. report/:bản thảo báo cáo.
 
-## 🔬 Pipeline Hoạt Động
-
-```
-[Webcam Frame]
-      ↓
-[MediaPipe Face Mesh] → 478 3D landmarks (pre-trained by Google)
-      ↓
-[Feature Extraction] → EAR, MAR, Yaw/Pitch/Roll, Gaze (X,Y), PERCLOS
-      ↓
-[Rule-Based] ─────────────────────────────────┐
-[Bi-LSTM Classifier] (nếu đã train) ──────────┤→ Ensemble → [Attention Score 0-100%]
-[HuggingFace YOLO/MobileViT] (optional) ──────┘
-      ↓
-[Label + Alert]
-```
-
----
-
-## 🛡️ Chiến Lược Chống Học Vẹt
-
-### Vấn đề với dataset hình ảnh
-
-| Dataset | Nguy cơ Bias | Giải pháp |
-|---------|-------------|-----------|
-| **NTHU-DDD** | Camera cố định → học vị trí đầu mặc định | Chỉ extract **geometric features** (EAR/MAR/pose), không dùng pixel |
-| **NTHU-DDD** | Alert >> Drowsy (imbalanced) | Weighted Loss + WeightedRandomSampler |
-| **MRL Eye** | Background đen hồng ngoại nhất quán | Crop + threshold + histogram eq trước khi dùng |
-| **StateFarm** | Cùng driver ở train và test | **Driver-disjoint split bắt buộc** |
-| **Tất cả** | Static pose learning | Dùng **sequence 30 frames** → LSTM học temporal pattern |
-
-### Tại sao Geometric Features thay vì Pixel?
-
-```
-❌ Raw pixel: Model học "ảnh mắt nhắm trông như thế nào"
-              → Nhạy với ánh sáng, màu da, góc camera
-              → Học vẹt vị trí trong frame
-
-✅ EAR/MAR/Pose: Model học "tỷ lệ hình học của mắt/miệng thay đổi thế nào"
-                 → Bất biến với ánh sáng, màu sắc, khoảng cách camera
-                 → Hoạt động tốt với người Việt Nam
-```
-
----
-
-## 🏋️ Huấn Luyện
-
-### 1. Download dataset (Kaggle)
-```bash
-# NTHU-DDD
-kaggle datasets download -d nthu-ddd
-# MRL Eye
-kaggle datasets download -d imadeddinedjerbi/mrl-eye-dataset
-```
-
-### 2. Build dataset từ NTHU-DDD
-```bash
-python training/train_lstm.py --nthu path/to/nthu-ddd
-```
-
-### 3. Train với synthetic data (test pipeline, không cần dataset)
-```bash
-python training/train_lstm.py
-```
-
-### 4. Fine-tune với data tự thu thập
-```bash
-python collect_data.py --subject s001
-python training/train_lstm.py --data data/processed
-```
-
-### 5. Download pre-trained models từ HuggingFace
-```bash
-python training/download_pretrained.py --all
-```
-
-### 6. Đánh giá
-```bash
-python training/evaluate.py --model driver_lstm_v1
-```
-
----
-
-## 🎮 Demo Real-Time
-
-```bash
-# Chạy full (rule-based + LSTM)
-python demo/live_demo.py
-
-# Rule-based only (không cần model)
-python demo/live_demo.py --no-lstm
-
-# Debug mode off
-python demo/live_demo.py --no-debug
-
-# Chọn camera khác
-python demo/live_demo.py --camera 1
-```
-
-### Phím tắt trong demo:
-| Phím | Chức năng |
-|------|-----------|
-| `Q`  | Thoát |
-| `R`  | Reset trạng thái |
-| `D`  | Toggle debug panel |
-
----
-
-## 📊 Output của Hệ Thống
-
-### Nhãn hành vi (Gaze Zones):
-| Nhãn | Mô tả | Điểm tập trung |
-|------|-------|---------------|
-| `FORWARD` | Nhìn thẳng | 100% |
-| `RIGHT_MIRROR` | Nhìn gương phải | 75% |
-| `LEFT_MIRROR` | Nhìn gương trái | 75% |
-| `LOOKING_DOWN` | Nhìn xuống (điện thoại?) | 45% |
-| `EYES_CLOSED` | Mắt nhắm | 0% |
-| `YAWNING` | Đang ngáp | 50% |
-| `FAR_LEFT/RIGHT` | Mất tập trung hoàn toàn | 20% |
-
-### Trạng thái tổng hợp:
-| Trạng thái | Màu | Điểm |
-|-----------|-----|------|
-| TẬP TRUNG | 🟢 Xanh lá | ≥ 75% |
-| PHÂN TÂM NHẸ | 🟡 Vàng | 55-74% |
-| MẤT TẬP TRUNG | 🟠 Cam | 35-54% |
-| BUỒN NGỦ | 🔴 Đỏ | 15-34% |
-| NGUY HIỂM! | 🚨 Đỏ flash | < 15% |
-
----
-
-## 🤖 Pre-trained Models Tích Hợp
-
-| Model | Source | Task | Weight trong Ensemble |
-|-------|--------|------|----------------------|
-| MediaPipe Face Mesh | Google | Landmark detection | N/A (feature extractor) |
-| YOLO drowsiness cls | HuggingFace | Drowsy/Non-drowsy | 20% |
-| MobileViT-v2 | HuggingFace | Drowsy/Non-drowsy | - |
-| **Custom Bi-LSTM** | Tự train | 4 classes | **35%** |
-| **Rule-Based** | Logic | 6 zones | **45%** |
-
----
-
-## 📈 Targets Hiệu Năng
-
-| Metric | Target | Note |
-|--------|--------|------|
-| Overall Accuracy | ≥ 85% | Trên test set subject-disjoint |
-| DROWSY Recall | ≥ 90% | Không bỏ sót buồn ngủ |
-| Latency | ≤ 33ms | ≥ 30 FPS |
-| False Alarm Rate | ≤ 15% | Không báo oan quá nhiều |
-
----
-
-## 📚 Datasets
-
-| Dataset | Samples | Link |
-|---------|---------|------|
-| NTHU-DDD | 36 subjects, 5 conditions | Kaggle: `nthu-ddd` |
-| MRL Eye | 84,898 images | Kaggle: `mrl-eye-dataset` |
-| StateFarm | 22,424 images, 10 classes | Kaggle: `state-farm-distracted-driver-detection` |
-| **Custom** | Tự thu thập | `python collect_data.py` |
-
----
-
-*THS2026-77 · Đại học Cần Thơ · Trường CNTT-TT*
+## Legacy
+[README cũ](README_LEGACY.md) chỉ để tham khảo lịch sử. live_demo.py,train_lstm.py và các biểu đồ legacy không thay cho kết quả pipeline mới; chưa xác minh nguồn dữ liệu của mọi biểu đồ cũ. Không trộn feature schema/checkpoint, không diễn giải score thủ công là xác suất tập trung.

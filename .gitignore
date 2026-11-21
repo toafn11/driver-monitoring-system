@@ -27,6 +27,7 @@ data/cache20/
 data/raw/
 data/processed/
 data/custom/
+data/distraction/
 *.avi
 *.mp4
 *.mkv
@@ -54,3 +55,16 @@ desktop.ini
 
 # Zip
 *.zip
+
+# Model artifacts are archived in GitHub Releases, not source history.
+exports/**/*.pt
+exports/**/*.task
+models/selected20/*.pt
+# Dataset-derived participant previews remain local.
+reports/*.jpg
+# Local credentials and machine-specific cache.
+.env
+.env.*
+*.pem
+*.key
+.test_tmp/

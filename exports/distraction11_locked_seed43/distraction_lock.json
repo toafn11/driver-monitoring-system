@@ -1,0 +1,32 @@
+{
+  "version": "distraction11-lock-1",
+  "locked_at_utc": "2026-10-06T10:43:19.249073+00:00",
+  "checkpoint_sha256": "bab541c67d87b904fc15cb04e5042fe389e1d976a37d0f622b26ad4c264ec3fc",
+  "data_metadata_sha256": "4f2f3be60138f30b2bfc1815d7864bbaa560a0198dc26c646bf5ff3e4d1b2c4a",
+  "samples_sha256": "fcee538e81f4b4968f285c83da6e94858dde6f809d1584b4f7cbae8179310243",
+  "architecture": "resnet18_multihead",
+  "classes": {
+    "action": [
+      "drinking",
+      "hair_and_makeup",
+      "phonecall_left",
+      "phonecall_right",
+      "radio",
+      "reach_backseat",
+      "reach_side",
+      "safe_drive",
+      "talking_to_passenger",
+      "texting_left",
+      "texting_right"
+    ]
+  },
+  "seed": 43,
+  "epoch": 8,
+  "input_view": "rgb",
+  "selection": "Highest validation macro-F1 among completed distraction11 runs",
+  "validation_macro_f1": 0.823718178226933,
+  "decision_rule": "argmax over eleven classes",
+  "alert_threshold": null,
+  "alert_policy_locked": false,
+  "test_evaluated_at_lock": false
+}

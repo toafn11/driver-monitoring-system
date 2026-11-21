@@ -1,0 +1,838 @@
+{
+  "reference": "Unchanged reference_alerts from results (9); per-event detection is any overlap, delay measured after reference duration threshold.",
+  "limits": "Validation fit is optimistic; only three people; separate cameras; proxy behavioral events. Unknown intervals do not establish false-alarm correctness.",
+  "branches": {
+    "gaze_away": {
+      "baseline": {
+        "events": 10,
+        "hits": 4,
+        "false_starts": 0,
+        "negative_s": 31.48521505376343,
+        "false_active_s": 0.10080645161289681,
+        "unknown_starts": 0,
+        "delays": [
+          0.30241935483870996,
+          4.905913978494624,
+          0.10080645161290391,
+          23.18548387096774
+        ],
+        "recall": 0.4,
+        "false_active_fraction": 0.0032017075773743972
+      },
+      "selected": {
+        "config": {
+          "threshold": 0.9,
+          "window_s": 0.8,
+          "fraction": 0.6
+        },
+        "per_subject": {
+          "5": {
+            "events": 5,
+            "hits": 3,
+            "false_starts": 0,
+            "negative_s": 11.391129032258059,
+            "false_active_s": 0.30241935483870463,
+            "unknown_starts": 5,
+            "delays": [
+              2.2849462365591404,
+              0.0,
+              0.0
+            ],
+            "recall": 0.6,
+            "false_active_fraction": 0.02654867256637125
+          },
+          "13": {
+            "events": 3,
+            "hits": 3,
+            "false_starts": 0,
+            "negative_s": 7.594086021505374,
+            "false_active_s": 0.0,
+            "unknown_starts": 12,
+            "delays": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "recall": 1.0,
+            "false_active_fraction": 0.0
+          },
+          "29": {
+            "events": 2,
+            "hits": 2,
+            "false_starts": 0,
+            "negative_s": 12.499999999999996,
+            "false_active_s": 0.0,
+            "unknown_starts": 0,
+            "delays": [
+              1.478494623655914,
+              14.516129032258064
+            ],
+            "recall": 1.0,
+            "false_active_fraction": 0.0
+          }
+        },
+        "all": {
+          "events": 10,
+          "hits": 8,
+          "false_starts": 0,
+          "negative_s": 31.48521505376343,
+          "false_active_s": 0.30241935483870463,
+          "unknown_starts": 17,
+          "delays": [
+            2.2849462365591404,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.478494623655914,
+            14.516129032258064
+          ],
+          "recall": 0.8,
+          "false_active_fraction": 0.009605122732123642
+        }
+      },
+      "meets_search_constraints": true,
+      "leave_one_subject_out": [
+        {
+          "held_subject": 5,
+          "config": {
+            "threshold": 0.8,
+            "window_s": 0.8,
+            "fraction": 0.8
+          },
+          "held_metrics": {
+            "events": 5,
+            "hits": 4,
+            "false_starts": 0,
+            "negative_s": 11.391129032258059,
+            "false_active_s": 1.0752688172042948,
+            "unknown_starts": 7,
+            "delays": [
+              0.0,
+              0.0,
+              0.8064516129032242,
+              0.0
+            ],
+            "recall": 0.8,
+            "false_active_fraction": 0.0943952802359877
+          }
+        },
+        {
+          "held_subject": 13,
+          "config": {
+            "threshold": 0.95,
+            "window_s": 0.8,
+            "fraction": 0.6
+          },
+          "held_metrics": {
+            "events": 3,
+            "hits": 2,
+            "false_starts": 0,
+            "negative_s": 7.594086021505374,
+            "false_active_s": 0.0,
+            "unknown_starts": 5,
+            "delays": [
+              0.0,
+              0.0
+            ],
+            "recall": 0.6666666666666666,
+            "false_active_fraction": 0.0
+          }
+        },
+        {
+          "held_subject": 29,
+          "config": {
+            "threshold": 0.95,
+            "window_s": 0.8,
+            "fraction": 0.6
+          },
+          "held_metrics": {
+            "events": 2,
+            "hits": 1,
+            "false_starts": 0,
+            "negative_s": 12.499999999999996,
+            "false_active_s": 0.0,
+            "unknown_starts": 0,
+            "delays": [
+              14.616935483870968
+            ],
+            "recall": 0.5,
+            "false_active_fraction": 0.0
+          }
+        }
+      ],
+      "held_pooled": {
+        "events": 10,
+        "hits": 7,
+        "false_starts": 0,
+        "negative_s": 31.48521505376343,
+        "false_active_s": 1.0752688172042948,
+        "unknown_starts": 12,
+        "delays": [
+          0.0,
+          0.0,
+          0.8064516129032242,
+          0.0,
+          0.0,
+          0.0,
+          14.616935483870968
+        ],
+        "recall": 0.7,
+        "false_active_fraction": 0.034151547491995546
+      }
+    },
+    "eyes_closed": {
+      "baseline": {
+        "events": 12,
+        "hits": 1,
+        "false_starts": 0,
+        "negative_s": 300.53763440860206,
+        "false_active_s": 0.0,
+        "unknown_starts": 0,
+        "delays": [
+          0.0
+        ],
+        "recall": 0.08333333333333333,
+        "false_active_fraction": 0.0
+      },
+      "selected": {
+        "config": {
+          "threshold": 0.4,
+          "window_s": 0.8,
+          "fraction": 0.6
+        },
+        "per_subject": {
+          "5": {
+            "events": 1,
+            "hits": 1,
+            "false_starts": 0,
+            "negative_s": 94.18682795698919,
+            "false_active_s": 0.0,
+            "unknown_starts": 7,
+            "delays": [
+              0.0
+            ],
+            "recall": 1.0,
+            "false_active_fraction": 0.0
+          },
+          "13": {
+            "events": 0,
+            "hits": 0,
+            "false_starts": 0,
+            "negative_s": 128.5618279569892,
+            "false_active_s": 0.0,
+            "unknown_starts": 2,
+            "delays": [],
+            "recall": null,
+            "false_active_fraction": 0.0
+          },
+          "29": {
+            "events": 11,
+            "hits": 11,
+            "false_starts": 0,
+            "negative_s": 77.78897849462366,
+            "false_active_s": 0.0,
+            "unknown_starts": 4,
+            "delays": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "recall": 1.0,
+            "false_active_fraction": 0.0
+          }
+        },
+        "all": {
+          "events": 12,
+          "hits": 12,
+          "false_starts": 0,
+          "negative_s": 300.53763440860206,
+          "false_active_s": 0.0,
+          "unknown_starts": 13,
+          "delays": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recall": 1.0,
+          "false_active_fraction": 0.0
+        }
+      },
+      "meets_search_constraints": true,
+      "leave_one_subject_out": [
+        {
+          "held_subject": 5,
+          "config": {
+            "threshold": 0.4,
+            "window_s": 0.8,
+            "fraction": 0.6
+          },
+          "held_metrics": {
+            "events": 1,
+            "hits": 1,
+            "false_starts": 0,
+            "negative_s": 94.18682795698919,
+            "false_active_s": 0.0,
+            "unknown_starts": 7,
+            "delays": [
+              0.0
+            ],
+            "recall": 1.0,
+            "false_active_fraction": 0.0
+          }
+        },
+        {
+          "held_subject": 13,
+          "config": {
+            "threshold": 0.4,
+            "window_s": 0.8,
+            "fraction": 0.6
+          },
+          "held_metrics": {
+            "events": 0,
+            "hits": 0,
+            "false_starts": 0,
+            "negative_s": 128.5618279569892,
+            "false_active_s": 0.0,
+            "unknown_starts": 2,
+            "delays": [],
+            "recall": null,
+            "false_active_fraction": 0.0
+          }
+        },
+        {
+          "held_subject": 29,
+          "config": {
+            "threshold": 0.4,
+            "window_s": 0.8,
+            "fraction": 0.6
+          },
+          "held_metrics": {
+            "events": 11,
+            "hits": 11,
+            "false_starts": 0,
+            "negative_s": 77.78897849462366,
+            "false_active_s": 0.0,
+            "unknown_starts": 4,
+            "delays": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "recall": 1.0,
+            "false_active_fraction": 0.0
+          }
+        }
+      ],
+      "held_pooled": {
+        "events": 12,
+        "hits": 12,
+        "false_starts": 0,
+        "negative_s": 300.53763440860206,
+        "false_active_s": 0.0,
+        "unknown_starts": 13,
+        "delays": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recall": 1.0,
+        "false_active_fraction": 0.0
+      }
+    },
+    "distracted_action": {
+      "baseline": {
+        "events": 83,
+        "hits": 39,
+        "false_starts": 2,
+        "negative_s": 928.4610215053765,
+        "false_active_s": 1.6129032258064475,
+        "unknown_starts": 0,
+        "delays": [
+          0.0,
+          0.0,
+          0.0,
+          3.192204301075268,
+          3.797043010752688,
+          1.9825268817204318,
+          2.2849462365591364,
+          5.6115591397849585,
+          1.915322580645153,
+          3.696236559139777,
+          2.688172043010752,
+          1.713709677419331,
+          0.10080645161292523,
+          0.5040322580645125,
+          2.88978494623656,
+          2.688172043010752,
+          0.0,
+          0.10080645161291102,
+          0.10080645161289681,
+          2.083333333333343,
+          7.392473118279554,
+          3.59543010752688,
+          19.018817204301087,
+          7.795698924731198,
+          3.8978494623656275,
+          0.6048387096774164,
+          0.0,
+          0.0,
+          0.0,
+          2.0833333333333357,
+          9.206989247311824,
+          1.7137096774193594,
+          1.5120967741935658,
+          7.022849462365599,
+          1.3104838709677438,
+          1.3104838709677438,
+          1.3104838709677438,
+          0.10080645161292523,
+          6.3172043010752645
+        ],
+        "recall": 0.46987951807228917,
+        "false_active_fraction": 0.0017371792551843896
+      },
+      "selected": {
+        "config": {
+          "threshold": 0.9,
+          "window_s": 1.2,
+          "fraction": 1.0
+        },
+        "per_subject": {
+          "5": {
+            "events": 28,
+            "hits": 23,
+            "false_starts": 0,
+            "negative_s": 326.1424731182796,
+            "false_active_s": 0.0,
+            "unknown_starts": 0,
+            "delays": [
+              0.5040322580645125,
+              0.5040322580645267,
+              0.6048387096774235,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              2.88978494623656,
+              0.0,
+              1.3104838709677438,
+              0.0,
+              0.0,
+              1.1088709677419217,
+              2.8897849462365457,
+              1.8817204301075208,
+              0.9072580645160997,
+              0.0,
+              0.0,
+              0.0,
+              0.5040322580645196
+            ],
+            "recall": 0.8214285714285714,
+            "false_active_fraction": 0.0
+          },
+          "13": {
+            "events": 25,
+            "hits": 20,
+            "false_starts": 2,
+            "negative_s": 329.53629032258067,
+            "false_active_s": 1.7809139784946684,
+            "unknown_starts": 0,
+            "delays": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.2768817204301115,
+              0.0,
+              4.704301075268816,
+              0.0,
+              1.7137096774193594,
+              0.0,
+              1.2768817204300973,
+              13.877688172043008,
+              2.721774193548356,
+              0.10080645161289681,
+              0.0,
+              2.0833333333333144,
+              0.0,
+              2.284946236559165,
+              0.0
+            ],
+            "recall": 0.8,
+            "false_active_fraction": 0.005404303048842799
+          },
+          "29": {
+            "events": 30,
+            "hits": 24,
+            "false_starts": 0,
+            "negative_s": 272.7822580645161,
+            "false_active_s": 0.30241935483869753,
+            "unknown_starts": 0,
+            "delays": [
+              0.0,
+              0.0,
+              0.10080645161289681,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.5040322580645409,
+              0.0,
+              4.401881720430108,
+              0.0,
+              1.4112903225806406,
+              0.0,
+              0.5040322580645409,
+              0.0,
+              0.4032258064516441,
+              0.5040322580645125,
+              0.5040322580645125,
+              0.0,
+              0.0,
+              4.2002688172043,
+              0.0
+            ],
+            "recall": 0.8,
+            "false_active_fraction": 0.0011086474501108203
+          }
+        },
+        "all": {
+          "events": 83,
+          "hits": 67,
+          "false_starts": 2,
+          "negative_s": 928.4610215053764,
+          "false_active_s": 2.083333333333366,
+          "unknown_starts": 0,
+          "delays": [
+            0.5040322580645125,
+            0.5040322580645267,
+            0.6048387096774235,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.88978494623656,
+            0.0,
+            1.3104838709677438,
+            0.0,
+            0.0,
+            1.1088709677419217,
+            2.8897849462365457,
+            1.8817204301075208,
+            0.9072580645160997,
+            0.0,
+            0.0,
+            0.0,
+            0.5040322580645196,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.2768817204301115,
+            0.0,
+            4.704301075268816,
+            0.0,
+            1.7137096774193594,
+            0.0,
+            1.2768817204300973,
+            13.877688172043008,
+            2.721774193548356,
+            0.10080645161289681,
+            0.0,
+            2.0833333333333144,
+            0.0,
+            2.284946236559165,
+            0.0,
+            0.0,
+            0.0,
+            0.10080645161289681,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5040322580645409,
+            0.0,
+            4.401881720430108,
+            0.0,
+            1.4112903225806406,
+            0.0,
+            0.5040322580645409,
+            0.0,
+            0.4032258064516441,
+            0.5040322580645125,
+            0.5040322580645125,
+            0.0,
+            0.0,
+            4.2002688172043,
+            0.0
+          ],
+          "recall": 0.8072289156626506,
+          "false_active_fraction": 0.0022438565379465443
+        }
+      },
+      "meets_search_constraints": true,
+      "leave_one_subject_out": [
+        {
+          "held_subject": 5,
+          "config": {
+            "threshold": 0.9,
+            "window_s": 1.5,
+            "fraction": 1.0
+          },
+          "held_metrics": {
+            "events": 28,
+            "hits": 21,
+            "false_starts": 0,
+            "negative_s": 326.1424731182796,
+            "false_active_s": 0.0,
+            "unknown_starts": 0,
+            "delays": [
+              0.8064516129032313,
+              0.0,
+              0.30241935483870463,
+              0.10080645161292523,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              3.1922043010752645,
+              0.0,
+              1.680107526881713,
+              0.0,
+              0.0,
+              1.4112903225806406,
+              3.1922043010752645,
+              2.1841397849462396,
+              1.2096774193548185,
+              0.0,
+              0.0,
+              0.0,
+              0.8064516129032242
+            ],
+            "recall": 0.75,
+            "false_active_fraction": 0.0
+          }
+        },
+        {
+          "held_subject": 13,
+          "config": {
+            "threshold": 0.6,
+            "window_s": 2.0,
+            "fraction": 0.6
+          },
+          "held_metrics": {
+            "events": 25,
+            "hits": 25,
+            "false_starts": 32,
+            "negative_s": 329.53629032258067,
+            "false_active_s": 29.401881720430158,
+            "unknown_starts": 7,
+            "delays": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.40322580645158723,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "recall": 1.0,
+            "false_active_fraction": 0.08922198429693091
+          }
+        },
+        {
+          "held_subject": 29,
+          "config": {
+            "threshold": 0.9,
+            "window_s": 1.5,
+            "fraction": 1.0
+          },
+          "held_metrics": {
+            "events": 30,
+            "hits": 24,
+            "false_starts": 0,
+            "negative_s": 272.7822580645161,
+            "false_active_s": 0.30241935483869753,
+            "unknown_starts": 0,
+            "delays": [
+              0.0,
+              0.0,
+              0.40322580645160144,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.8064516129032313,
+              0.0,
+              4.70430107526882,
+              0.0,
+              1.7137096774193594,
+              0.0,
+              0.8064516129032313,
+              0.0,
+              0.7056451612903629,
+              0.8064516129032313,
+              0.8064516129032313,
+              0.0,
+              0.0,
+              4.502688172043008,
+              0.0
+            ],
+            "recall": 0.8,
+            "false_active_fraction": 0.0011086474501108203
+          }
+        }
+      ],
+      "held_pooled": {
+        "events": 83,
+        "hits": 70,
+        "false_starts": 32,
+        "negative_s": 928.4610215053764,
+        "false_active_s": 29.704301075268855,
+        "unknown_starts": 7,
+        "delays": [
+          0.8064516129032313,
+          0.0,
+          0.30241935483870463,
+          0.10080645161292523,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.1922043010752645,
+          0.0,
+          1.680107526881713,
+          0.0,
+          0.0,
+          1.4112903225806406,
+          3.1922043010752645,
+          2.1841397849462396,
+          1.2096774193548185,
+          0.0,
+          0.0,
+          0.0,
+          0.8064516129032242,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.40322580645158723,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.40322580645160144,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8064516129032313,
+          0.0,
+          4.70430107526882,
+          0.0,
+          1.7137096774193594,
+          0.0,
+          0.8064516129032313,
+          0.0,
+          0.7056451612903629,
+          0.8064516129032313,
+          0.8064516129032313,
+          0.0,
+          0.0,
+          4.502688172043008,
+          0.0
+        ],
+        "recall": 0.8433734939759037,
+        "false_active_fraction": 0.0319930512829793
+      }
+    }
+  }
+}

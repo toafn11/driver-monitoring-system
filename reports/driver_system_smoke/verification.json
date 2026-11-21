@@ -1,0 +1,12 @@
+{
+  "unit_tests_passed": 5,
+  "all_real_checkpoints_forward_pass": "passed",
+  "no_face_unknown": "passed",
+  "video_jsonl_events_summary": "passed",
+  "all_branches_on_repeated_validation_face": "passed",
+  "synthetic_test_only": true,
+  "body_view_not_representative_in_smoke": true,
+  "temporal_policy_validated": false,
+  "real_world_video_evaluated": false,
+  "package_crc": "passed"
+}

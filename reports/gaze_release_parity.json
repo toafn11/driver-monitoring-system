@@ -1,0 +1,10 @@
+{
+  "validation_samples": 449,
+  "max_probability_difference": 2.5033950805664062e-06,
+  "argmax_agreement": 1.0,
+  "cpu_threads": 4,
+  "batch1_median_ms": 52.40559999947436,
+  "batch1_p95_ms": 63.06703001027927,
+  "benchmark_scope": "CPU pair normalization + classifier; excludes raw image face/eye extraction and file IO",
+  "torch_version": "2.14.0+cpu"
+}

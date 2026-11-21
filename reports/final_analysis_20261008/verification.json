@@ -1,0 +1,7 @@
+{
+  "all_events": 130,
+  "detected_events": 122,
+  "review_events": 18,
+  "policy_and_all_checkpoint_hashes_unchanged": true,
+  "metrics_checked_against_locked_report": true
+}

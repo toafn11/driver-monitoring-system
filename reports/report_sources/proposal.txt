@@ -1,0 +1,391 @@
+BỘ GIÁO DỤC VÀ ĐÀO TẠO
+ĐẠI HỌC CẦN THƠ
+
+THUYẾT MINH ĐỀ TÀI
+NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN
+1. TÊN ĐỀ TÀI
+Xây dựng hệ thống AI nhận diện trạng thái buồn ngủ hoặc mất tập trung của tài xế 
+2. MÃ SỐ ĐỀ TÀI
+THS2026-77
+Lĩnh vực ưu tiên (đánh dấu X)
+
+1. Khoa học cơ bản
+
+2. Công nghệ cao trong nông nghiệp, thủy sản và phát triển bền vững
+
+3. Môi trường, tài nguyên thiên nhiên và biến đổi khí hậu
+X
+4. Công nghệ, công nghệ thông tin và chuyển đổi số
+
+5. Khoa học giáo dục, luật và xã hội nhân văn
+
+6. Phát triển kinh tế, thị trường và nông thôn
+
+7. Công nghệ sinh học và thực phẩm
+
+Không thuộc 7 Lĩnh vực ưu tiên
+3. LĨNH VỰC NGHIÊN CỨU (đánh dấu X)
+
+Khoa học Tự nhiên
+X
+Khoa học Kỹ thuật và Công nghệ
+
+Khoa học Y, dược
+
+Khoa học Nông nghiệp
+
+Khoa học Xã hội
+
+Khoa học Nhân văn
+4. LOẠI HÌNH NGHIÊN CỨU (đánh dấu X)
+
+Cơ bản
+X
+Ứng dụng
+
+Triển khai
+5. THỜI GIAN THỰC HIỆN                  06 tháng
+                             Từ tháng 5 năm 2026 đến tháng 10 năm 2026
+6. ĐƠN VỊ CỦA CHỦ NHIỆM ĐỀ TÀI
+Tên đơn vị: Trường Công nghệ thông tin và Truyền thông 
+Điện thoại: 02923831301 
+E-mail: office@cit.ctu.edu.vn
+Địa chỉ:  Đại học Cần Thơ Khu 2, đường 3/2, Phường Ninh Kiều, TP. Cần Thơ, Việt Nam
+Họ và tên thủ trưởng đơn vị: TS. Nguyễn Hữu Hòa
+7. CHỦ NHIỆM ĐỀ TÀI 
+           Họ và tên: Huỳnh Phúc Hà
+           Ngày tháng năm sinh: 18/08/2005
+           Điện thoại di động: 0918460533                                      
+           E-mail: hab2306663@student.ctu.edu.vn               
+
+MSSV: B2306663
+Lớp: DI23V7F1
+Khóa: 49
+8. NHỮNG THÀNH VIÊN THAM GIA NGHIÊN CỨU ĐỀ TÀI 
+TT
+Họ và tên
+MSSV, Lớp, Khóa
+Nội dung nghiên cứu cụ thể được giao
+Chữ ký
+1
+Huỳnh Phúc Hà 
+B2306663, DI23V7F1, Công nghệ thông tin CLC ,K49
+- Nghiên cứu tổng quan và thu thập dữ liệu mô hình AI
+-  Phân tích yêu cầu hệ thống và sử dụng các mô hình để xác định mô hình hệ thống. 
+-   Huấn luyện và tối ưu hóa mô hình AI
+-   Khảo sát thu thập ý kiến sinh viên.
+- Triển khai thử nghiệm và đánh giá hệ thống
+-   Viết tài liệu hướng dẫn, viết báo cáo và tài liệu có liên quan. 
+
+2
+Nguyễn Mai Mỹ An 
+B2306655, DI23V7F1,Công nghệ thông tin CLC, K49
+
+- Nghiên cứu tổng quan và thu thập dữ liệu mô hình AI
+-  Phân tích yêu cầu hệ thống và sử dụng các mô hình để xác định mô hình hệ thống. 
+-   Huấn luyện và tối ưu hóa mô hình AI
+-   Khảo sát thu thập ý kiến sinh viên.
+- Triển khai thử nghiệm và đánh giá hệ thống
+-   Viết tài liệu hướng dẫn, viết báo cáo và tài liệu có liên quan.
+
+3
+Nguyễn Đình Khôi 
+
+B2306672, DI23V7F1,Công nghệ thông tin CLC ,K49
+- Nghiên cứu tổng quan và thu thập dữ liệu mô hình AI
+-  Phân tích yêu cầu hệ thống và sử dụng các mô hình để xác định mô hình hệ thống. 
+-   Huấn luyện và tối ưu hóa mô hình AI
+-   Khảo sát thu thập ý kiến sinh viên.
+- Triển khai thử nghiệm và đánh giá hệ thống
+-   Viết tài liệu hướng dẫn, viết báo cáo và tài liệu có liên quan.
+
+4
+Quang Nhựt Minh 
+
+B2306675, DI23V7F1,Công nghệ thông tin CLC ,K49
+- Nghiên cứu tổng quan và thu thập dữ liệu mô hình AI
+-  Phân tích yêu cầu hệ thống và sử dụng các mô hình để xác định mô hình hệ thống. 
+-   Huấn luyện và tối ưu hóa mô hình AI
+-   Khảo sát thu thập ý kiến sinh viên.
+- Triển khai thử nghiệm và đánh giá hệ thống
+-   Viết tài liệu hướng dẫn, viết báo cáo và tài liệu có liên quan.
+
+
+5
+Dương Trương Minh Toàn 
+
+B2306686, DI23V7F1,Công nghệ thông tin CLC ,K49
+- Nghiên cứu tổng quan và thu thập dữ liệu mô hình AI
+-  Phân tích yêu cầu hệ thống và sử dụng các mô hình để xác định mô hình hệ thống. 
+-   Huấn luyện và tối ưu hóa mô hình AI
+-   Khảo sát thu thập ý kiến sinh viên.
+- Triển khai thử nghiệm và đánh giá hệ thống
+-   Viết tài liệu hướng dẫn, viết báo cáo và tài liệu có liên quan.
+
+Cán bộ hướng dẫn sinh viên thực hiện đề tài
+Họ và tên, MSVC
+Đơn vị công tác và lĩnh vực chuyên môn
+Nhiệm vụ
+Chữ ký
+PGS.TS. Phạm Thế Phi,
+MSCB: 001229
+Đơn vị công tác: Khoa Công Nghệ Thông Tin - Trường Công nghệ thông tin và Truyền thông
+Lĩnh vực chuyên môn: Khoa Công Nghệ Thông Tin
+Hướng dẫn nội dung khoa học và Hướng dẫn lập dự toán kinh phí đề tài
+
+9. ĐƠN VỊ PHỐI HỢP CHÍNH 
+Tên đơn vị
+trong và ngoài nước
+Nội dung phối hợp nghiên cứu
+Họ và tên người đại diện đơn vị
+Không
+
+
+10.  TỔNG QUAN TÌNH HÌNH NGHIÊN CỨU THUỘC LĨNH VỰC CỦA ĐỀ TÀI Ở TRONG VÀ NGOÀI NƯỚC 
+10.1. Trong nước
+        Trong bối cảnh chuyển đổi số quốc gia, các đơn vị công nghệ tại Việt Nam đã bắt đầu làm chủ các công nghệ hỗ trợ lái xe an toàn. Điển hình là VinAI (thuộc tập đoàn Vingroup) đã phát triển thành công hệ thống giám sát người lái (Driver Monitoring System - DMS) sử dụng camera hồng ngoại và AI để nhận diện hành vi tài xế, đáp ứng tiêu chuẩn an toàn 5 sao của Euro NCAP. Hệ thống này có khả năng hoạt động trong điều kiện thiếu sáng và phát hiện các hành vi như buồn ngủ, sử dụng điện thoại.
+        Bên cạnh đó, Zalo AI đã ra mắt trợ lý "Kiki Giao thông" dựa trên mô hình ngôn ngữ lớn (LLM) để hỗ trợ tra cứu luật và mức phạt giao thông qua giọng nói. Mặc dù các sản phẩm thương mại như của VinAI rất tiên tiến, nhưng chúng thường được tích hợp sẵn trên các dòng xe cao cấp hoặc có chi phí triển khai cao, chưa dễ dàng tiếp cận với đại đa số phương tiện vận tải cũ hoặc xe máy tại Việt Nam. Các nghiên cứu của sinh viên tại các trường đại học tuy nhiều nhưng phần lớn dừng lại ở mô hình thử nghiệm nhỏ lẻ, chưa giải quyết triệt để bài toán tối ưu hóa thời gian thực trên thiết bị cấu hình thấp (Edge Devices).
+Bài báo khoa học, tạp chí trong nước (Việt Nam)
+[1] Hà, Đ. T. H. (2024). Nghiên cứu xây dựng hệ thống theo dõi, giám sát trạng thái buồn ngủ dựa trên thị giác máy tính. Vinh University Journal of Science, 53(3A), 80–90.
+[2] Định, T. Q., & cộng sự. (2015). Hệ thống phát hiện tình trạng ngủ gật của lái xe. Tạp chí Khoa học Trường Đại học Cần Thơ.
+[3] Toàn, Đ. T., & Linh, V. T. (2019). A driver drowsiness and distraction warning system based on Raspberry Pi 3 Kit. Transport and Communications Science Journal, 70(3), 184–192.
+[4] Sơn, N. M., Bình, N. V., & Lâm, N. N. (2018). Nghiên cứu thiết kế hệ thống giám sát trạng thái buồn ngủ của lái xe. Science and Technology Development Journal: Natural Sciences, 2(6).
+[5] Sơn, N. T., Duy, N. K., & Khải, V. Q. (2020). Nghiên cứu phát triển trợ lý ảo tiếng Việt Kiki và ứng dụng xử lý ngôn ngữ tự nhiên đa nền tảng. Tạp chí Khoa học và Công nghệ Việt Nam, (12).
+[6] Nguyen, D. Q., & Nguyen, A. T. (2020). PhoBERT: Pre-trained language models for Vietnamese. In Findings of the Association for Computational Linguistics: EMNLP 2020 (pp. 1037–1042). 
+10.2. Ngoài nước
+      Các nghiên cứu về phát hiện tình trạng bất thường của tài xế đã chứng kiến sự tiến bộ đáng kể trong những năm gần đây, tập trung vào việc nâng cao an toàn giao thông thông qua các phương pháp dựa trên thị giác máy tính và học sâu. Safarov và cộng sự (2023) tận dụng thị giác máy tính cùng phân tích nháy mắt để phát hiện buồn ngủ thời gian thực, đạt độ chính xác cao trong việc theo dõi trạng thái mắt và ngáp. Hassan và cộng sự (2025) giới thiệu một cách tiếp cận học sâu mới dựa trên kiến trúc transformer, mang lại hiệu suất vượt trội trong phân loại trạng thái mắt dưới các điều kiện thực tế đa dạng. Arakawa (2021) cung cấp cái nhìn tổng quan về xu hướng và triển vọng tương lai của công nghệ phát hiện buồn ngủ, nhấn mạnh sự chuyển dịch từ phương pháp truyền thống sang học sâu và ứng dụng trong xe tự hành. Albadawi và cộng sự (2022) tổng quan các phát triển gần đây trong hệ thống phát hiện buồn ngủ, đánh giá ưu nhược điểm của các cách tiếp cận dựa trên hình ảnh, sinh học và kết hợp. Cuối cùng, Bakheet và Al-Hamadi (2021) đề xuất khung phát hiện tức thì sử dụng đặc trưng HOG cải tiến kết hợp phân loại Naïve Bayes, đảm bảo hiệu quả thời gian thực với độ chính xác ổn định. Tổng thể, các công trình này nhấn mạnh vai trò ngày càng quan trọng của công nghệ không xâm lấn và học máy trong việc giảm thiểu tai nạn do buồn ngủ gây ra.
+Bài báo khoa học, tạp chí ngoài nước
+[7] Albadawi, Y., Takruri, M., & Awad, M. (2022). A review of recent developments in driver drowsiness detection systems. Sensors, 22(5), 2069.
+[8] Arakawa, T. (2021). Trends and future prospects of the drowsiness detection and estimation technology. Sensors, 21(23), 7921.
+[9] Bakheet, S., & Al-Hamadi, A. (2021). A framework for instantaneous driver drowsiness detection based on improved HOG features and Naïve Bayesian classification. Brain Sciences, 11(2), 240.
+[10] Hassan, O. F., Ibrahim, A. F., Gomaa, A., Makhlouf, M. A., & Hafiz, B. (2025). Real-time driver drowsiness detection using transformer architectures: A novel deep learning approach. Scientific Reports, 15, 17493.
+[11] Safarov, F., Akhmedov, F., Abdusalomov, A. B., Nasimov, R., & Cho, Y. I. (2023). Real-time deep learning-based drowsiness detection: Leveraging computer-vision and eye-blink analyses for enhanced road safety. Sensors, 23(14), 6459.
+10.3. Danh mục các công trình đã công bố thuộc lĩnh vực của đề tài của chủ nhiệm và những thành viên tham gia nghiên cứu (họ và tên tác giả; bài báo; ấn phẩm; các yếu tố về xuất bản)
+a) Của chủ nhiệm đề tài: Không
+b) Của các thành viên tham gia nghiên cứu: Không
+11. TÍNH CẤP THIẾT CỦA ĐỀ TÀI 
+       Tai nạn giao thông đang là vấn đề nhức nhối tại Việt Nam. Theo thống kê sơ bộ, trong năm 2024, cả nước đã có gần 10.000 người tử vong vì tai nạn giao thông. Một phần lớn nguyên nhân đến từ ý thức chủ quan của người lái, đặc biệt là tình trạng mệt mỏi, ngủ gật trên các hành trình dài hoặc mất tập trung do sử dụng thiết bị di động.
+       Mặc dù thị trường đã có các giải pháp giám sát như của VinAI, nhưng việc phổ cập công nghệ này xuống các phương tiện phổ thông, xe tải đường dài đời cũ vẫn còn hạn chế do rào cản chi phí. Do đó, việc nghiên cứu một hệ thống cảnh báo ngủ gật giá rẻ, sử dụng camera thông thường nhưng được tối ưu hóa bằng thuật toán AI tiên tiến (như MobileNet) để hoạt động mượt mà trên các thiết bị nhúng là hết sức cấp thiết. Đề tài không chỉ mang ý nghĩa khoa học trong việc làm chủ công nghệ Computer Vision mà còn có ý nghĩa nhân văn sâu sắc, góp phần giảm thiểu con số thương vong nói trên.
+12. MỤC TIÊU ĐỀ TÀI 
+Mục tiêu tổng quát:
+Nghiên cứu, ứng dụng và tối ưu hóa các kiến trúc mạng nơ-ron (Deep Learning) nhằm nhận diện chính xác và nhanh chóng trạng thái buồn ngủ/mất tập trung của tài xế, hướng tới bài toán xử lý thời gian thực.
+Mục tiêu cụ thể:
+1. Xây dựng bộ dữ liệu: Thu thập và chuẩn hóa bộ dữ liệu hình ảnh/video về các trạng thái của tài xế (tỉnh táo, buồn ngủ, mất tập trung) phù hợp với đặc điểm người Việt Nam.
+2. Phát triển thuật toán: Ứng dụng và tinh chỉnh các mô hình mạng nơ-ron (CNN/LSTM) để nhận diện chính xác khuôn mặt, mắt (mở/nhắm), miệng (ngáp/không ngáp) và hướng nhìn.
+3. Đánh giá và so sánh hiệu năng: Thực nghiệm so sánh độ chính xác (Accuracy), độ trễ (Latency) và tốc độ khung hình (FPS) giữa các mô hình (ví dụ: MobileNetV2, YOLOv8, ResNet) để tìm ra kiến trúc tối ưu nhất.
+4. Tối ưu hóa mô hình: Áp dụng kỹ thuật nén mô hình (Quantization, Pruning) để giảm kích thước và chi phí tính toán mà vẫn đảm bảo độ chính xác chấp nhận được.
+13. ĐỐI TƯỢNG, PHẠM VI NGHIÊN CỨU
+13.1. Đối tượng nghiên cứu 
+Đối tượng công nghệ: Các kỹ thuật xử lý ảnh (Image Processing) để tiền xử lý dữ liệu đầu vào; các kiến trúc mạng nơ-ron nhân tạo (Deep Neural Networks) phục vụ bài toán phân loại hành vi; kỹ thuật xác định điểm đặc trưng khuôn mặt (Facial Landmarks).
+Đối tượng hành vi: Các biểu hiện vật lý của tài xế bao gồm: tần suất chớp mắt, thời gian nhắm mắt, độ mở của miệng (ngáp), góc nghiêng của đầu và hành vi sử dụng điện thoại.
+13.2. Phạm vi nghiên cứu (Nêu rõ giới hạn nội dung, thời gian, không gian, lý giải sự chọn mẫu)
+a) Phạm vi nội dung:
+Đề tài tập trung nghiên cứu và phát triển các thuật toán Thị giác máy tính (Computer Vision) và Học sâu (Deep Learning) để giải quyết bài toán nhận diện hành vi tài xế.
+Hệ thống tập trung nhận diện 02 nhóm trạng thái nguy hiểm chính:
+Buồn ngủ: Thông qua các chỉ số sinh trắc học khuôn mặt như tần suất chớp mắt, thời gian nhắm mắt (Eye Aspect Ratio - EAR), và độ mở miệng khi ngáp (Mouth Aspect Ratio - MAR).
+Mất tập trung: Thông qua hướng nhìn của đầu (Head Pose Estimation) và hành vi sử dụng điện thoại khi lái xe.
+Giới hạn kỹ thuật: Tập trung sâu vào việc cải tiến thuật toán xử lý ảnh và huấn luyện mô hình. Không nghiên cứu về thiết kế mạch điện tử hay tích hợp hệ thống nhúng phần cứng (Hardware integration)
+b) Phạm vi thời gian:
+Dữ liệu huấn luyện mô hình được thu thập từ các bộ dữ liệu mở (Open Datasets) được công bố trong khoảng 5 năm trở lại đây để đảm bảo tính cập nhật của công nghệ.
+Dữ liệu thực nghiệm tự thu thập được thực hiện trong khoảng thời gian triển khai đề tài (Tháng 5/2026 – Tháng 8/2026) để phản ánh đúng điều kiện thực tế hiện tại.
+c) Phạm vi không gian:
+Nghiên cứu được thực hiện trong môi trường mô phỏng (phòng Lab) và không gian cabin xe giả lập.
+Hệ thống được thử nghiệm với điều kiện ánh sáng môi trường thay đổi (ánh sáng ban ngày, ánh sáng đèn điện) nhưng hạn chế thử nghiệm trong điều kiện đêm tối hoàn toàn do giới hạn của thiết bị camera thường.
+d) Lý giải sự chọn mẫu:
+Về dữ liệu: Nhóm nghiên cứu chọn kết hợp giữa bộ dữ liệu chuẩn quốc tế (như NTHU-DDD) và dữ liệu tự thu thập từ sinh viên/người lái xe Việt Nam. Lý do là các bộ dữ liệu nước ngoài chưa phản ánh đầy đủ đặc điểm nhân trắc học khuôn mặt người Việt. Việc tự thu thập mẫu giúp tăng độ chính xác của mô hình khi ứng dụng thực tế tại Việt Nam.
+Về thiết bị (Phần cứng): Thử nghiệm mô hình trên môi trường máy tính để đánh giá độ chính xác, và mô phỏng môi trường tài nguyên thấp (giới hạn CPU/RAM) để đánh giá khả năng tối ưu của thuật toán.
+14. CÁCH TIẾP CẬN, PHƯƠNG PHÁP NGHIÊN CỨU
+14.1. Cách tiếp cận
+Đề tài sử dụng cách tiếp cận "Thực nghiệm - Tối ưu hóa - Ứng dụng":
+Bắt đầu từ việc quan sát và phân tích các dấu hiệu sinh học của sự buồn ngủ và mất tập trung để xác định các đặc trưng cần nhận diện.
+Tiếp cận bài toán theo hướng đa phương thức (Multi-modal approach - dự kiến): Không chỉ dựa vào một dấu hiệu duy nhất mà kết hợp nhiều yếu tố (mắt, miệng, đầu) để tăng độ tin cậy và giảm báo động giả (False Alarm).
+Tiếp cận tối ưu hóa phần cứng (Hardware-aware optimization): Xây dựng mô hình với tư duy "Mobile-first" hoặc "Edge-first" để đảm bảo khả năng triển khai thực tế.
+14.2. Phương pháp nghiên cứu 
+Phương pháp thu thập và xử lý dữ liệu: Sử dụng kỹ thuật Data Augmentation (tăng cường dữ liệu) để làm phong phú bộ dữ liệu huấn luyện, giúp mô hình bền vững hơn với các thay đổi về ánh sáng và góc quay.
+Phương pháp phân tích hình ảnh: Sử dụng thuật toán xác định 68 điểm đặc trưng khuôn mặt (68 facial landmarks) để tính toán tỷ lệ khung hình mắt (EAR) và miệng (MAR) nhằm xác định trạng thái đóng/mở.
+Phương pháp đánh giá: Sử dụng các chỉ số Precision, Recall, F1-Score để đánh giá độ chính xác của mô hình trên tập kiểm thử (Test set) từ bộ dữ liệu NTHU-DDD.
+15. NỘI DUNG NGHIÊN CỨU VÀ TIẾN ĐỘ THỰC HIỆN
+15.1.  Nội dung nghiên cứu (Mô tả chi tiết những nội dung nghiên cứu của đề tài) Xác định những nội dung nghiên cứu rõ ràng, có tính hệ thống, logíc, phù hợp cần thực hiện để đạt được mục tiêu đề ra
+
+1. Nghiên cứu tổng quan: Tìm hiểu lý thuyết về xử lý ảnh, các thuật toán phát hiện khuôn mặt (Haar Cascade, HOG, CNN) và các nghiên cứu liên quan đến DMS.
+2. Phân tích thiết kế hệ thống: Xác định yêu cầu phần cứng (Camera, Processor), thiết kế luồng dữ liệu (Data pipeline) và giao diện cảnh báo.
+3. Xây dựng Module Nhận diện khuôn mặt: Lập trình chức năng định vị khuôn mặt và xác định các vùng quan trọng (ROI - Region of Interest) như mắt, miệng.
+4. Huấn luyện Module Phân loại trạng thái: Xây dựng dataset, huấn luyện mô hình AI để phân loại: Mở mắt/Nhắm mắt, Ngáp/Không ngáp, Dùng điện thoại/Không dùng.
+5. Thực nghiệm tinh chỉnh (Fine-tuning): Tinh chỉnh các tham số (Hyperparameters) của mô hình trên bộ dữ liệu người Việt tự thu thập.
+6. Kịch bản kiểm thử (Testing Scenarios): Xây dựng các kịch bản kiểm thử (ánh sáng yếu, đeo kính, nghiêng đầu) để đánh giá độ bền vững (Robustness) của mô hình AI.
+7. Viết báo cáo: Chạy thử nghiệm trong nhiều điều kiện, đo đạc thông số, tinh chỉnh tham số và viết báo cáo khoa học.
+Chức danh, người thực hiện và số tháng thực hiện
+15.2. Tiến độ thực hiện
+
+STT
+
+Các nội dung, công việc
+thực hiện
+Sản phẩm
+
+Thời gian
+(bắt đầu-kết thúc)
+Chức danh, người thực hiện
+1.
+
+Nghiên cứu tổng quan và thu thập dữ liệu
+- Nghiên cứu các kiến trúc CNN (MobileNet, YOLO).
+- Tải và xử lý bộ dữ liệu NTHU-DDD.
+- Báo cáo tổng quan công nghệ.
+- Bộ dữ liệu đã gán nhãn chuẩn hóa.
+
+Tháng 5/2026
+
+
+Thành viên chínhNguyễn Đình Khôi
+Thành viênQuang Nhựt Minh
+Thành viên Dương Trương Minh Toàn
+Thành viênHuỳnh Phúc Hà
+Thành viên Nguyễn Mai Mỹ An 
+2.
+Huấn luyện và tối ưu hóa mô hình AI
+- Huấn luyện mô hình nhận diện điểm đặc trưng.
+- Tinh chỉnh tham số để tăng độ chính xác trên tập dữ liệu người Việt.
+
+- Source code mô hình AI.
+- Báo cáo kết quả huấn luyện (Accuracy, Loss).
+Tháng 6/2026 -Tháng 7/2026
+Thành viên chínhDương Trương Minh Toàn
+Thành viên Quang Nhựt Minh
+Thành viênHuỳnh Phúc Hà
+Thành viên Nguyễn Đình Khôi
+Thành viên Nguyễn Mai Mỹ An
+3.
+Xây dựng ứng dụng phần mềm
+- Lập trình giao diện hiển thị video thời gian thực.
+- Tích hợp logic cảnh báo (dựa trên ngưỡng EAR/MAR).
+
+- Phần mềm Demo hoàn chỉnh.
+
+
+- Module cảnh báo âm thanh.
+
+Tháng 8/2026
+Thành viên chínhDương Trương Minh Toàn
+Thành viên Quang Nhựt Minh
+Thành viênHuỳnh Phúc Hà
+Thành viên Nguyễn Đình Khôi
+Thành viên Nguyễn Mai Mỹ An
+4
+Thử nghiệm và đánh giá hệ thống
+- Thử nghiệm với người dùng thật trong các kịch bản mô phỏng.
+- Đo đạc độ trễ và độ chính xác thực tế.
+- Bảng số liệu kết quả thử nghiệm.
+- Video demo hoạt động của hệ thống.
+Tháng 9/2026
+Thành viên chínhQuang Nhựt Minh
+Thành viênDương Trương Minh Toàn
+Thành viênHuỳnh Phúc Hà
+Thành viên Nguyễn Đình Khôi
+Thành viên Nguyễn Mai Mỹ An
+16. SẢN PHẨM  
+Stt
+Tên sản phẩm
+Số lượng
+Yêu cầu chất lượng sản phẩm
+(mô tả chi tiết chất lượng sản phẩm 
+đạt được như nội dung, hình thức, các chỉ tiêu, thông số kỹ thuật,...)
+I
+Xuất bản phẩm (Các công trình khoa học sẽ được công bố: sách, bài báo khoa học...): Không
+II
+Sản phẩm đào tạo (Luận văn tốt nghiệp đại học): Không
+III
+Sản phẩm khoa học và công nghệ:
+3.1
+    - Bộ mô hình huấn luyện (Pre-trained Models): Các file trọng số (weights) của mô hình đã được huấn luyện tối ưu (.pt, .h5, .tflite).
+    - Source code: Mã nguồn quy trình huấn luyện và mã nguồn demo nhận diện thời gian thực.
+    - Báo cáo phân tích: Bảng số liệu so sánh hiệu năng giữa các mô hình.
+01
+
+IV.
+Sản phẩm theo quy định của Đại học Cần Thơ
+
+
+4.1
+Bản tin
+01
+Theo đúng quy định của Đại học Cần Thơ
+4.2
+Báo cáo tóm tắt
+01
+Theo đúng quy định của Đại học Cần Thơ
+4.3
+Video clips
+01
+Tối đa 02 phút. Đầy đủ thông tin trọng tâm của đề tài.
+17. PHƯƠNG THỨC CHUYỂN GIAO KẾT QUẢ NGHIÊN CỨU VÀ ĐỊA CHỈ ỨNG DỤNG
+17.1. Phương thức chuyển giao: Không
+17.2. Địa chỉ ứng dụng: Không
+18. TÁC ĐỘNG VÀ LỢI ÍCH MANG LẠI CỦA KẾT QUẢ NGHIÊN CỨU
+18.1. Đối với lĩnh vực giáo dục và đào tạo
+Giúp sinh viên tiếp cận quy trình nghiên cứu khoa học bài bản, từ việc xử lý dữ liệu chuẩn quốc tế (như NTHU-DDD) đến việc triển khai mô hình AI ra sản phẩm thực tế.
+18.2. Đối với lĩnh vực khoa học và công nghệ có liên quan
+Không
+18.3. Đối với phát triển kinh tế-xã hội
+Kết quả nghiên cứu cung cấp cơ sở khoa học và các mô hình thuật toán tối ưu, làm nền tảng cốt lõi để các đơn vị sản xuất có thể tích hợp vào các hệ thống phần cứng giám sát an toàn giao thông.
+18.4. Đối với tổ chức chủ trì và các cơ sở ứng dụng kết quả nghiên cứu
+Không
+
+19. KINH PHÍ THỰC HIỆN ĐỀ TÀI VÀ NGUỒN KINH PHÍ 
+Kinh phí thực hiện đề tài: 15.000.000 đồng.
+Trong đó:
+    Kinh phí ĐHCT cấp: 15.000.000 đồng.                              
+    Các nguồn khác: 0 đồng. 
+Đơn vị tính: đồng
+Stt
+Khoản chi, nội dung chi
+Tổng kinh phí
+Nguồn kinh phí
+
+
+
+Kinh phí
+ĐHCT cấp
+Các nguồn khác
+1
+Chi tiền thù lao tham gia thực hiện đề tài 
+9.780.000
+9.780.000
+0
+2
+Chi mua vật tư, nguyên, nhiên vật liệu
+2.390.000
+2.390.000
+0
+3
+Chi văn phòng phẩm, in ấn
+105.000
+105.000
+0
+4
+Chi họp hội đồng đánh giá, nghiệm thu
+2.725.000
+2.725.000
+0
+
+Tổng cộng 
+15.000.000
+15.000.000
+0
+Ngày   04 tháng   5  năm 2026
+        TRƯỜNG CNTT-TT         CÁN BỘ HƯỚNG DẪN CHỦ NHIỆM ĐỀ TÀI
+
+
+
+
+
+
+
+
+
+
+
+TUQ. HIỆU TRƯỞNG
+TRƯỞNG PHÒNG KHOA HỌC, CÔNG NGHỆ
+VÀ ĐỔI MỚI SÁNG TẠO
+

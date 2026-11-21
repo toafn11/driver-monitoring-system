@@ -1,0 +1,30 @@
+{
+  "version": "gaze-v3-lock-1",
+  "locked_at_utc": "2026-10-06T01:51:40.040026+00:00",
+  "checkpoint_sha256": "9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717",
+  "data_metadata_sha256": "250ff96c6af6e446fc42fc6ee59790f94eac4afd6ae022461862d0135a99a8b3",
+  "samples_sha256": "33716f5949dd008f773cefa4f02249379ff9d178e028161c4ff0aedd50a97093",
+  "architecture": "resnet18_face_eyes_multihead",
+  "classes": {
+    "gaze": [
+      "center_mirror",
+      "front",
+      "front_right",
+      "infotainment",
+      "left",
+      "left_mirror",
+      "right",
+      "right_mirror",
+      "steering_wheel"
+    ]
+  },
+  "seed": 43,
+  "epoch": 7,
+  "input_view": "face_eye",
+  "selection": "Highest validation macro-F1 among completed v3 runs",
+  "validation_macro_f1": 0.795593989035187,
+  "decision_rule": "argmax over nine classes",
+  "alert_threshold": null,
+  "alert_policy_locked": false,
+  "test_evaluated_at_lock": false
+}

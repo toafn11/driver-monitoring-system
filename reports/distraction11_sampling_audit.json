@@ -1,0 +1,52 @@
+{
+  "sampled_counts": {
+    "train": {
+      "safe_drive": 5067,
+      "radio": 447,
+      "reach_side": 1465,
+      "drinking": 437,
+      "talking_to_passenger": 369,
+      "hair_and_makeup": 514,
+      "phonecall_right": 1552,
+      "texting_right": 604,
+      "phonecall_left": 1752,
+      "texting_left": 588,
+      "reach_backseat": 205,
+      "standstill_or_waiting": 6,
+      "change_gear": 9
+    },
+    "val": {
+      "safe_drive": 1889,
+      "radio": 136,
+      "reach_side": 458,
+      "drinking": 111,
+      "talking_to_passenger": 95,
+      "hair_and_makeup": 151,
+      "texting_right": 219,
+      "phonecall_right": 407,
+      "texting_left": 234,
+      "phonecall_left": 482,
+      "reach_backseat": 55,
+      "standstill_or_waiting": 18
+    },
+    "test": {
+      "safe_drive": 2747,
+      "change_gear": 14,
+      "radio": 232,
+      "reach_side": 631,
+      "drinking": 247,
+      "talking_to_passenger": 150,
+      "hair_and_makeup": 245,
+      "phonecall_right": 667,
+      "texting_right": 258,
+      "texting_left": 233,
+      "phonecall_left": 831,
+      "reach_backseat": 80
+    }
+  },
+  "errors": [],
+  "excluded_actions": [
+    "change_gear",
+    "standstill_or_waiting"
+  ]
+}

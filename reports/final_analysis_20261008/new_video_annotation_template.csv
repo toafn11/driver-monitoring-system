@@ -1,0 +1,2 @@
+video_id,subject_id,camera_view,start_s,end_s,branch,behavior_label,danger_label,annotation_quality,notes
+EXAMPLE_NOT_REAL.mp4,new_person_01,face_and_body,0,10,gaze,front,unknown,example_only,Replace this example before evaluation

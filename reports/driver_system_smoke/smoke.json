@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "real_checkpoints_loaded": true,
+  "synthetic_inputs_only": true,
+  "no_face_handling": {
+    "timestamp_s": 0,
+    "quality": {
+      "face_available": false,
+      "eye_available": false,
+      "body_view_declared": true
+    },
+    "predictions": {
+      "action": {
+        "label": "safe_drive",
+        "score": 0.11069661378860474,
+        "probabilities": {
+          "drinking": 0.08367260545492172,
+          "hair_and_makeup": 0.08544620871543884,
+          "phonecall_left": 0.0939440056681633,
+          "phonecall_right": 0.07831145077943802,
+          "radio": 0.07925298810005188,
+          "reach_backseat": 0.0899435356259346,
+          "reach_side": 0.101871557533741,
+          "safe_drive": 0.11069661378860474,
+          "talking_to_passenger": 0.09303844720125198,
+          "texting_left": 0.09087317436933517,
+          "texting_right": 0.09294933825731277
+        }
+      }
+    },
+    "signals": {
+      "eyes_closed": null,
+      "gaze_away": null,
+      "distracted_action": null
+    },
+    "alerts": {
+      "active": [],
+      "started": [],
+      "ended": [],
+      "unknown": [
+        "eyes_closed",
+        "gaze_away",
+        "distracted_action"
+      ],
+      "status": "unknown",
+      "experimental": true
+    }
+  },
+  "head_classes": {
+    "eyes": [
+      "close",
+      "open"
+    ],
+    "yawn": [
+      "no_yawn",
+      "yawning_with_hand",
+      "yawning_without_hand"
+    ],
+    "action": [
+      "drinking",
+      "hair_and_makeup",
+      "phonecall_left",
+      "phonecall_right",
+      "radio",
+      "reach_backseat",
+      "reach_side",
+      "safe_drive",
+      "talking_to_passenger",
+      "texting_left",
+      "texting_right"
+    ],
+    "gaze": [
+      "center_mirror",
+      "front",
+      "front_right",
+      "infotainment",
+      "left",
+      "left_mirror",
+      "right",
+      "right_mirror",
+      "steering_wheel"
+    ]
+  }
+}

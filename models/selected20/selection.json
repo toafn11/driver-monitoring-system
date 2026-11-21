@@ -1,0 +1,8 @@
+{
+  "checkpoint_sha256": "5ea76ae9fa2a6e6708db524cfba687719e028911257acfdd1ba6380031221b7f",
+  "selected_by": "validation macro-F1",
+  "source_run": "regularized_gru12_seed43",
+  "test_evaluated": true,
+  "decision": "P(DROWSY) >= 0.45",
+  "next_step": "Research preview only; no retuning on this held-out test"
+}

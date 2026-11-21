@@ -1,0 +1,26 @@
+{
+  "version": "drowsiness-v3-lock-1",
+  "locked_at_utc": "2026-10-07T03:26:46.049682+00:00",
+  "checkpoint_sha256": "01eb9e1288444b74bc9957fa9d4a40d13402ffddd4e0bf11fd0887471ca0b83f",
+  "data_metadata_sha256": "a66595b847473dc50d854959ab49e7709f09a17c4e72af7cfab8e12739319186",
+  "samples_sha256": "fdf9d2198fe7001e7b3125ad4c57010ef3d48bf71142dfec4c052113b7c62230",
+  "seed": 43,
+  "epoch": 6,
+  "classes": {
+    "eyes": [
+      "close",
+      "open"
+    ],
+    "yawn": [
+      "no_yawn",
+      "yawning_with_hand",
+      "yawning_without_hand"
+    ]
+  },
+  "eye_policy": "stable_binary_v1",
+  "selection": "Highest mean validation macro-F1 across both heads among three v3 seeds",
+  "validation_mean_macro_f1": 0.944753843684944,
+  "decision_rule": "argmax per head; transition eye labels masked",
+  "alert_policy_locked": false,
+  "test_evaluated_at_lock": false
+}

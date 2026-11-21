@@ -1,0 +1,41 @@
+{
+  "train": {
+    "eyes": {
+      "open": 10966,
+      "closing": 1728,
+      "opening": 2116,
+      "close": 1760
+    },
+    "yawn": {
+      "no_yawn": 14511,
+      "yawning_without_hand": 1092,
+      "yawning_with_hand": 967
+    }
+  },
+  "val": {
+    "eyes": {
+      "open": 3324,
+      "closing": 645,
+      "opening": 853,
+      "close": 562
+    },
+    "yawn": {
+      "no_yawn": 4718,
+      "yawning_without_hand": 311,
+      "yawning_with_hand": 355
+    }
+  },
+  "test": {
+    "eyes": {
+      "open": 4703,
+      "closing": 989,
+      "close": 652,
+      "opening": 1284
+    },
+    "yawn": {
+      "no_yawn": 6179,
+      "yawning_without_hand": 675,
+      "yawning_with_hand": 775
+    }
+  }
+}

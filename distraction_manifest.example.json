@@ -1,0 +1,22 @@
+{
+  "sessions": [
+    {
+      "subject_id": "s01",
+      "session_id": "s01_a",
+      "split": "train",
+      "directory": "data/distraction/s01_a"
+    },
+    {
+      "subject_id": "s02",
+      "session_id": "s02_a",
+      "split": "val",
+      "directory": "data/distraction/s02_a"
+    },
+    {
+      "subject_id": "s03",
+      "session_id": "s03_a",
+      "split": "test",
+      "directory": "data/distraction/s03_a"
+    }
+  ]
+}

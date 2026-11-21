@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "system_evaluated": false,
+  "alert_policy_locked": false,
+  "integration": "planned orchestration of separate models; not a trained joint network",
+  "branches": {
+    "gaze": {
+      "status": "test_verified_release",
+      "artifact": "exports/gaze_v3_release_1.zip",
+      "macro_f1_test": 0.8421866797704548,
+      "task": "9 gaze zones"
+    },
+    "distraction": {
+      "status": "locked_pending_test",
+      "artifact": "exports/distraction11_locked_seed43.zip",
+      "macro_f1_validation": 0.823718178226933,
+      "task": "11 body-camera actions",
+      "excluded": [
+        "change_gear",
+        "standstill_or_waiting"
+      ]
+    },
+    "eye_yawn": {
+      "status": "prepared_training_pipeline_pending_results",
+      "notebook": "kaggle_dmd_2_drowsiness_v2.ipynb",
+      "task": "4 eye states and 3 yawn states"
+    },
+    "rldd_gru": {
+      "status": "research_baseline_tested",
+      "artifact": "models/selected20/best.pt",
+      "task": "temporal drowsiness",
+      "threshold": 0.45,
+      "macro_f1_test": 0.6196
+    }
+  }
+}
