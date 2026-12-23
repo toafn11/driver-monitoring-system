@@ -1,0 +1,6 @@
+{
+  "note": "gaze_away signal (1 - P(front) >= 0.9, frozen policy threshold) on the 449 validation images; 383 off-front, 66 front",
+  "original": {"accuracy": 0.806, "off_front_recall": 0.687, "false_on_front": 0.030},
+  "int8": {"accuracy": 0.808, "same_label_as_original": 0.980, "same_signal_as_original": 0.998, "off_front_recall": 0.684, "false_on_front": 0.030},
+  "prune30_int8": {"accuracy": 0.826, "same_label_as_original": 0.802, "same_signal_as_original": 0.869, "off_front_recall": 0.804, "false_on_front": 0.030}
+}

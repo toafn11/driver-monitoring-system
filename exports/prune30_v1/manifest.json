@@ -1,0 +1,56 @@
+{
+  "format": "TorchScript, CPU onednn INT8 encoder, float32 heads",
+  "torch": "2.14.0+cpu",
+  "models": {
+    "gaze": {
+      "file": "gaze_prune30_int8.ts",
+      "sha256": "6de883d59a3031c10decb3b8c9bfcaf17c7da58bb7dbde2eb2372af3f5fa0899",
+      "size_mb": 8.114232,
+      "source_checkpoint_sha256": "c15a381581c72427e1febffdd58ed40db0dd77e405f47694b0e274ccaea32149",
+      "classes": {
+        "gaze": [
+          "center_mirror",
+          "front",
+          "front_right",
+          "infotainment",
+          "left",
+          "left_mirror",
+          "right",
+          "right_mirror",
+          "steering_wheel"
+        ]
+      },
+      "input_shape": [
+        1,
+        3,
+        224,
+        448
+      ],
+      "calibration_images": 256
+    },
+    "drowsiness": {
+      "file": "drowsiness_prune30_int8.ts",
+      "sha256": "f6f4e25c67c1e7779daf7acd7db2821ab8c057ee54f39dcbe4f0d1c1635278a5",
+      "size_mb": 8.095407,
+      "source_checkpoint_sha256": "4e40686978cab84235cb98e514abbd3ede002cdc8b2693af68423315a5ac8a41",
+      "classes": {
+        "eyes": [
+          "close",
+          "open"
+        ],
+        "yawn": [
+          "no_yawn",
+          "yawning_with_hand",
+          "yawning_without_hand"
+        ]
+      },
+      "input_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "calibration_images": 256
+    }
+  }
+}

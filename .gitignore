@@ -69,3 +69,5 @@ reports/*.jpg
 *.key
 .test_tmp/
 links.private.json
+exports/int8_v1/*.ts
+exports/prune30_v1/*.ts

@@ -1,6 +1,8 @@
 # Driver Monitoring System — THS2026-77
 
-> Cập nhật lưu trữ 21/11/2026: repo private này giữ toàn bộ mã nghiên cứu, notebook và báo cáo lịch sử đã có trên máy. Bản demo hiện hành nằm ở [driver-monitoring-results](https://github.com/toafn11/driver-monitoring-results), commit `68b2b40`. Xem [bản đồ quá trình và cách khôi phục](PROJECT_PROGRESS_ARCHIVE_20261121.md). Nội dung pipeline ngày 03/10 phía dưới là mốc lịch sử, không phải mô tả phiên bản cuối.
+> Cập nhật lưu trữ 21/11/2026: repo này giữ toàn bộ mã nghiên cứu, notebook và báo cáo lịch sử đã có trên máy. Bản demo hiện hành nằm ở [driver-monitoring-results](https://github.com/toafn11/driver-monitoring-results). Xem [bản đồ quá trình và cách khôi phục](PROJECT_PROGRESS_ARCHIVE_20261121.md). Nội dung pipeline ngày 03/10 phía dưới là mốc lịch sử, không phải mô tả phiên bản cuối.
+>
+> Bổ sung 19/12/2026: [so sánh ResNet18, MobileNetV2, YOLOv8n-cls](NHAT_KY_SO_SANH_KIEN_TRUC_20261219.md) và [nén mô hình INT8, cắt tỉa](NHAT_KY_NEN_MO_HINH_20261219.md).
 
 Hệ thống nghiên cứu nhận diện dấu hiệu buồn ngủ và nhìn lệch kéo dài trong môi trường mô phỏng. Chưa được xác nhận phù hợp cho cảnh báo an toàn khi lái xe thật. Cập nhật 03/10/2026.
 

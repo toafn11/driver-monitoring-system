@@ -64,4 +64,5 @@ source=(ROOT/'training/dmd_train.py').read_text(encoding='utf-8').split("\nif __
 nb=dict(nbformat=4,nbformat_minor=5,metadata={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'},'language_info':{'name':'python'}},cells=[
     cell('markdown','# DMD Distraction 11 hành vi — ResNet18\n\nInput: **dmd_3_distraction11_v1**. GPU T4, Internet On để tải ImageNet weights. Dùng một GPU; ba seed chạy tuần tự. Không cần checkpoint Gaze/StateFarm hoặc Face Landmarker.\n\nẢnh camera body 2 FPS, giữ toàn khung, không lật ngang. Giữ nguyên split theo tài xế. Loại change_gear và standstill_or_waiting do độ phủ train/validation không đủ; không gộp chúng vào safe_drive. Model không hỗ trợ hai nhãn này.\n\nResNet18 là ứng viên khởi đầu; kết quả tốt trên Gaze không đảm bảo tốt trên hành vi. Tối đa 20 epoch, early stopping 5 epoch. Chỉ đánh giá validation, chưa chạm test. Radio/talking_to_passenger là tên hành vi, không tự động là quyết định cảnh báo.\n'),
     cell('code',setup),cell('code',source),cell('code',execution)])
-path=ROOT/'kaggle_dmd_3_distraction_v2.ipynb';path.write_text(json.dumps(nb,ensure_ascii=False,indent=1),encoding='utf-8');print(path)
+if __name__=="__main__":
+    path=ROOT/'kaggle_dmd_3_distraction_v2.ipynb';path.write_text(json.dumps(nb,ensure_ascii=False,indent=1),encoding='utf-8');print(path)

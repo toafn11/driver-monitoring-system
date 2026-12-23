@@ -61,6 +61,19 @@ class FaceEyeBackbone(nn.Module):
         return torch.cat([a,b*present],dim=1)
 
 
+class YoloClsBackbone(nn.Module):
+    """YOLOv8n-cls features. Its ImageNet weights expect RGB in 0..1, so undo mean/std first."""
+    def __init__(self,pretrained=True):
+        super().__init__()
+        from ultralytics import YOLO
+        layers=list(YOLO('yolov8n-cls.pt' if pretrained else 'yolov8n-cls.yaml').model.float().model.children())
+        head=layers[-1]
+        self.features=nn.Sequential(*layers[:-1],head.conv,nn.AdaptiveAvgPool2d(1),nn.Flatten())
+        self.register_buffer('mean',torch.tensor([.485,.456,.406])[None,:,None,None],persistent=False)
+        self.register_buffer('std',torch.tensor([.229,.224,.225])[None,:,None,None],persistent=False)
+    def forward(self,x):return self.features(x*self.std+self.mean)
+
+
 class DMDNet(nn.Module):
     def __init__(self,classes,pretrained=True,backbone=None,embedding=576,architecture='mobilenet_v3_small',dropout=.2):
         super().__init__()
@@ -74,6 +87,11 @@ class DMDNet(nn.Module):
                 backbone=resnet18(weights=ResNet18_Weights.DEFAULT if pretrained else None)
                 backbone.fc=nn.Identity();embedding=512
                 if architecture=='resnet18_face_eyes':backbone=FaceEyeBackbone(backbone);embedding=1024
+            elif architecture=='mobilenet_v2':
+                from torchvision.models import mobilenet_v2, MobileNet_V2_Weights
+                backbone=mobilenet_v2(weights=MobileNet_V2_Weights.DEFAULT if pretrained else None)
+                backbone.classifier=nn.Identity();embedding=1280
+            elif architecture=='yolov8n_cls':backbone=YoloClsBackbone(pretrained);embedding=1280
             else: raise ValueError('Unsupported architecture')
         self.backbone=backbone
         self.heads=nn.ModuleDict({h:nn.Sequential(nn.Dropout(dropout),nn.Linear(embedding,len(c))) for h,c in classes.items()})

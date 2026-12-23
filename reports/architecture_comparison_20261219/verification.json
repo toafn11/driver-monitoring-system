@@ -1,0 +1,7 @@
+{
+  "source_zip": "so_sanh_kien_truc_20261219_033311_487905_ket_qua.zip",
+  "source_sha256": "b02bcc0bfdd0cb3ac91012eaa598bf5d16e33222a1a761ed89278cd07bc3e1b4",
+  "metrics_recomputed_from_predictions": true,
+  "runs": 9,
+  "test_samples": 6321
+}

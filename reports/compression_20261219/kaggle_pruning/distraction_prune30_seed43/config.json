@@ -1,0 +1,47 @@
+{
+  "architecture": "resnet18_prune30_multihead",
+  "classes": {
+    "action": [
+      "drinking",
+      "hair_and_makeup",
+      "phonecall_left",
+      "phonecall_right",
+      "radio",
+      "reach_backseat",
+      "reach_side",
+      "safe_drive",
+      "talking_to_passenger",
+      "texting_left",
+      "texting_right"
+    ]
+  },
+  "kind": "distraction",
+  "data_metadata_sha256": "4f2f3be60138f30b2bfc1815d7864bbaa560a0198dc26c646bf5ff3e4d1b2c4a",
+  "samples_sha256": "fcee538e81f4b4968f285c83da6e94858dde6f809d1584b4f7cbae8179310243",
+  "seed": 43,
+  "epochs": 20,
+  "batch_size": 64,
+  "size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "preprocessing": "RGB letterbox black padding; no horizontal flip",
+  "selection": "mean validation macro F1 across heads",
+  "test_evaluated": false,
+  "eye_policy": "original",
+  "torch_version": "2.11.0+cu130",
+  "smoke_model": true,
+  "freeze_bn": true,
+  "backbone_lr": 0.0001,
+  "head_lr": 0.0005,
+  "dropout": 0.2,
+  "patience": 5,
+  "input_view": "rgb"
+}

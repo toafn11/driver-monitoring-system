@@ -1,0 +1,92 @@
+{
+  "table": [
+    {
+      "architecture": "resnet18",
+      "params_million": 11.182155,
+      "size_mb": 44.807499,
+      "gmacs": 1.813566976,
+      "validation_accuracy_mean": 90.28400597907324,
+      "validation_accuracy_sd": 0.3979746635179492,
+      "validation_macro_f1_mean": 81.89682072707927,
+      "validation_macro_f1_sd": 0.49094954190879403,
+      "test_accuracy_mean": 86.71096345514951,
+      "test_accuracy_sd": 1.097088337135632,
+      "test_macro_f1_mean": 81.1031849002543,
+      "test_macro_f1_sd": 1.3533708908935762,
+      "cpu1_median_ms": 55.00959249999937,
+      "cpu1_p95_ms": 57.86542454999051,
+      "cpu1_fps": 18.178647660405982,
+      "cpu4_median_ms": 30.316720999962854,
+      "cpu4_p95_ms": 33.63193855004169,
+      "cpu4_fps": 32.98509756385677,
+      "gpu_median_ms": 3.0139660000259028,
+      "gpu_p95_ms": 6.540408600028513,
+      "gpu_fps": 331.7887461210265
+    },
+    {
+      "architecture": "mobilenet_v2",
+      "params_million": 2.237963,
+      "size_mb": 9.196363,
+      "gmacs": 0.299508352,
+      "validation_accuracy_mean": 87.4439461883408,
+      "validation_accuracy_sd": 1.5562748663520916,
+      "validation_macro_f1_mean": 77.86714604337399,
+      "validation_macro_f1_sd": 1.5312316957506398,
+      "test_accuracy_mean": 83.38343089173655,
+      "test_accuracy_sd": 4.200495796166754,
+      "test_macro_f1_mean": 77.22862631651451,
+      "test_macro_f1_sd": 3.5344985692068,
+      "cpu1_median_ms": 22.307627999992974,
+      "cpu1_p95_ms": 24.018245000033286,
+      "cpu1_fps": 44.82771543439379,
+      "cpu4_median_ms": 22.194566999985454,
+      "cpu4_p95_ms": 28.584359999973685,
+      "cpu4_fps": 45.05607160530121,
+      "gpu_median_ms": 5.143363999991379,
+      "gpu_p95_ms": 5.854252499955237,
+      "gpu_fps": 194.42528275301459
+    },
+    {
+      "architecture": "yolov8n_cls",
+      "params_million": 1.452379,
+      "size_mb": 5.891971,
+      "gmacs": 0.201320192,
+      "validation_accuracy_mean": 80.22972228778224,
+      "validation_accuracy_sd": 3.1496722729006668,
+      "validation_macro_f1_mean": 68.2815550951888,
+      "validation_macro_f1_sd": 2.5152181732419927,
+      "test_accuracy_mean": 75.63149290724043,
+      "test_accuracy_sd": 2.6932761372813565,
+      "test_macro_f1_mean": 70.78253878677133,
+      "test_macro_f1_sd": 1.3862834230492265,
+      "cpu1_median_ms": 13.252431500006878,
+      "cpu1_p95_ms": 14.189807400040877,
+      "cpu1_fps": 75.45785088566434,
+      "cpu4_median_ms": 11.759729000004882,
+      "cpu4_p95_ms": 14.406709750022623,
+      "cpu4_fps": 85.03597319288437,
+      "gpu_median_ms": 3.220124500046495,
+      "gpu_p95_ms": 3.85801700003867,
+      "gpu_fps": 310.5469990323545
+    }
+  ],
+  "validation_ranking": [
+    "resnet18",
+    "mobilenet_v2",
+    "yolov8n_cls"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 20,
+  "pretrained": true,
+  "environment": {
+    "torch": "2.11.0+cu130",
+    "python": "3.13.16",
+    "gpu": "Tesla T4",
+    "note": "Speed covers the network only: no camera, face detection, preprocessing or alert logic."
+  },
+  "test_evaluated": true
+}

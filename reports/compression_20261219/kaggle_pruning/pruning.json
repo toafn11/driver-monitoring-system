@@ -1,0 +1,79 @@
+{
+  "runs": [
+    {
+      "kind": "gaze",
+      "ratio": 0.3,
+      "seed": 43,
+      "size_mb": 31.634635,
+      "params": 7889865,
+      "locked_validation_f1": 0.795593989035187,
+      "pruned_validation_f1": 0.8186137223955146,
+      "heads": {
+        "gaze": 0.8186137223955146
+      }
+    },
+    {
+      "kind": "gaze",
+      "ratio": 0.5,
+      "seed": 43,
+      "size_mb": 22.836939,
+      "params": 5691081,
+      "locked_validation_f1": 0.795593989035187,
+      "pruned_validation_f1": 0.621722447682968,
+      "heads": {
+        "gaze": 0.621722447682968
+      }
+    },
+    {
+      "kind": "drowsiness",
+      "ratio": 0.3,
+      "seed": 43,
+      "size_mb": 31.607175,
+      "params": 7883205,
+      "locked_validation_f1": 0.944753843684944,
+      "pruned_validation_f1": 0.9429938547595791,
+      "heads": {
+        "eyes": 0.9937408727772528,
+        "yawn": 0.8922468367419053
+      }
+    },
+    {
+      "kind": "drowsiness",
+      "ratio": 0.5,
+      "seed": 43,
+      "size_mb": 22.809479,
+      "params": 5684421,
+      "locked_validation_f1": 0.944753843684944,
+      "pruned_validation_f1": 0.9096783988743707,
+      "heads": {
+        "eyes": 0.9733637121361671,
+        "yawn": 0.8459930856125744
+      }
+    },
+    {
+      "kind": "distraction",
+      "ratio": 0.3,
+      "seed": 43,
+      "size_mb": 31.618827,
+      "params": 7886283,
+      "locked_validation_f1": 0.823718178226933,
+      "pruned_validation_f1": 0.791072985432526,
+      "heads": {
+        "action": 0.791072985432526
+      }
+    },
+    {
+      "kind": "distraction",
+      "ratio": 0.5,
+      "seed": 43,
+      "size_mb": 22.821131,
+      "params": 5687499,
+      "locked_validation_f1": 0.823718178226933,
+      "pruned_validation_f1": 0.7810478160659827,
+      "heads": {
+        "action": 0.7810478160659827
+      }
+    }
+  ],
+  "test_evaluated": false
+}

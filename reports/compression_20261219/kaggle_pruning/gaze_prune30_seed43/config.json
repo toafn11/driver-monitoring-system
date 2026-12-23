@@ -1,0 +1,45 @@
+{
+  "architecture": "resnet18_prune30_multihead",
+  "classes": {
+    "gaze": [
+      "center_mirror",
+      "front",
+      "front_right",
+      "infotainment",
+      "left",
+      "left_mirror",
+      "right",
+      "right_mirror",
+      "steering_wheel"
+    ]
+  },
+  "kind": "gaze",
+  "data_metadata_sha256": "250ff96c6af6e446fc42fc6ee59790f94eac4afd6ae022461862d0135a99a8b3",
+  "samples_sha256": "33716f5949dd008f773cefa4f02249379ff9d178e028161c4ff0aedd50a97093",
+  "seed": 43,
+  "epochs": 20,
+  "batch_size": 64,
+  "size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "preprocessing": "PNG 448x224: unchanged decoded crop-v1 face at left; original-video eye band letterboxed at right; black eye tile if missing; no flip",
+  "selection": "mean validation macro F1 across heads",
+  "test_evaluated": false,
+  "eye_policy": "original",
+  "torch_version": "2.11.0+cu130",
+  "smoke_model": true,
+  "freeze_bn": true,
+  "backbone_lr": 0.0001,
+  "head_lr": 0.0005,
+  "dropout": 0.2,
+  "patience": 5,
+  "input_view": "face_eye"
+}

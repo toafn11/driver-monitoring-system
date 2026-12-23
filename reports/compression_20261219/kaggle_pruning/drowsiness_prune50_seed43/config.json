@@ -1,0 +1,43 @@
+{
+  "architecture": "resnet18_prune50_multihead",
+  "classes": {
+    "eyes": [
+      "close",
+      "open"
+    ],
+    "yawn": [
+      "no_yawn",
+      "yawning_with_hand",
+      "yawning_without_hand"
+    ]
+  },
+  "kind": "drowsiness",
+  "data_metadata_sha256": "a66595b847473dc50d854959ab49e7709f09a17c4e72af7cfab8e12739319186",
+  "samples_sha256": "fdf9d2198fe7001e7b3125ad4c57010ef3d48bf71142dfec4c052113b7c62230",
+  "seed": 43,
+  "epochs": 20,
+  "batch_size": 64,
+  "size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "preprocessing": "RGB MediaPipe face square 1.4x max side; full-frame fallback; letterbox224; JPEG90; no flip",
+  "selection": "mean validation macro F1 across heads",
+  "test_evaluated": false,
+  "eye_policy": "stable_binary_v1",
+  "torch_version": "2.11.0+cu130",
+  "smoke_model": true,
+  "freeze_bn": true,
+  "backbone_lr": 0.0001,
+  "head_lr": 0.0005,
+  "dropout": 0.2,
+  "patience": 5,
+  "input_view": "rgb"
+}

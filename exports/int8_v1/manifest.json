@@ -1,0 +1,84 @@
+{
+  "format": "TorchScript, CPU onednn INT8 encoder, float32 heads",
+  "torch": "2.14.0+cpu",
+  "models": {
+    "gaze": {
+      "file": "gaze_int8.ts",
+      "sha256": "cff319b32028585212dfb3b70e43bc77757136ab7e72c7012b28fba83d570ee1",
+      "size_mb": 11.418168,
+      "source_checkpoint_sha256": "9c6e90e7a50ad7dd5bafe2c7021b75bf4c3cc1be5ec27087b86b1568a9505717",
+      "classes": {
+        "gaze": [
+          "center_mirror",
+          "front",
+          "front_right",
+          "infotainment",
+          "left",
+          "left_mirror",
+          "right",
+          "right_mirror",
+          "steering_wheel"
+        ]
+      },
+      "input_shape": [
+        1,
+        3,
+        224,
+        448
+      ],
+      "calibration_images": 256
+    },
+    "drowsiness": {
+      "file": "drowsiness_int8.ts",
+      "sha256": "0b18ef8d7db924c7b5d0072a1e208abe6d03296fb84565909485adf419b48bf8",
+      "size_mb": 11.398679,
+      "source_checkpoint_sha256": "01eb9e1288444b74bc9957fa9d4a40d13402ffddd4e0bf11fd0887471ca0b83f",
+      "classes": {
+        "eyes": [
+          "close",
+          "open"
+        ],
+        "yawn": [
+          "no_yawn",
+          "yawning_with_hand",
+          "yawning_without_hand"
+        ]
+      },
+      "input_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "calibration_images": 256
+    },
+    "distraction": {
+      "file": "distraction_int8.ts",
+      "sha256": "129f102da2f8246725fd33b681a129479a45a6b248ce0bf836ee6225acada712",
+      "size_mb": 11.407094,
+      "source_checkpoint_sha256": "bab541c67d87b904fc15cb04e5042fe389e1d976a37d0f622b26ad4c264ec3fc",
+      "classes": {
+        "action": [
+          "drinking",
+          "hair_and_makeup",
+          "phonecall_left",
+          "phonecall_right",
+          "radio",
+          "reach_backseat",
+          "reach_side",
+          "safe_drive",
+          "talking_to_passenger",
+          "texting_left",
+          "texting_right"
+        ]
+      },
+      "input_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "calibration_images": 256
+    }
+  }
+}

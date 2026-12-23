@@ -1,0 +1,215 @@
+{
+  "source": [
+    "gA_5_s6_2019-03-08T10;40;35+01;00_rgb_face.mp4",
+    "gE_29_s6_2019-03-15T13;37;42+01;00_rgb_face.mp4"
+  ],
+  "frame_shape": [
+    720,
+    1280,
+    3
+  ],
+  "threads": 4,
+  "torch": "2.15.0+cpu",
+  "device": "cpu",
+  "variants": {
+    "original": null,
+    "int8": {
+      "gaze": [
+        "int8_v1",
+        "gaze"
+      ],
+      "drowsiness": [
+        "int8_v1",
+        "drowsiness"
+      ],
+      "action": [
+        "int8_v1",
+        "distraction"
+      ]
+    },
+    "int8_gaze_pruned30": {
+      "gaze": [
+        "prune30_v1",
+        "gaze"
+      ],
+      "drowsiness": [
+        "int8_v1",
+        "drowsiness"
+      ],
+      "action": [
+        "int8_v1",
+        "distraction"
+      ]
+    }
+  },
+  "results": {
+    "face_only": {
+      "original": {
+        "frames": 140,
+        "fps": 8.675737745377427,
+        "median_ms": 109.8796499936725,
+        "p95_ms": 149.355959996319,
+        "face_found": 140,
+        "mean_ms_by_part": {
+          "read_frame": 4.765487857262737,
+          "face_landmarker_and_crop": 23.514084285852732,
+          "drowsiness": 31.69535785772106,
+          "gaze": 49.88643571487046,
+          "process_total": 106.60603785758472,
+          "overlay": 3.7221135716078737
+        }
+      },
+      "int8": {
+        "frames": 140,
+        "fps": 17.087814780808856,
+        "median_ms": 58.0283499948564,
+        "p95_ms": 68.00384000816847,
+        "face_found": 140,
+        "mean_ms_by_part": {
+          "read_frame": 4.940844284595057,
+          "face_landmarker_and_crop": 23.168054285218073,
+          "drowsiness": 8.295496428347958,
+          "gaze": 16.462853570971806,
+          "process_total": 49.50623357175833,
+          "overlay": 3.8990357144419767
+        }
+      },
+      "int8_gaze_pruned30": {
+        "frames": 140,
+        "fps": 17.086052573459895,
+        "median_ms": 55.20319999777712,
+        "p95_ms": 75.90531999157973,
+        "face_found": 140,
+        "mean_ms_by_part": {
+          "read_frame": 4.994982857273759,
+          "face_landmarker_and_crop": 23.542241428575444,
+          "drowsiness": 8.594362142217246,
+          "gaze": 15.498564284851975,
+          "process_total": 49.25308500065252,
+          "overlay": 4.083881428752128
+        }
+      }
+    },
+    "all_branches": {
+      "original": {
+        "frames": 140,
+        "fps": 5.812381562606691,
+        "median_ms": 160.33204999985173,
+        "p95_ms": 261.9248699935269,
+        "face_found": 140,
+        "mean_ms_by_part": {
+          "read_frame": 5.9769721423175985,
+          "face_landmarker_and_crop": 26.469512857667205,
+          "drowsiness": 37.19067571416547,
+          "gaze": 58.64901785722135,
+          "action": 34.870665713970084,
+          "process_total": 161.47214285717513,
+          "overlay": 4.374157142280767
+        }
+      },
+      "int8": {
+        "frames": 140,
+        "fps": 12.666504595787718,
+        "median_ms": 73.36450000002515,
+        "p95_ms": 121.81661000067832,
+        "face_found": 140,
+        "mean_ms_by_part": {
+          "read_frame": 5.8247007142719145,
+          "face_landmarker_and_crop": 25.26644714349199,
+          "drowsiness": 9.79252714262527,
+          "gaze": 19.27150999971283,
+          "action": 9.543667142861523,
+          "process_total": 68.36027428497411,
+          "overlay": 4.535886428077772
+        }
+      },
+      "int8_gaze_pruned30": {
+        "frames": 140,
+        "fps": 14.41175449050024,
+        "median_ms": 63.54144999932032,
+        "p95_ms": 98.40526499756375,
+        "face_found": 140,
+        "mean_ms_by_part": {
+          "read_frame": 4.542652856304942,
+          "face_landmarker_and_crop": 23.391234286308254,
+          "drowsiness": 9.07093214212052,
+          "gaze": 15.860509286617994,
+          "action": 8.341631428317799,
+          "process_total": 60.665910713474396,
+          "overlay": 4.008630000108886
+        }
+      }
+    }
+  },
+  "same_label_as_original": {
+    "face_only": {
+      "int8": {
+        "gaze": [
+          124,
+          140
+        ],
+        "eyes": [
+          140,
+          140
+        ],
+        "yawn": [
+          140,
+          140
+        ]
+      },
+      "int8_gaze_pruned30": {
+        "gaze": [
+          91,
+          140
+        ],
+        "eyes": [
+          140,
+          140
+        ],
+        "yawn": [
+          140,
+          140
+        ]
+      }
+    },
+    "all_branches": {
+      "int8": {
+        "gaze": [
+          124,
+          140
+        ],
+        "eyes": [
+          140,
+          140
+        ],
+        "yawn": [
+          140,
+          140
+        ],
+        "action": [
+          138,
+          140
+        ]
+      },
+      "int8_gaze_pruned30": {
+        "gaze": [
+          91,
+          140
+        ],
+        "eyes": [
+          140,
+          140
+        ],
+        "yawn": [
+          140,
+          140
+        ],
+        "action": [
+          138,
+          140
+        ]
+      }
+    }
+  },
+  "note": "Every frame processed as fast as possible. Includes frame read, face landmarker, networks, alert policy and overlay drawing. Excludes camera capture, preview window and sound."
+}

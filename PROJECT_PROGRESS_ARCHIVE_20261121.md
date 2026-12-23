@@ -1,6 +1,6 @@
 # Lưu trữ quá trình nghiên cứu đến 21/11/2026
 
-Repo này giữ private. Repo demo công khai: https://github.com/toafn11/driver-monitoring-results, bản mới nhất đã kiểm tra khi lưu trữ là `68b2b40`.
+Repo này được giữ private tại thời điểm lưu trữ và hiện đã công khai. Repo demo công khai: https://github.com/toafn11/driver-monitoring-results, bản mới nhất đã kiểm tra khi lưu trữ là `68b2b40`.
 
 Đây là snapshot các file còn trên máy, không phải bản chép toàn bộ cuộc trò chuyện. Các mốc trong tên file là ngày của tài liệu; commit lưu trữ được tạo hôm nay, không giả lập lịch sử commit cũ. Tài liệu lịch sử có thể chứa hướng đi đã được thay thế; không cộng hoặc trộn số liệu giữa các phiên bản.
 

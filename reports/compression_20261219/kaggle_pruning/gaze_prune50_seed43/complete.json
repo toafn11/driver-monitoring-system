@@ -1,0 +1,6 @@
+{
+  "best_epoch": 5,
+  "score": 0.621722447682968,
+  "checkpoint_sha256": "73c43e8aebc20c4ca256233ae76ae580720b852a35df2eb202621b829dbd2c7c",
+  "test_evaluated": false
+}
